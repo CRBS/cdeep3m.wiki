@@ -17,3 +17,9 @@ make -j 2 all
 make test
 make runtest
 ```
+
+Update 11/3 run:
+
+```Bash
+New AMI: Deep Learning AMI Ubuntu Linux - 2.4_Oct2017 (ami-f1d51489)
+```
