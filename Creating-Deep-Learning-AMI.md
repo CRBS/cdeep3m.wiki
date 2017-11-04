@@ -6,6 +6,7 @@ WARNING THIS PAGE MAY CONTAIN ERRORS, FOLLOW INSTRUCTIONS AT YOUR OWN RISK!!!
 Raw notes to be cleaned up and formatted properly:
 
 ```Bash
+# Used this ami: Deep Learning AMI Ubuntu Linux - 2.2_Aug2017 (ami-599a7721)
 git clone https://github.com/coleslaw481/caffe_nd_sense_segmentation.git
 cd caffe_nd_sense_segmentation
 cp Makefile.config.example Makefile.config
