@@ -62,3 +62,9 @@ Basically put that key on the remote EC2 instance here /home/ubuntu/.ssh/deep3m_
 ```Bash
 GIT_SSH_COMMAND='ssh -i /home/ubuntu/.ssh/deep3m_deploy' git clone git@github.com:slash-segmentation/deep3m.git
 ```
+
+### Octave
+
+```Bash
+sudo apt-get install octave
+```
