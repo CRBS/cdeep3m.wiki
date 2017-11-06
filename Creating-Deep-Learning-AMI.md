@@ -68,9 +68,10 @@ GIT_SSH_COMMAND='ssh -i /home/ubuntu/.ssh/deep3m_deploy' git clone git@github.co
 ```Bash
 sudo apt-get install octave
 sudo apt-get install octave-pkg-dev
+git clone https://github.com/stegro/hdf5oct
+cd hdf5oct
+make 
+sudo make install
+cd ..
 ```
-
-Also need to install this software:
-
-https://github.com/stegro/hdf5oct
 
