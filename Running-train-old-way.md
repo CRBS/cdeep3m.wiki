@@ -65,7 +65,7 @@ To resume a run for any reason you'll neeed to edit the **train.sh** script and 
 
 #### Uploading the data
 
-The **3fm and 5fm ** **train.sh** scripts assume the training data is located here:
+The **3fm and 5fm train.sh** scripts assume the training data is located here:
 
 ```Bash
 /home/ubuntu/deep3m/data
