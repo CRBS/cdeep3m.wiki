@@ -55,5 +55,6 @@ I1129 21:43:58.714638 17879 solver.cpp:253]     Train net output #0: loss_deconv
 ```
 The trained model will be saved to the **trained_weights** directory.
 
+Training will run until value set in **solver.prototxt** but can be stopped by typing Ctrl-c in the terminal.
 
 
