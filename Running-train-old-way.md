@@ -8,8 +8,11 @@ To run train the old way, one must run the **train.sh** script for each model lo
 /home/ubuntu/deep3m/model/inception_residual_train_prediction_5fm
 ```
 
-### Uploading the data
-The **train.sh** scripts assume the training data is located here:
+## Running 1fm train
+
+#### Uploading the data
+
+The **1fm** **train.sh** script assume the training data is located here:
 
 ```Bash
 /home/ubuntu/deep3m/data
@@ -24,10 +27,9 @@ snemi3d_train_v13.h5  snemi3d_train_v3.h5   snemi3d_train_v9.h5
 snemi3d_train_v14.h5  snemi3d_train_v4.h5
 snemi3d_train_v15.h5  snemi3d_train_v5.h5
 ```
+If the data resides elsewhere the **train_file.txt** must be adjusted accordingly.
 
-If the data resides elsewhere the **train_file.txt** in each of the directories (1fm, 3fm, 5fm) must be adjusted accordingly.
-
-## Running 1fm train
+#### Running train.sh
 
 Assuming **data/** directory exists and has correct data to run train one should do the following:
 
