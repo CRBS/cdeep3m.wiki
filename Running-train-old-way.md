@@ -57,4 +57,6 @@ The trained model will be saved to the **trained_weights** directory.
 
 Training will run until value set in **solver.prototxt** but can be stopped by typing Ctrl-c in the terminal.
 
+To resume a run for any reason you'll neeed to edit the **train.sh** script and append the **--snapshot** flag with path latest .solverstate file (the number before .solverstate is the iteration number)
+
 
