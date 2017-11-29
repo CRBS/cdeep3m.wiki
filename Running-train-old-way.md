@@ -61,4 +61,30 @@ Training will run until value set in **solver.prototxt** but can be stopped by t
 
 To resume a run for any reason you'll neeed to edit the **train.sh** script and append the **--snapshot** flag with path latest .solverstate file (the number before .solverstate is the iteration number)
 
+## Running 3fm and 5fm train
+
+#### Uploading the data
+
+The **3fm and 5fm ** **train.sh** scripts assume the training data is located here:
+
+```Bash
+/home/ubuntu/deep3m/data
+```
+with the following files:
+
+```Bash
+snemi3d_train_full_stacks_v10.h5  snemi3d_train_full_stacks_v2.h5
+snemi3d_train_full_stacks_v11.h5  snemi3d_train_full_stacks_v3.h5
+snemi3d_train_full_stacks_v12.h5  snemi3d_train_full_stacks_v4.h5
+snemi3d_train_full_stacks_v13.h5  snemi3d_train_full_stacks_v5.h5
+snemi3d_train_full_stacks_v14.h5  snemi3d_train_full_stacks_v6.h5
+snemi3d_train_full_stacks_v15.h5  snemi3d_train_full_stacks_v7.h5
+snemi3d_train_full_stacks_v16.h5  snemi3d_train_full_stacks_v8.h5
+snemi3d_train_full_stacks_v1.h5   snemi3d_train_full_stacks_v9.h5
+```
+**NOTE: These are different files then for 1fm**
+
+If the data resides elsewhere the **train_file.txt** must be adjusted accordingly.
+
+Running **train.sh** is the same as for 1fm above.
 
