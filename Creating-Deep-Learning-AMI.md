@@ -63,6 +63,12 @@ Basically put that key on the remote EC2 instance here /home/ubuntu/.ssh/deep3m_
 GIT_SSH_COMMAND='ssh -i /home/ubuntu/.ssh/deep3m_deploy' git clone git@github.com:slash-segmentation/deep3m.git
 ```
 
+Set the path to deep3m in .bashrc
+
+```Bash
+echo "export PATH=$PATH:/home/ubuntu/deep3m" >> ~/.bashrc
+```
+
 ### Octave
 
 ```Bash
