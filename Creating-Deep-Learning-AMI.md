@@ -6,7 +6,6 @@ WARNING THIS PAGE MAY CONTAIN ERRORS, FOLLOW INSTRUCTIONS AT YOUR OWN RISK!!!
 Raw notes to be cleaned up and formatted properly:
 
 ```Bash
-# Used this ami: Deep Learning AMI Ubuntu Linux - 2.2_Aug2017 (ami-599a7721)
 git clone https://github.com/coleslaw481/caffe_nd_sense_segmentation.git
 cd caffe_nd_sense_segmentation
 cp Makefile.config.example Makefile.config
@@ -21,7 +20,7 @@ make runtest
 Update 11/3 run:
 
 ```Bash
-New AMI: Deep Learning AMI Ubuntu Linux - 2.4_Oct2017 (ami-f1d51489)
+Deep Learning AMI with Source Code (CUDA 8, Ubuntu)
 ```
 The above worked like a charm. To get the private deep3m repo I decided to add a deploy key to the repo. Here is the private key that lets you clone the repo:
 
