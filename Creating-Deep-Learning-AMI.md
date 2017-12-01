@@ -21,6 +21,13 @@ Update 11/3 run:
 
 ```Bash
 Deep Learning AMI with Source Code (CUDA 8, Ubuntu)
+us-east-1: ami-37bb714d
+us-east-2: ami-9a416dff
+us-west-2: ami-f1d51489
+eu-west-1: ami-dca37ea5
+ap-southeast-2: ami-985bb9fa
+ap-northeast-1: ami-7612cc10
+ap-northeast-2: ami-e6ca6f88 
 ```
 The above worked like a charm. To get the private deep3m repo I decided to add a deploy key to the repo. Here is the private key that lets you clone the repo:
 
