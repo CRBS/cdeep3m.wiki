@@ -73,14 +73,13 @@ Set the path to deep3m in .bashrc
 
 ```Bash
 echo "export PATH=$PATH:/home/ubuntu/deep3m" >> ~/.bashrc
+echo "export PS1="$ " >> ~/.bashrc
 ```
 
 ### Octave
 
 ```Bash
-sudo apt-get install octave
-sudo apt-get install octave-image
-sudo apt-get install octave-pkg-dev
+sudo apt-get install octave octave-image octave-pkg-dev
 git clone https://github.com/stegro/hdf5oct
 cd hdf5oct
 make 
