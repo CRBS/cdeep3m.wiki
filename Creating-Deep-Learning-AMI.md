@@ -17,6 +17,21 @@ make test
 make runtest
 ```
 
+When creating AMI for p3 the **Make.config** had to be altered further by removing:
+
+```Bash
+-gencode arch=compute_20,code=sm_20 \
+ -gencode arch=compute_20,code=sm_21 \
+```
+which gets rid of this error:
+
+```Bash
+nvcc fatal   : Unsupported gpu architecture 'compute_20'
+```
+
+See https://github.com/BVLC/caffe/issues/5141
+
+
 Update 11/3 run:
 
 ```Bash
