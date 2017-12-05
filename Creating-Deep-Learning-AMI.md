@@ -72,6 +72,13 @@ echo "export PS1="$ " >> ~/.bashrc
 ### Octave
 
 ```Bash
+sudo apt-get update
+sudo apt-get install -f
+# sometimes gotta call this: sudo dpkg --configure -a
+sudo apt-get upgrade
+```
+
+```Bash
 sudo apt-get install octave octave-image octave-pkg-dev
 git clone https://github.com/stegro/hdf5oct
 cd hdf5oct
