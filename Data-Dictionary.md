@@ -1,3 +1,24 @@
 ### Package
 
 Defined as the set of 16 hdf5 image files each containing the stack of images perturbed 16 different ways. 
+
+Example:
+```Bash
+$ ls
+training_full_stacks_v10.h5
+training_full_stacks_v11.h5
+training_full_stacks_v12.h5
+training_full_stacks_v13.h5
+training_full_stacks_v14.h5
+training_full_stacks_v15.h5
+training_full_stacks_v16.h5
+training_full_stacks_v1.h5
+training_full_stacks_v2.h5
+training_full_stacks_v3.h5
+training_full_stacks_v4.h5
+training_full_stacks_v5.h5
+training_full_stacks_v6.h5
+training_full_stacks_v7.h5
+training_full_stacks_v8.h5
+training_full_stacks_v9.h5
+```
