@@ -38,4 +38,18 @@ run_all_train.sh -- Runs caffe_train.sh serially for all 3 models
 To train all 3 models run this: /home/ubuntu/out/run_all_train.sh /home/ubuntu/caffe_nd_sense_segmentation/build/tools/ 2000
 ```
 
+### Output from Train.m
+
+**Train.m** will create the directory specified by the second argument passed into the script **\<output dir\>** and put in several files and directories described below:
+
+* **1fm**, **3fm**, and **5fm** directories
+  * Contains the **X** model definition along with configuration files telling caffe how to learn (solver.prototxt)
+
+
+* **caffe_train.sh**
+  * Shell script to run caffe to train for an individual model (1fm, 3fm, or 5fm). Output from running this will be written to **out.log** file stored in **\<model\>/log** directory (example: 1fm/log/out.log) This script is usually run by **run_all_train.sh**, but can be invoked directly.
+
+* **run_all_train.sh**
+  * Shell script that invokes **caffe_train.sh** on all three models (1fm, 3fm, and 5fm)
+
 
