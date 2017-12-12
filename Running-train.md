@@ -1,4 +1,4 @@
-[caffe]: https://github.com/coleslaw481/caffe_nd_sense_segmentation.git
+[caffe]: http://caffe.berkeleyvision.org/
 
 This page provides documentation on how to run Deep3m training using **Train.m** script. The **Train.m** script calls [caffe](caffe) to train models using training data provided. 
 
