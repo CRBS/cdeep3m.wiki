@@ -13,7 +13,7 @@ Runs caffe_train.sh for all three models in directory this script is located
                   by passing this value to caffe_train.sh
 ```
 
-Example:
+**Example:**
 
 ```Bash
 ./run_all_train.sh /home/ubuntu/caffe_nd_sense_segmentation/build/tools/ 2000
