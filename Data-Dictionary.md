@@ -31,7 +31,11 @@ full_stacks_v7.h5
 full_stacks_v8.h5
 full_stacks_v9.h5
 ```
+### Predict
+
+Using the **Trained Model** on real images to segment desired features from images.
 
 ### Train
 
-The process of teaching the [Artificial neural network][ann]. In this case to detect the desired image features.
+The process of teaching the [Artificial neural network][ann]. For Deep3m, it involves running caffe with the model in this source tree on training data to learn how to segment desired features from images. This knowledge is stored in a set of files known as a **Trained Model**
+
