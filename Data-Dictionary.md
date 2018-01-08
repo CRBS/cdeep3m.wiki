@@ -1,5 +1,5 @@
 [hdf5]: https://support.hdfgroup.org/HDF5/
-
+[ann]: https://en.wikipedia.org/wiki/Artificial_neural_network
 ### Augmented Training data
 
 Is a **Package** where within each [hdf5][hdf5] **.h5** file are two groups **data/** and **labels/** containing the image data and the training labels respectively. TODO: describe this way better. 
@@ -31,3 +31,7 @@ full_stacks_v7.h5
 full_stacks_v8.h5
 full_stacks_v9.h5
 ```
+
+### Train or Training
+
+The process of teaching the [Artificial neural network][ann]. In this case to detect the desired image features.
