@@ -2,7 +2,7 @@
 
 ### Augmented Training data
 
-Is a **Package** where within each **hdf5** **.h5** file are two groups **data/** and **labels/** containing the image data and the training labels respectively. TODO: describe this way better. 
+Is a **Package** where within each [hdf5][hdf5] **.h5** file are two groups **data/** and **labels/** containing the image data and the training labels respectively. TODO: describe this way better. 
 
 ### Augmented Image data
 
