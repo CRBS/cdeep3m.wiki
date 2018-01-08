@@ -1,10 +1,15 @@
+hdf5: https://support.hdfgroup.org/HDF5/
+
 ### Augmented Training data
 
 Is a **Package** where within each **hdf5** **.h5** file are two groups **data/** and **labels/** containing the image data and the training labels respectively. TODO: describe this way better. 
 
+### Augmented Image data
+
+
 ### Package
 
-Defined as the set of 16 hdf5 image files each containing the stack of images perturbed 16 different ways. 
+Defined as the set of 16 [hdf5][hdf5] image files each containing the stack of images perturbed 16 different ways. 
 
 Example:
 ```Bash
