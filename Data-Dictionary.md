@@ -32,6 +32,6 @@ full_stacks_v8.h5
 full_stacks_v9.h5
 ```
 
-### Train or Training
+### Train
 
 The process of teaching the [Artificial neural network][ann]. In this case to detect the desired image features.
