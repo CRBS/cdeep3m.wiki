@@ -1,3 +1,19 @@
+
 This describes steps and check and request an increase in EC2 instance limits for p2 and p3 instances. 
 
 WARNING THIS PAGE MAY CONTAIN ERRORS AND OMISSIONS. IN NO EVENT SHALL WE BE LIABLE TO ANY PARTY FOR DIRECT, INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, INCLUDING LOST PROFITS, ARISING OUT OF THE USE OF THESE INSTRUCTIONS, EVEN IF THE WE HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+### Step 1 Log into AWS Management Console
+
+Open a browser and go to AWS Management Console: https://aws.amazon.com/
+
+### Step 2 Navigate to EC2 Dashboard
+
+Type **ec2** in AWS Services search bar (circled in red below) and hit enter.
+
+
+### Step 3 Navigate to Limits
+
+In EC2 Dashboard click on **Limits** link (circled in red) on left side of page.
+
+### Step 4 hi
