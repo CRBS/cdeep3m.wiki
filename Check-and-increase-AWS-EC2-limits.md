@@ -1,6 +1,8 @@
 [ec2]: https://aws.amazon.com/ec2/
+[p2]: https://aws.amazon.com/ec2/instance-types/p2/
+[p3]: https://aws.amazon.com/ec2/instance-types/p3/
 
-This describes steps and check and request an increase in [EC2][ec2] instance limits for p2 and p3 instances. 
+This describes steps and check and request an increase in [EC2][ec2] instance limits for [p2][p2] and [p3][p3] instances. 
 
 WARNING THIS PAGE MAY CONTAIN ERRORS AND OMISSIONS. IN NO EVENT SHALL WE BE LIABLE TO ANY PARTY FOR DIRECT, INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, INCLUDING LOST PROFITS, ARISING OUT OF THE USE OF THESE INSTRUCTIONS, EVEN IF THE WE HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
