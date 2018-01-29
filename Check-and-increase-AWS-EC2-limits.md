@@ -15,6 +15,7 @@ Open a browser and go to AWS Management Console: https://aws.amazon.com/
 
 Type **ec2** in AWS Services search bar (circled in red below) and hit enter.
 
+![Searching for ec2 in via AWS Services search bar on AWS Management Console landing page](images/ec2_from_console.png)
 
 ## Step 3 Navigate to Limits
 
