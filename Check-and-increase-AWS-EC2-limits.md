@@ -34,5 +34,6 @@ In Limits page scroll down to EC2 instance of interest. The current limit is lis
 
 Select a region and instance type to increase
 
+![Request Limit increase page](images/limit_increase_request.png)
 
 
