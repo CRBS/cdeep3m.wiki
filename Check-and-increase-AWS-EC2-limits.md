@@ -35,6 +35,20 @@ A red arrow points to this link for [p3.2xlarge][p3] instance type in the image 
 
 ## Step 5 Fill out form to request limit increase
 
+In **Regarding** section select **Service Limit Increase**
+
+In **Limit Type** section select **EC2 Instances**
+
+In **Request 1** sub-section select desired [region][global_infrastructure] from **Region** dropdown. **NOTE:** [p2][p2] and/or [p3][p3] instances are available only in some regions.
+
+**Primary Instance Type** dropdown select ([p2.xlarge][p2] or [p3.2xlarge][p3] are the cheapest)
+
+Set **Limit** dropdown to **Instance Limit**
+
+Set **New limit value** to **1** if it was zero before. (requesting more then 1 or 2 initially may get rejected) 
+
+
+
 Select a [region][global_infrastructure] and instance type to increase
 
 ![Request Limit increase page](images/limit_increase_request.png)
