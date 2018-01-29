@@ -1,6 +1,6 @@
 [rstninja]: http://rst.ninjs.org/
 
-This page describes the deployment process for D3R onto nif1.
+This page describes the deployment process for Deep3m.
 
 **NOTE: THESE INSTRUCTIONS ARE FOR DOING A RELEASE ONLY AND NOT FOR REGULAR COMMITS**
 
@@ -11,19 +11,9 @@ This page describes the deployment process for D3R onto nif1.
 Before deploy verify code is working by invoking:
 
 ```Bash
-make coverage
+./RunUnitTests.m
 ```
-The above command runs the unit tests and calculates code coverage of the unit tests.  
-
-```Bash
- make test
-````
 All tests should pass
-
-```Bash
-make lint
-```
-Lint should not complain
 
 # Committing code
 
