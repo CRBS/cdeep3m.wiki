@@ -1,6 +1,7 @@
 [ec2]: https://aws.amazon.com/ec2/
 [p2]: https://aws.amazon.com/ec2/instance-types/p2/
 [p3]: https://aws.amazon.com/ec2/instance-types/p3/
+[global-infrastructure]: https://aws.amazon.com/about-aws/global-infrastructure/
 
 This describes steps and check and request an increase in [EC2][ec2] instance limits for [p2][p2] and [p3][p3] instances. 
 
@@ -34,7 +35,7 @@ A red arrow points to this link for [p3.2xlarge][p3] instance type in the image 
 
 ## Step 5 Fill out form to request limit increase
 
-Select a region and instance type to increase
+Select a [region][[global-infrastructure] and instance type to increase
 
 ![Request Limit increase page](images/limit_increase_request.png)
 
