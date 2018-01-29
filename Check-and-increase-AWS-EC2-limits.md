@@ -35,7 +35,7 @@ A red arrow points to this link for [p3.2xlarge][p3] instance type in the image 
 
 ## Step 5 Fill out form to request limit increase
 
-Select a [region][[global_infrastructure] and instance type to increase
+Select a [region][global_infrastructure] and instance type to increase
 
 ![Request Limit increase page](images/limit_increase_request.png)
 
