@@ -7,6 +7,7 @@ This describes steps and check and request an increase in [EC2][ec2] instance li
 
 WARNING THIS PAGE MAY CONTAIN ERRORS AND OMISSIONS. IN NO EVENT SHALL WE BE LIABLE TO ANY PARTY FOR DIRECT, INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, INCLUDING LOST PROFITS, ARISING OUT OF THE USE OF THESE INSTRUCTIONS, EVEN IF THE WE HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
+TODO: Enable this: https://aws.amazon.com/blogs/devops/construct-your-own-launch-stack-url/
 
 ## Step 1 Log into AWS Management Console
 
