@@ -3,7 +3,7 @@ This describes steps and check and request an increase in EC2 instance limits fo
 
 WARNING THIS PAGE MAY CONTAIN ERRORS AND OMISSIONS. IN NO EVENT SHALL WE BE LIABLE TO ANY PARTY FOR DIRECT, INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, INCLUDING LOST PROFITS, ARISING OUT OF THE USE OF THESE INSTRUCTIONS, EVEN IF THE WE HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-### Step 1 Log into AWS Management Console
+## Step 1 Log into AWS Management Console
 
 Open a browser and go to AWS Management Console: https://aws.amazon.com/
 
