@@ -27,6 +27,9 @@ In EC2 Dashboard click on **Limits** link (circled in red) on left side of page.
 
 In Limits page scroll down to EC2 instance of interest. The current limit is listed and to increase click on **Request limit increase** This link is circled in red below for p3.2xlarge instance in the image below:
 
+![Reviewing Limits and clicking request limit increase link](images/limits_page.png)
+
+
 ## Step 5 Fill out form to request limit increase
 
 Select a region and instance type to increase
