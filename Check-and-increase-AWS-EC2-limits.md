@@ -21,6 +21,8 @@ Type **ec2** in AWS Services search bar (circled in red below) and hit enter.
 
 In EC2 Dashboard click on **Limits** link (circled in red) on left side of page.
 
+![Clicking Limits link from AWS Management Console](images/limits_link_on_ec2_page.png)
+
 ## Step 4 Select EC2 instance type to request limit increase
 
 In Limits page scroll down to EC2 instance of interest. The current limit is listed and to increase click on **Request limit increase** This link is circled in red below for p3.2xlarge instance in the image below:
