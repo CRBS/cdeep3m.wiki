@@ -47,9 +47,16 @@ Set **Limit** dropdown to **Instance Limit**
 
 Set **New limit value** to **1** if it was zero before. (requesting more then 1 or 2 initially may get rejected) 
 
+In **Use Case Description** add text describing request. This seems to work:
 
+```Bash
+Hi,
+  I would like to test out a caffe deep learning image segmentation algorithm which needs a powerful GPU.
 
-Select a [region][global_infrastructure] and instance type to increase
+Thank you
+```
+
+Be sure to choose a **Contact Method** and click **Submit** button. Requests are usually honored within a day or two.
 
 ![Request Limit increase page](images/limit_increase_request.png)
 
