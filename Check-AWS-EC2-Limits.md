@@ -7,13 +7,13 @@ WARNING THIS PAGE MAY CONTAIN ERRORS AND OMISSIONS. IN NO EVENT SHALL WE BE LIAB
 
 Open a browser and go to AWS Management Console: https://aws.amazon.com/
 
-### Step 2 Navigate to EC2 Dashboard
+## Step 2 Navigate to EC2 Dashboard
 
 Type **ec2** in AWS Services search bar (circled in red below) and hit enter.
 
 
-### Step 3 Navigate to Limits
+## Step 3 Navigate to Limits
 
 In EC2 Dashboard click on **Limits** link (circled in red) on left side of page.
 
-### Step 4 hi
+## Step 4 hi
