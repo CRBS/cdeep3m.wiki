@@ -50,24 +50,35 @@ This page lets one configure details about the [CloudFormation][cloudformation] 
 
 This field sets the name of the stack. By default Deep3m [CloudFormation][cloudformation] template uses the name **deep3m-stack-vVERSION**, but can be customized if desired. 
 
-**NOTE:** Duplicate stack names are **NOT** allowed so multiple launches will require adjustment of this field.
+![Stack name field](images/configure_stack_stack_name.png)
 
+**NOTE:** Duplicate stack names are **NOT** allowed so multiple launches will require adjustment of this field.
 
 ### GPUDiskSize
 
 This field sets the size of the disk on the GPU [EC2][ec2] instance to spin up. The default is **100** gigabytes. 
 
+![GPU disksize field](images/configure_stack_gpudisksize.png)
+
 ### GPUInstanceType
 
 Defines, via dropdown, type of [EC2][ec2] instance to spin up. [p3][p3] instances are faster, but more expensive then [p2][p2] instances. See [Pricing][pricing] for current prices.
+
+![GPU instance type field](images/configure_stack_gpuinstancetype.png)
 
 ### KeyName
 
 Sets [ssh][ssh] [Keypair][ec2keypair] to add to the GPU [EC2][ec2] instance that will be spun up. This field is a dropdown listing [Keypairs][ec2keypair] already setup with [AWS][aws] account. This must be set otherwise it will **NOT** be possible to [ssh][ssh] into the gpu machine. [Click here for more information on AWS EC2 Keypairs][ec2keypair]
 
+![Keypair field](images/configure_stack_keypair.png)
+
+
 ### SSHLocation
 
 Sets what [IPV4][ipv4] ip addresses are allowed to access GPU [EC2][ec2] instance. This field expecs an [IPV4 Cidr][ipv4cider]. The default value of **0.0.0.0/0** allows access from everywhere and is **NOT** recommended. It is probably better to set the ip address to the address of your machine. Sites like (https://www.whatismyip.com/) can get retrieve your ip address and the cidr notation for single address is just the address with **/32** added to the end. 
+
+![SSH Location field](images/configure_stack_sshlocation.png)
+
 
 When satisfied with configuration click **Next**
 
