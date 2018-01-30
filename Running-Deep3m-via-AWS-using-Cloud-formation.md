@@ -26,7 +26,7 @@ Click the icon below to launch the Deep3m CloudFormation template which will spi
 
 ## Step 2 Click Next button
 
-Clicking the launch image above will open a new window in the browser as seen below. Simply click the **Next** button
+Clicking the launch image above will open a new window in the browser as seen below. Click the **Next** button circled in red below.
 
 ![Initial create stack page](images/initial_create_stack_page.png)
 
