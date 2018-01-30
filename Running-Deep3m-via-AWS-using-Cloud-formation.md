@@ -9,12 +9,14 @@ This page describes steps to run Deep3m via an [AWS][aws] [EC2][ec2] instance vi
 
 WARNING THIS PAGE MAY CONTAIN ERRORS AND OMISSIONS. IN NO EVENT SHALL WE BE LIABLE TO ANY PARTY FOR DIRECT, INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, INCLUDING LOST PROFITS, ARISING OUT OF THE USE OF THESE INSTRUCTIONS, EVEN IF THE WE HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
+## Prerequisites
+
+* [AWS][aws] account
+* Ability to launch [p2][p2] or [p3][p3] instances. To check [click here.](Check-and-increase-AWS-EC2-limits)
+
 ## Step 1 Click on Launch icon below
 
 [![Launch Deep3m AWS CloudFormation link](https://s3.amazonaws.com/cloudformation-examples/cloudformation-launch-stack.png)](https://console.aws.amazon.com/cloudformation/home?region=us-west-2#/stacks/new?stackName=deep3m-stack-v0-2-0&templateURL=https://s3-us-west-2.amazonaws.com/deep3m-releases/0.2.0/deep3m_v0.2.0_basic_cloudformation.json)
-
-**NOTE:** An [AWS][aws] account is required with access to [p2][p2] and or [p3][p3] instances. To check if proper EC2 instance accesses [click here.](Check-and-increase-AWS-EC2-limits)
-
 
 ## Step 2 Configure stack
 
