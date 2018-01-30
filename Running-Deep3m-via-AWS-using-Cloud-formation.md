@@ -14,7 +14,7 @@ WARNING THIS PAGE MAY CONTAIN ERRORS AND OMISSIONS. IN NO EVENT SHALL WE BE LIAB
 * [AWS][aws] account
 * Ability to launch [p2][p2] or [p3][p3] instances. To check [click here.](Check-and-increase-AWS-EC2-limits)
 
-## Step 1 Click on Launch icon below
+## Step 1 Click on Launch icon below to load Deep3m CloudFormation template
 
 [![Launch Deep3m AWS CloudFormation link](https://s3.amazonaws.com/cloudformation-examples/cloudformation-launch-stack.png)](https://console.aws.amazon.com/cloudformation/home?region=us-west-2#/stacks/new?stackName=deep3m-stack-v0-2-0&templateURL=https://s3-us-west-2.amazonaws.com/deep3m-releases/0.2.0/deep3m_v0.2.0_basic_cloudformation.json)
 
