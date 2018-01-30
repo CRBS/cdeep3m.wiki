@@ -88,7 +88,7 @@ This next page (as shown below in figure) lets one review the configuration of t
 
 ## Step 6 CloudFormation Console
 
-After creating the **stack** from the previous step. The next page displayed will look like the figure below. Click the refresh icon circled in red.
+After creating the [stack][stack] from the previous step. The next page displayed will look like the figure below. Click the refresh icon circled in red.
 
 ![CloudFormation Console](images/first_page_after_stack_created.png)
 
@@ -96,7 +96,17 @@ After clicking on the refresh icon the view should change to a table and a row s
 
 ![CloudFormation console with stack](images/stack_after_refresh.png)
 
-## Step 7 Ssh to EC2 instance
+## Step X CloudFormation Table view
+
+![detailed view](images/detailed_tableview.png)
+
+## Step X
+
+![switching tabs](images/switching_tabs.png)
+
+## Step X Get Public IP Address
+
+![public ip address](images/get_public_address.png)
 
 
 
