@@ -102,11 +102,15 @@ To get detailed views of information about the stack being created click in two 
 
 ![detailed view](images/detailed_tableview.png)
 
-## Step X
+## Step 8 CloudFormation Table view - Outputs view
+
+When status for [CloudFormation stack][stack] is green and says **CREATE_COMPLETED** (Could take 10 minutes) click on tab circled in red and select **Outputs**
 
 ![switching tabs](images/switching_tabs.png)
 
-## Step X Get Public IP Address
+## Step 9 Get Public IP Address
+
+Note the ip address circled in red. This will appear and be available once the [CloudFormation stack][stack] has completed.  
 
 ![public ip address](images/get_public_address.png)
 
