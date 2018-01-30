@@ -9,6 +9,7 @@
 [ec2keypair]: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-key-pairs.html
 [ipv4cidr]: https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing
 [ipv4]: https://en.wikipedia.org/wiki/IPv4
+[stack]: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/stacks.html
 
 This page describes steps to run Deep3m via an [AWS][aws] [EC2][ec2] instance via [CloudFormation][cloudformation].
 
@@ -85,9 +86,15 @@ This next page (as shown below in figure) lets one review the configuration of t
 
 ![Create stack review page](images/create_stack.png)
 
-## Step 6 Create stack
+## Step 6 CloudFormation Console
+
+After creating the **stack** from the previous step. The next page displayed will look like the figure below. Click the refresh icon circled in red.
 
 ![CloudFormation Console](images/first_page_after_stack_created.png)
+
+After clicking on the refresh icon the view should change to a table and a row should show the created [CloudFormation][stack] like the following figure:
+
+![CloudFormation console with stack](images/stack_after_refresh.png)
 
 ## Step 7 Ssh to EC2 instance
 
