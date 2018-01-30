@@ -34,8 +34,13 @@ Clicking the launch image above will open a new window in the browser as seen be
 ![Initial create stack page](images/initial_create_stack_page.png)
 
 ## Step 3 Configure stack
+After clicking **Next** a page similiar the one below will be displayed. This page lets one configure details about the [CloudFormation][cloudformation] stack. 
 
-TODO
+![Configure stack](images/configure_stack.png)
+
+* Stack name
+ * The name of the stack. You can leave
+
 
 ## Step 3 Launch stack
 
