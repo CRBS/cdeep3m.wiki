@@ -73,13 +73,15 @@ This page lets one configure details about the [CloudFormation][cloudformation] 
 When satisfied with configuration click **Next**
 
 ## Step 4 Create Stack - Options
-This next page offers more configuration options, but these can be skipped. Just scroll down and click **Next** which circled in red in the figure below:
+This next page offers more configuration options, but these can be skipped. Just scroll down and click **Next** which circled in red in the figure below to review the stack configuration:
 
 ![More configuration options](images/options_top.png)
 
 ## Step 5 Create Stack - Review
 
-TODO
+This next page (as shown below in figure) lets one review the configuration of the stack to be created. If satisfied click **Create** (circled in red below):
+
+![Create stack review page](images/create_stack.png)
 
 ## Step 6 Create stack
 
