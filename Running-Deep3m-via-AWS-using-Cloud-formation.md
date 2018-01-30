@@ -24,6 +24,10 @@ Click the icon below to launch the Deep3m CloudFormation template which will spi
 
 **WARNING: Running the above CloudFormation stack will result in EC2 charges**
 
+Clicking above will open a new browser window that looks like the following:
+
+![Initial create stack page](images/initial_create_stack_page.png)
+
 ## Step 2 Configure stack
 
 TODO
