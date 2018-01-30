@@ -4,6 +4,7 @@
 [p3]: https://aws.amazon.com/ec2/instance-types/p3/
 [global_infrastructure]: https://aws.amazon.com/about-aws/global-infrastructure/
 [cloudformation]: https://aws.amazon.com/cloudformation/
+[ssh]: https://en.wikipedia.org/wiki/Secure_Shell
 
 This page describes steps to run Deep3m via an [AWS][aws] [EC2][ec2] instance via [CloudFormation][cloudformation].
 
@@ -13,6 +14,7 @@ WARNING THIS PAGE MAY CONTAIN ERRORS AND OMISSIONS. IN NO EVENT SHALL WE BE LIAB
 
 * [AWS][aws] account
 * Ability to launch [p2][p2] or [p3][p3] instances. To check [click here.](Check-and-increase-AWS-EC2-limits)
+* An [Ssh][ssh] client
 
 ## Step 1 Launch Deep3m CloudFormation template
 
