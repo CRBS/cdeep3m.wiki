@@ -22,6 +22,8 @@ Click the icon below to launch the Deep3m CloudFormation template which will spi
 
 [![Launch Deep3m AWS CloudFormation link](https://s3.amazonaws.com/cloudformation-examples/cloudformation-launch-stack.png)](https://console.aws.amazon.com/cloudformation/home?region=us-west-2#/stacks/new?stackName=deep3m-stack-v0-2-0&templateURL=https://s3-us-west-2.amazonaws.com/deep3m-releases/0.2.0/deep3m_v0.2.0_basic_cloudformation.json)
 
+**WARNING: Running the above CloudFormation stack will result in EC2 charges**
+
 ## Step 2 Configure stack
 
 TODO
