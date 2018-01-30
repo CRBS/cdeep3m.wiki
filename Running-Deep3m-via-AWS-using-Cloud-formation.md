@@ -23,7 +23,7 @@ This page describes steps to run Deep3m via an [AWS][aws] [EC2][ec2] instance vi
 * Ability to launch [p2][p2] or [p3][p3] instances. To check [click here.](Check-and-increase-AWS-EC2-limits)
 * An [ssh][ssh] client
 
-## Step 1 Launch Deep3m CloudFormation template
+## Step 1 Launch Deep3m CloudFormation Create Stack
 
 **Click** the **Launch Stack** icon below to launch the Deep3m CloudFormation template which will spin up 1 EC2 instance:
 
@@ -31,7 +31,7 @@ This page describes steps to run Deep3m via an [AWS][aws] [EC2][ec2] instance vi
 
 **WARNING: Running the above CloudFormation stack will result in EC2 charges**
 
-## Step 2 Click Next button
+## Step 2 Create Stack Select Template
 
 Clicking the **Launch Stack** icon above will open a new window in the browser as seen below. 
 
