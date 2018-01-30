@@ -74,6 +74,10 @@ When satisfied with configuration click **Next**
 
 ## Step 4 Configure stack continued
 
+This next page offers more configuration options, but these can be skipped. Just scroll down and click **Next** which circled in red in the figure below:
+
+![More configuration options](images/options_top.png)
+
 ## Step 5 Launch stack
 
 TODO
