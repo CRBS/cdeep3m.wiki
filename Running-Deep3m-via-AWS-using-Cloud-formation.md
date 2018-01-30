@@ -5,6 +5,7 @@
 [global_infrastructure]: https://aws.amazon.com/about-aws/global-infrastructure/
 [cloudformation]: https://aws.amazon.com/cloudformation/
 [ssh]: https://en.wikipedia.org/wiki/Secure_Shell
+[pricing]: https://aws.amazon.com/ec2/pricing/on-demand/
 
 This page describes steps to run Deep3m via an [AWS][aws] [EC2][ec2] instance via [CloudFormation][cloudformation].
 
@@ -40,8 +41,20 @@ After clicking **Next** a page similiar the one below will be displayed. This pa
 
 ![Configure stack](images/configure_stack.png)
 
-* Stack name
- * The name of the stack. You can leave
+### Stack name
+
+This field sets the name of the stack. By default Deep3m [CloudFormation][cloudformation] template uses the name **deep3m-stack-vVERSION**, but can be customized if desired. 
+
+**NOTE:** Duplicate stack names are **NOT** allowed so multiple launches will require adjustment of this field.
+
+
+### GPUDiskSize
+
+This field sets the size of the disk on the GPU [EC2][ec2] instance to spin up. The default is **100** gigabytes. 
+
+### GPUInstanceType
+
+This field sets type of [EC2][ec2] instance to spin up. [p3][p3] instances are faster, but more expensive then [p2][p2] instances. See [Pricing][pricing] for current prices.
 
 ## Step 4 Configure stack continued
 
