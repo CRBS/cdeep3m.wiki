@@ -13,7 +13,7 @@ WARNING THIS PAGE MAY CONTAIN ERRORS AND OMISSIONS. IN NO EVENT SHALL WE BE LIAB
 
 [![Launch Deep3m AWS CloudFormation link](https://s3.amazonaws.com/cloudformation-examples/cloudformation-launch-stack.png)](https://console.aws.amazon.com/cloudformation/home?region=us-west-2#/stacks/new?stackName=deep3m-stack-v0-2-0&templateURL=https://s3-us-west-2.amazonaws.com/deep3m-releases/0.2.0/deep3m_v0.2.0_basic_cloudformation.json)
 
-**NOTE:** An [AWS][aws] account is required with access to [p2][p2] and or [p3][p3] instances.
+**NOTE:** An [AWS][aws] account is required with access to [p2][p2] and or [p3][p3] instances. To check if proper EC2 instance accesses [hi](Check-and-increase-AWS-EC2-limits)
 
 
 ## Step 2 Configure stack
