@@ -96,7 +96,9 @@ After clicking on the refresh icon the view should change to a table and a row s
 
 ![CloudFormation console with stack](images/stack_after_refresh.png)
 
-## Step X CloudFormation Table view
+## Step 7 CloudFormation Table view - Waiting for Completion of Stack Creation
+
+To get detailed views of information about the stack being created click in two locations circled in red. Once in the row with the stack (NOT on stack name since that will take you to a detailed view) and once on the icon to bring up the lower detail panel.
 
 ![detailed view](images/detailed_tableview.png)
 
