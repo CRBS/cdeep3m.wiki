@@ -46,11 +46,10 @@ This page lets one configure details about the [CloudFormation][cloudformation] 
 
 ![Configure stack](images/configure_stack.png)
 
-### Stack name
-
-This field sets the name of the stack. By default Deep3m [CloudFormation][cloudformation] template uses the name **deep3m-stack-vVERSION**, but can be customized if desired. 
-
 ![Stack name field](images/configure_stack_stack_name.png)
+
+ This field sets the name of the stack. By default Deep3m [CloudFormation][cloudformation] template uses the name **deep3m-stack-vVERSION**, but can be customized if desired. 
+
 
 **NOTE:** Duplicate stack names are **NOT** allowed so multiple launches will require adjustment of this field.
 
