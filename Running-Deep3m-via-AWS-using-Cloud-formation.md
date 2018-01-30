@@ -29,7 +29,9 @@ This page describes steps to run Deep3m via an [AWS][aws] [EC2][ec2] instance vi
 
 ## Step 2 Click Next button
 
-Clicking the launch image above will open a new window in the browser as seen below. Click the **Next** button circled in red below.
+Clicking the **Launch Stack** icon above will open a new window in the browser as seen below. 
+
+Click the **Next** button circled in red below.
 
 ![Initial create stack page](images/initial_create_stack_page.png)
 
