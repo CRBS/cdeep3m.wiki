@@ -31,7 +31,7 @@ This page describes steps to run Deep3m via an [AWS][aws] [EC2][ec2] instance vi
 
 **WARNING: Running the above CloudFormation stack will result in EC2 charges**
 
-## Step 2 Create Stack Select Template
+## Step 2 Create Stack - Select Template
 
 Clicking the **Launch Stack** icon above will open a new window in the browser as seen below. 
 
@@ -39,7 +39,7 @@ Click the **Next** button circled in red below.
 
 ![Initial create stack page](images/initial_create_stack_page.png)
 
-## Step 3 Configure stack
+## Step 3 Create Stack - Specify Details
 After clicking **Next** a page similiar the one below will be displayed. 
 
 This page lets one configure details about the [CloudFormation][cloudformation] stack. Information about the fields are below this figure. When satisfied with configuration click **Next**
@@ -72,13 +72,12 @@ This page lets one configure details about the [CloudFormation][cloudformation] 
 
 When satisfied with configuration click **Next**
 
-## Step 4 Configure stack continued
-
+## Step 4 Create Stack - Options
 This next page offers more configuration options, but these can be skipped. Just scroll down and click **Next** which circled in red in the figure below:
 
 ![More configuration options](images/options_top.png)
 
-## Step 5 Launch stack
+## Step 5 Create Stack - Review
 
 TODO
 
