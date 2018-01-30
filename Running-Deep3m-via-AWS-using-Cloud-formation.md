@@ -28,6 +28,8 @@ Clicking above will open a new browser window that looks like the following:
 
 ![Initial create stack page](images/initial_create_stack_page.png)
 
+### Click the 'Next' button 
+
 ## Step 2 Configure stack
 
 TODO
