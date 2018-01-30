@@ -87,6 +87,8 @@ This next page (as shown below in figure) lets one review the configuration of t
 
 ## Step 6 Create stack
 
+![CloudFormation Console](images/first_page_after_stack_created.png)
+
 ## Step 7 Ssh to EC2 instance
 
 
