@@ -42,7 +42,9 @@ Click the **Next** button circled in red below.
 ## Step 3 Create Stack - Specify Details
 After clicking **Next** a page similiar the one below will be displayed. 
 
-This page lets one configure details about the [CloudFormation][cloudformation] stack. Information about the fields are below this figure. When satisfied with configuration click **Next**
+This page lets one configure details about the [CloudFormation][cloudformation] stack. Information about the fields are below this figure. 
+
+When satisfied with configuration click **Next** circled in red.
 
 ![Configure stack](images/configure_stack.png)
 
