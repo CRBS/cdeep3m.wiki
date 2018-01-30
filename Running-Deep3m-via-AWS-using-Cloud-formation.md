@@ -8,6 +8,8 @@
 
 This page describes steps to run Deep3m via an [AWS][aws] [EC2][ec2] instance via [CloudFormation][cloudformation].
 
+[Disclaimer](Disclaimer)
+
 
 **WARNING: Running the CloudFormation stack described below will result in EC2 charges**
 
