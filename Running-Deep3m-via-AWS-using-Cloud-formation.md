@@ -69,7 +69,7 @@ When satisfied with configuration click **Next** circled in red.
 
 ![SSH Location field](images/configure_stack_sshlocation.png)
 
- * Sets what [IPV4][ipv4] ip addresses are allowed to access GPU [EC2][ec2] instance. This field expecs an [IPV4 Cidr][ipv4cider]. The default value of **0.0.0.0/0** allows access from everywhere and is **NOT** recommended. It is probably better to set the ip address to the address of your machine. Sites like (https://www.whatismyip.com/) can get retrieve your ip address and the cidr notation for single address is just the address with **/32** added to the end. 
+ * Sets what [IPV4][ipv4] ip addresses are allowed to access GPU [EC2][ec2] instance. This field expecs an [IPV4 Cidr][ipv4cidr]. The default value of **0.0.0.0/0** allows access from everywhere and is **NOT** recommended. It is probably better to set the ip address to the address of your machine. Sites like (https://www.whatismyip.com/) can get retrieve your ip address and the cidr notation for single address is just the address with **/32** added to the end. 
 
 
 When satisfied with configuration click **Next**
