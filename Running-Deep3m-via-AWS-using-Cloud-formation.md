@@ -41,14 +41,15 @@ After clicking **Next** a page similiar the one below will be displayed. This pa
 * Stack name
  * The name of the stack. You can leave
 
+## Step 4 Configure stack continued
 
-## Step 3 Launch stack
+## Step 5 Launch stack
 
 TODO
 
-## Step 4 Create stack
+## Step 6 Create stack
 
-## Step 5 Ssh to EC2 instance
+## Step 7 Ssh to EC2 instance
 
 
 
