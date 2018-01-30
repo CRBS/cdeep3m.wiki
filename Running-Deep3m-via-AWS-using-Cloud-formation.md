@@ -14,7 +14,7 @@ WARNING THIS PAGE MAY CONTAIN ERRORS AND OMISSIONS. IN NO EVENT SHALL WE BE LIAB
 
 * [AWS][aws] account
 * Ability to launch [p2][p2] or [p3][p3] instances. To check [click here.](Check-and-increase-AWS-EC2-limits)
-* An [Ssh][ssh] client
+* An [ssh][ssh] client
 
 ## Step 1 Launch Deep3m CloudFormation template
 
