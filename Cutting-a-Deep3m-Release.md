@@ -56,7 +56,7 @@ git push origin v0.4.0
 
 # Create distributable binaries
 
-From D3R source tree generate the wheel and tar.gz files
+From Deep3m source tree generate the CloudFormation json file and .tar.gz file
 
 ```Bash
 make dist
@@ -64,12 +64,18 @@ make dist
 Under **dist/** will be files such as these:
 
 ```Bash
-TODO
+deep3m-0.2.0/		
+deep3m_0.2.0_basic_cloudformation.json
+deep3m-0.2.0.tar.gz
 ```
+# Releasing to AWS S3
+
+```Bash
+make release
+```
+TODO: Finish
 
 # Documenting release on github
-
-**Be sure to add release notes to HISTORY.rst file in source tree and be sure the text is in restructured text format otherwise it will fail to install on [PyPI][pypi]. To check text [paste it into this site][rstninja]**
 
 1. From https://github.com/slash-segmentation/deep3m click on **releases** link.
 1. Click on the **Draft a new release** button. 
