@@ -4,6 +4,7 @@
 [p3]: https://aws.amazon.com/ec2/instance-types/p3/
 [global_infrastructure]: https://aws.amazon.com/about-aws/global-infrastructure/
 [cloudformation]: https://aws.amazon.com/cloudformation/
+[awsconsole]: https://aws.amazon.com/console/
 [ssh]: https://en.wikipedia.org/wiki/Secure_Shell
 [pricing]: https://aws.amazon.com/ec2/pricing/on-demand/
 [ec2keypair]: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-key-pairs.html
@@ -17,6 +18,17 @@ This page describes steps to delete/shutdown the Deep3m [CloudFormation][cloudfo
 
 
 **WARNING: Until CloudFormation stack is deleted it will still incur EC2 charges**
+
+## Step 1 Navigate to CloudFormation Console
+
+Log in to the [AWS Management Console][awsconsole] and select [CloudFormation][cloudformation] in the Services menu.
+
+## Step 2 Invoke Delete Stack
+
+Check box (circled in red) next to [stack][stack] to delete and click on **"Action"** button (circled in red) and select **"Delete Stack"** as seen in image below
+
+![Delete Stack from CloudFormation console](images/delete_stack.png)
+
 
 
 
