@@ -25,9 +25,15 @@ Log in to the [AWS Management Console][awsconsole] and select [CloudFormation][c
 
 ## Step 2 Invoke Delete Stack
 
-Check box (circled in red) next to [stack][stack] to delete and click on **"Action"** button (circled in red) and select **"Delete Stack"** as seen in image below
+Check box (circled in red) next to [stack][stack] to delete and click on **"Actions"** button (circled in red) and select **"Delete Stack"** as seen in image below. Also be sure to click **"Yes"** on subsequent confirm dialog.
 
 ![Delete Stack from CloudFormation console](images/delete_stack.png)
+
+## Step 3 Stack Deletion in Progress
+
+After confirming deletion of [stack][stack] the status should now show something similar to **"DELETE_IN_PROGRESS"** in status field of [stack][stack] (circled in red below)
+
+![Delete Stack in progress in CloudFormation console](images/delete_stack_in_progress.png)
 
 
 
