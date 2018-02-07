@@ -14,5 +14,48 @@ The image data resides in the **data** [Dataset][dataset] and the mask (or featu
 
 TODO: Add figure showing how images are stored in **data** and **label** datasets
 
+### Stacking
+
+#### V1 through V8
+
+Images are stacked from 0 to n-1
+
+#### V9 through V16
+
+Images are stacked in opposite order n-1 to 0
+
+### Image manipulations
+
+#### V1 & V9
+
+No change
+
+#### V2 & V10
+
+Images are flipped on horizontal access
+
+#### V3 & V11
+
+Images are flipped on vertical access
+
+#### V4 & V12
+
+Images are rotated 90 degrees counter clockwise
+#### V5 & V13
+
+Images are rotated 90 degrees clockwise
+
+#### V6 & V14
+
+Images are rotated 90 degrees counter clockwise and flipped on vertical access
+
+#### V7 & V15
+
+Images are rotated 90 degrees counter clockwise and flipped on horizontal access
+
+#### V8 & V16
+
+Images are rotated 180 degrees counter clockwise
+
 
 
