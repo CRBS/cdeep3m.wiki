@@ -28,6 +28,8 @@ This page describes steps to run Deep3m via an [AWS][aws] [EC2][ec2] instance vi
 
 **Click** the **Launch Stack** icon below to launch the Deep3m CloudFormation template which will spin up 1 EC2 instance:
 
+**Oregon Region:**
+
 [![Launch Deep3m AWS CloudFormation link](https://s3.amazonaws.com/cloudformation-examples/cloudformation-launch-stack.png)](https://console.aws.amazon.com/cloudformation/home?region=us-west-2#/stacks/new?stackName=deep3m-stack-0-7-0&templateURL=https://s3-us-west-2.amazonaws.com/deep3m-releases/0.7.0/deep3m_0.7.0_basic_cloudformation.json)
 
 **WARNING: Running the above CloudFormation stack will result in EC2 charges**
