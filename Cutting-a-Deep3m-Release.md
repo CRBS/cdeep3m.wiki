@@ -49,50 +49,29 @@ bats tests
 
 # Committing code
 
-Before doing a release, the code must be assigned a new version, committed to github, and tagged in the github repo.  
+Before doing a release, the code must be committed to master branch.
 
-First run **git tag** to find the latest version.  Pick the next highest version number.  The tags in github start with **v** because versions cannot start with numeric value.  
 
-**git tag example:**
-
-```Bash
-$ git tag
-v0.2.0
-v0.3.0
-v0.4.0
-```
-
-Now update the **VERSION** with a new version.  Omit the **v** when setting the version. 
-Commit the above changes and push to **master**:
+Now update the **VERSION** file with a new version.
 
 ```Bash
-git commit -m 'message...' VERSION
-git push origin master
+make updateversion
 ```
 
-# Tagging code
+# Creating a release
 
-Now tag source with version:
+The following operations are performed with a **release**
+
+* Master branch is tagged with version from **VERSION** file and pushed to github
+* Distributable source code is created and put under **dist/** folder
+* Cloud formation template .json file is uploaded to AWS S3
+
+To create a release run the command below.
 
 ```Bash
-git tag -a v0.4.0 -m 'Information describing release'
+make release
 ```
 
-Don't worry if you screw up you can add commit more changes, push those changes and then perform **git tag** adding -f flag for change the tag (Warning: don't do this if you have pushed the tag which is the next step)
-
-Push the tag to github:
-
-```Bash
-git push origin v0.4.0
-```
-
-# Create distributable binaries
-
-From Deep3m source tree generate the CloudFormation json file and .tar.gz file
-
-```Bash
-make dist
-```
 Under **dist/** will be files such as these:
 
 ```Bash
@@ -100,12 +79,8 @@ deep3m-0.2.0/
 deep3m_0.2.0_basic_cloudformation.json
 deep3m-0.2.0.tar.gz
 ```
-# Releasing to AWS S3
 
-```Bash
-make release
-```
-TODO: Finish
+
 
 # Documenting release on github
 
