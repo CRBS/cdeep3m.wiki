@@ -66,6 +66,8 @@ The following operations are performed with a **release**
 * Distributable source code is created and put under **dist/** folder
 * Cloud formation template .json file is uploaded to AWS S3
 
+**WARNING:** For this to work, you must be on a Linux box, have access to gitrepo, AWS S3 bucket s3://deep3m-releases/ in us-west-2 with write permission and with AWS cli tools installed and properly configured to us-west-2 on the system.
+
 To create a release run the command below.
 
 ```Bash
