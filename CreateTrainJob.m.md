@@ -36,7 +36,7 @@ correspond to 3 caffe models that need to be trainedas well as two scripts:
 [run_all_train.sh](run_all_train.sh) -- Runs [caffe_train.sh](caffe_train.sh) serially for all 3 models
 ```
 
-### Output from Train.m
+### Output from CreateTrainJob.m
 
 **CreateTrainJob.m** will create the directory specified by the second argument passed into the script **\<output dir\>** and put in several files and directories described below:
 
