@@ -32,7 +32,7 @@ To figure out owner id above calling this on an ami image id got the info needed
 # command below is for ami in us-west-2 aka oregon
 aws ec2 describe-images --image-id ami-bcce6ac4
 ```
-:+1: 
+
 The above worked like a charm. To get the private deep3m repo I decided to add a deploy key to the repo. Here is the private key that lets you clone the repo:
 
 ```Bash
