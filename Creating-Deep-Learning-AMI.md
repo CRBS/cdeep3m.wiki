@@ -24,9 +24,15 @@ Deep Learning AMI with Source Code (CUDA 9, Ubuntu)
 To find it via aws cli:
 
 ```Bash
-aws ec2 describe-images --owner 898082745236 --filters "Name=name,Values=Deep Learning AMI with Source Code v2.0"
+aws ec2 describe-images --owners 898082745236 --filters "Name=name,Values=Deep Learning AMI with Source Code v2.0"
 ```
+To figure out owner id above calling this on an ami image id got the info needed:
 
+```Bash
+# command below is for ami in us-west-2 aka oregon
+aws ec2 describe-images --image-id ami-bcce6ac4
+```
+:+1: 
 The above worked like a charm. To get the private deep3m repo I decided to add a deploy key to the repo. Here is the private key that lets you clone the repo:
 
 ```Bash
