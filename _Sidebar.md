@@ -1,1 +1,1 @@
-### [Running Deep3m via AWS](Running-Deep3m-via-AWS-CloudFormation)
+#### [Run Deep3m via Amazon AWS Cloud](Running-Deep3m-via-AWS-CloudFormation)
