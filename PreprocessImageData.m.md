@@ -1,4 +1,4 @@
-This script takes a stack of images and performs necessary conversions so they can be processed by Deep3M. 
+This script takes a stack of images and performs necessary conversions so they can be processed by CDeep3M. 
 
 **Usage:**
 ```Bash
