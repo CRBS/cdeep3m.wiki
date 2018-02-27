@@ -1,4 +1,4 @@
-This script runs Deep3M training.
+This script runs CDeep3M training.
 
 Usage:
 
@@ -7,9 +7,9 @@ runtraining.sh
 usage: runtraining.sh [-h] [--1fmonly] [--numiterations NUMITERATIONS]
                       augtrainimages trainoutdir
 
-              Version: 0.11.0rc4
+              Version: 0.13.0
 
-              Trains Deep3M model using caffe with training data
+              Trains CDeep3M model using caffe with training data
               passed into script. 
     
 positional arguments:
