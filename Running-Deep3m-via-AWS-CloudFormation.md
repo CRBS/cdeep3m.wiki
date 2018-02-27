@@ -116,6 +116,10 @@ Note the ip address circled in red. This will appear and be available once the [
 
 ![public ip address](images/get_public_address.png)
 
+## Step 10 Connecting to server and running Deep3M
+
+[Click here for instructions on how to run Deep3M with test dataset](Running-training-and-prediction-with-mito-testsample-dataset)
+
 ## Shutting down [CloudFormation stack][stack]
 
 [Click here for instructions on how to shutdown/delete CloudFormation stack created above](Shutting-down-Deep3m-AWS-CloudFormation)
