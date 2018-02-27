@@ -6,6 +6,22 @@
 ssh ubuntu@PublicDNS_VALUEFROM_WEBPAGE_ABOVE
 ```
 
+### Quick and Dirty run
+
+Here are the commands to run once logged into the instance. Below in Steps 2+ are more detailed instructions on what is happening.
+
+```Bash
+cd ~
+PreprocessTrainingData.m ~/cdeep3m/mito_testsample/training/images/ ~/cdeep3m/mito_testsample/training/labels/ ~/mito_testaugtrain
+runtraining.sh --numiterations 20 ~/mito_testaugtrain ~/train_out
+PreprocessImageData.m ~/cdeep3m/mito_testsample/testset/ ~/mito_testaugimages
+runprediction.sh ~/train_out/ ~/mito_testaugimages/ ~/predictout
+EnsemblePredictions.m ~/predictout/1fm ~/predictout/3fm ~/predictout/5fm ~/predictout/ensembled
+# results are in ~/predictout/ensembled
+ls ~/predictout/ensembled
+```
+
+
 ### Step 2) Run PreprocessTrainingData.m
 
 ```Bash
@@ -148,3 +164,7 @@ Running 1fm predict 1 package(s) to process
 ```
 
 ### Step 6) Run EnsemblePredictions.m
+
+```Bash
+EnsemblePredictions.m ~/predictout/1fm ~/predictout/3fm ~/predictout/5fm ~/predictout/ensembled
+```
