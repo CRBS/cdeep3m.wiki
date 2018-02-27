@@ -2,7 +2,7 @@
 [ann]: https://en.wikipedia.org/wiki/Artificial_neural_network
 ### Augmented Training data
 
-Is a **Package** where within each [hdf5][hdf5] **.h5** file are two groups **data/** and **labels/** containing the image data and the training labels respectively. TODO: describe this way better. 
+Is a **Package** where within each [hdf5][hdf5] **.h5** file are two groups **data/** and **labels/** containing the image data and the training labels respectively. T
 
 ### Augmented Image data
 
@@ -37,5 +37,5 @@ Using the **Trained Model** on real images to segment desired features from imag
 
 ### Train
 
-The process of teaching the [Artificial neural network][ann]. For Deep3m, it involves running caffe with the model in this source tree on training data to learn how to segment desired features from images. This knowledge is stored in a set of files known as a **Trained Model**
+The process of teaching the [Artificial neural network][ann]. For CDeep3M, it involves running caffe with the model in this source tree on training data to learn how to segment desired features from images. This knowledge is stored in a set of files known as a **Trained Model**
 
