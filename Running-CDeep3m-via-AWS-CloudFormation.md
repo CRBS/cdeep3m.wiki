@@ -122,5 +122,5 @@ Note the ip address circled in red. This will appear and be available once the [
 
 ## Shutting down [CloudFormation stack][stack]
 
-[Click here for instructions on how to shutdown/delete CloudFormation stack created above](Shutting-down-Deep3m-AWS-CloudFormation)
+[Click here for instructions on how to shutdown/delete CloudFormation stack created above](Shutting-down-CDeep3M-AWS-CloudFormation)
 
