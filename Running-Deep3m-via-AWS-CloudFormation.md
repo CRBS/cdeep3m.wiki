@@ -24,13 +24,13 @@ This page describes steps to run Deep3m via an [AWS][aws] [EC2][ec2] instance vi
 * Ability to launch [p2][p2] or [p3][p3] instances. To check [click here.](Check-and-increase-AWS-EC2-limits)
 * A [ssh][ssh] client
 
-## Step 1 Launch Deep3m CloudFormation Create Stack
+## Step 1 Launch CDeep3m CloudFormation Create Stack
 
-**Click** the **Launch Stack** icon below to launch the Deep3m CloudFormation template which will spin up 1 EC2 instance:
+**Click** the **Launch Stack** icon below to launch the CDeep3m CloudFormation template which will spin up 1 EC2 instance:
 
 **Oregon Region:**
 
-[![Launch Deep3m AWS CloudFormation link](https://s3.amazonaws.com/cloudformation-examples/cloudformation-launch-stack.png)](https://console.aws.amazon.com/cloudformation/home?region=us-west-2#/stacks/new?stackName=deep3m-stack-0-11-0rc4&templateURL=https://s3-us-west-2.amazonaws.com/deep3m-releases/0.11.0rc4/deep3m_0.11.0rc4_basic_cloudformation.json)
+[![Launch CDeep3m AWS CloudFormation link](https://s3.amazonaws.com/cloudformation-examples/cloudformation-launch-stack.png)](https://console.aws.amazon.com/cloudformation/home?region=us-west-2#/stacks/new?stackName=cdeep3m-stack-0-13-0&templateURL=https://s3-us-west-2.amazonaws.com/cdeep3m-releases/0.13.0/cdeep3m_0.13.0_basic_cloudformation.json)
 
 **WARNING: Running the above CloudFormation stack will result in EC2 charges**
 
@@ -53,7 +53,7 @@ When satisfied with configuration click **Next** circled in red.
 
 ![Stack name field](images/configure_stack_stack_name.png)
 
- * This field sets the name of the stack. By default Deep3m [CloudFormation][cloudformation] template uses the name **deep3m-stack-vVERSION**, but can be customized if desired. 
+ * This field sets the name of the stack. By default CDeep3m [CloudFormation][cloudformation] template uses the name **deep3m-stack-vVERSION**, but can be customized if desired. 
 
 
 **NOTE:** Duplicate stack names are **NOT** allowed so multiple launches will require adjustment of this field.
