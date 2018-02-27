@@ -1,4 +1,4 @@
-This script takes a stack of images and labels performs necessary conversions so they can be used as training data for Deep3M. 
+This script takes a stack of images and labels performs necessary conversions so they can be used as training data for CDeep3M. 
 
 **Usage:**
 ```Bash
