@@ -1,4 +1,4 @@
-This page documents the steps to create an Amazon AMI image with deepEM3D and the special version of caffe installed and working. 
+This page documents the steps to create an Amazon AMI image with CDeep3M and the special version of caffe installed and working. 
 
 WARNING THIS PAGE MAY CONTAIN ERRORS, FOLLOW INSTRUCTIONS AT YOUR OWN RISK!!!
 
@@ -33,7 +33,7 @@ To figure out owner id above calling this on an ami image id got the info needed
 aws ec2 describe-images --image-id ami-bcce6ac4
 ```
 
-The above worked like a charm. To get the private deep3m repo I decided to add a deploy key to the repo. Here is the private key that lets you clone the repo:
+The above worked like a charm. To get the private cdeep3m repo I decided to add a deploy key to the repo. Here is the private key that lets you clone the repo:
 
 ```Bash
 -----BEGIN RSA PRIVATE KEY-----
@@ -65,19 +65,19 @@ kskgvWfqxWq436ehaO/2UIYfqr5J6+Z+SrA0s6TICr4zm9c80kt5Lg==
 -----END RSA PRIVATE KEY-----
 ```
 
-Basically put that key on the remote EC2 instance here /home/ubuntu/.ssh/deep3m_deploy and run this command to clone the deep3m repo:
+Basically put that key on the remote EC2 instance here /home/ubuntu/.ssh/cdeep3m_deploy and run this command to clone the cdeep3m repo:
 
-**NOTE:** Be sure to run chmod 0600 /home/ubuntu/.ssh/deep3m_deploy
+**NOTE:** Be sure to run chmod 0600 /home/ubuntu/.ssh/cdeep3m_deploy
 
 ```Bash
-chmod 0600 /home/ubuntu/.ssh/deep3m_deploy
-GIT_SSH_COMMAND='ssh -i /home/ubuntu/.ssh/deep3m_deploy' git clone git@github.com:slash-segmentation/deep3m.git
+chmod 0600 /home/ubuntu/.ssh/cdeep3m_deploy
+GIT_SSH_COMMAND='ssh -i /home/ubuntu/.ssh/cdeep3m_deploy' git clone git@github.com:slash-segmentation/cdeep3m.git
 ```
 
-Set the path to deep3m in .bashrc
+Set the path to cdeep3m in .bashrc
 
 ```Bash
-echo "export PATH=$PATH:/home/ubuntu/deep3m" >> ~/.bashrc
+echo "export PATH=$PATH:/home/ubuntu/cdeep3m" >> ~/.bashrc
 echo "export PS1="$ " >> ~/.bashrc
 ```
 
