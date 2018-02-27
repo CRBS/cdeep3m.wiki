@@ -1,6 +1,6 @@
 [caffe]: http://caffe.berkeleyvision.org/
 
-This page provides documentation on how to run Deep3m training using **CreateTrainJob.m** script. The **CreateTrainJob.m** script calls [caffe][caffe] to train models using training data provided. 
+This page provides documentation on how to run CDeep3M training using **CreateTrainJob.m** script. The **CreateTrainJob.m** script calls [caffe][caffe] to train models using training data provided. 
 
 WARNING THIS PAGE MAY CONTAIN ERRORS AND ARE NOT LIABLE FOR ANY DAMAGES, FOLLOW THESE INSTRUCTIONS AT YOUR OWN RISK.
 
@@ -18,7 +18,7 @@ This document assumes you have already connected to an EC2 instance running a p3
 Example usage:
 
 ```Bash
-cd ~deep3m
+cd ~cdeep3m
 ./CreateTrainJob.m ../foo ../out
 ```
 
