@@ -1,1 +1,1 @@
-[Run Deep3m via Amazon AWS Cloud](Running-Deep3m-via-AWS-CloudFormation)
+[Run CDeep3m via Amazon AWS Cloud](Running-CDeep3m-via-AWS-CloudFormation)
