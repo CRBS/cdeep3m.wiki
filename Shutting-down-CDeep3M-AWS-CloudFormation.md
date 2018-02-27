@@ -12,7 +12,7 @@
 [ipv4]: https://en.wikipedia.org/wiki/IPv4
 [stack]: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/stacks.html
 
-This page describes steps to delete/shutdown the Deep3m [CloudFormation][cloudformation] stack.
+This page describes steps to delete/shutdown the CDeep3M [CloudFormation][cloudformation] stack.
 
 [Disclaimer](Disclaimer)
 
