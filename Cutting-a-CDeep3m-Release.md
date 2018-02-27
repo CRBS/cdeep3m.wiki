@@ -77,16 +77,16 @@ make release
 Under **dist/** will be files such as these:
 
 ```Bash
-deep3m-0.2.0/		
-deep3m_0.2.0_basic_cloudformation.json
-deep3m-0.2.0.tar.gz
+cdeep3m-0.13.0/		
+cdeep3m_0.13.0_basic_cloudformation.json
+cdeep3m-0.13.0.tar.gz
 ```
 
 
 
 # Documenting release on github
 
-1. From https://github.com/slash-segmentation/deep3m click on **releases** link.
+1. From https://github.com/slash-segmentation/cdeep3m click on **releases** link.
 1. Click on the **Draft a new release** button. 
 1. In the **Tag version** field select the version set above.
 1. Enter a release title and describe changes in release copying notes put into **HISTORY.rst**.
