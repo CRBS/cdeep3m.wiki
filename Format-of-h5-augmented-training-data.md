@@ -10,7 +10,7 @@ This page describes the format of the [HDF5][hdf5] **.h5** augmented training da
 ## Format of individual **.h5** file
 
 
-The image data resides in the **data** [Dataset][dataset] and the mask (or features to segment) reside in the **label** [Dataset][dataset] in the following format:
+The image data resides in the **data** [Dataset][dataset] and the mask (or features to segment) reside in the **label** [Dataset][dataset]. For the augmented images there is **NO** **label** dataset.
 
 TODO: Add figure showing how images are stored in **data** and **label** datasets
 
