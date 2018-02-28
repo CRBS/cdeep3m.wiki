@@ -1,6 +1,6 @@
 ## Training with test dataset on Cloud
 
-The following instructions use the mito_testsample dataset stored with this repository as an example on how to perform the entire process from training through prediction. Although this training dataset is too small to offer good segmentation, it is quick to process so one can try all the steps without long periods of waiting.  
+The following instructions use the **mito_testsample** dataset stored with this repository as an example on how to perform the entire process from training through prediction. Although this training dataset is too small to offer good segmentation, it is quick to process so one can try all the steps without long periods of waiting.  
 
 **[To just try prediction with a pre-trained mitochrondria model click here](Running-prediction-with-pre-trained-mito-dataset)**
 
