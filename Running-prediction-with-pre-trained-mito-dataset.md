@@ -23,6 +23,8 @@ ls ~/predictout/ensembled
 
 ### Step 2) Run PreprocessImageData.m
 
+This step converts the png image files in **~/cdeep3m/mito_testsample/testset/** to hdf5 format. 
+
 ```Bash
 PreprocessImageData.m ~/cdeep3m/mito_testsample/testset/ ~/mito_testaugimages
 ```
@@ -51,6 +53,8 @@ Data stored in:
 ```
 
 ### Step 3) Run runprediction.sh
+
+This step runs caffe prediction writing results to **~/predictout** directory.
 
 ```Bash
 runprediction.sh ~/train_out/ ~/mito_testaugimages/ ~/predictout
@@ -99,7 +103,6 @@ Have a nice day!
 ```
 
 ### Step 4) Run EnsemblePredictions.m
-
 
 Merges segmentations from 1fm, 3fm, and 5fm models. Final segmentations will be put in directory specified by last argument to **EnsemblePredictions.m** in case below its **~/predictout/ensembled which will contain a set of png files.
 
