@@ -24,7 +24,7 @@ ls ~/predictout30k/ensembled
 
 ### Step 2) Run PreprocessImageData.m
 
-This step converts the png image files in **~/cdeep3m/mito_testsample/testset/** to hdf5 format and for the small test dataset takes only seconds to run.
+This step converts the png image files in **~/cdeep3m/mito_testsample/testset/** to hdf5 format and for the small test dataset takes 10-20 seconds to run.
 
 ```Bash
 PreprocessImageData.m ~/cdeep3m/mito_testsample/testset/ ~/mito_testaugimages
@@ -55,7 +55,7 @@ Data stored in:
 
 ### Step 3) Run runprediction.sh
 
-This step runs caffe prediction writing results to **~/predictout30k** directory.
+This step runs caffe prediction writing results to **~/predictout30k** directory and takes about 3-5 minutes.
 
 ```Bash
 runprediction.sh ~/train_out/ ~/mito_testaugimages/ ~/predictout30k
@@ -105,7 +105,7 @@ Have a nice day!
 
 ### Step 4) Run EnsemblePredictions.m
 
-Merges segmentations from 1fm, 3fm, and 5fm models. Final segmentations will be put in directory specified by last argument to **EnsemblePredictions.m** in case below its **~/predictout30k/ensembled** which will contain a set of 8-bit grayscale png files where pixel intensity denotes likelihood of feature that model was trained to detect.
+Merges segmentations from 1fm, 3fm, and 5fm models. Final segmentations will be put in directory specified by last argument to **EnsemblePredictions.m** in case below its **~/predictout30k/ensembled** which will contain a set of 8-bit grayscale png files where pixel intensity denotes likelihood of feature that model was trained to detect. This step only takes a few seconds to run.
 
 ```Bash
 EnsemblePredictions.m ~/predictout30k/1fm ~/predictout30k/3fm ~/predictout30k/5fm ~/predictout30k/ensembled
