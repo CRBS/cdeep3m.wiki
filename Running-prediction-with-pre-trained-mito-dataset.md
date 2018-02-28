@@ -21,3 +21,105 @@ EnsemblePredictions.m ~/predictout/1fm ~/predictout/3fm ~/predictout/5fm ~/predi
 ls ~/predictout/ensembled
 ```
 
+### Step 2) Run PreprocessImageData.m
+
+```Bash
+PreprocessImageData.m ~/cdeep3m/mito_testsample/testset/ ~/mito_testaugimages
+```
+
+Output:
+
+```Bash
+octave: X11 DISPLAY environment variable not set
+octave: disabling GUI features
+Starting Image Augmentation
+Check image size of:
+/home/ubuntu/cdeep3m/mito_testsample/testset/
+Reading file: /home/ubuntu/cdeep3m/mito_testsample/testset/images.040.png
+warning: your version of GraphicsMagick limits images to 16 bits per pixel
+Reading file: /home/ubuntu/cdeep3m/mito_testsample/testset/images.044.png
+Padding images
+.
+.
+.
+Saving: /home/ubuntu/mito_testaugimages/Pkg001_Z01/test_data_full_stacks_v16.h5
+Elapsed time is 1.75296 seconds.
+Image Augmentation completed
+Created 1 packages in x/y with 1 z-stacks
+Data stored in:
+ /home/ubuntu/mito_testaugimages
+```
+
+### Step 3) Run runprediction.sh
+
+```Bash
+runprediction.sh ~/train_out/ ~/mito_testaugimages/ ~/predictout
+```
+Output:
+
+```Bash
+octave: X11 DISPLAY environment variable not set
+octave: disabling GUI features
+Verifying input training data is valid ... skipping check, TODO need to fix this.
+Verifying image data and getting Pkg folders ... skipping check, TODO need to fix this.
+Creating output directories and creating run scripts ... success
+A new directory has been created: /home/ubuntu/predictout
+In this directory are 3 directories 1fm,3fm,5fm which
+will contain the results from running prediction with caffe
+There are also two scripts:
+caffe_predict.sh -- Runs caffe prediction single model
+run_all_predict.sh -- Runs caffe_predict.sh serially for all 3 models
+Running Prediction
+Trained Model Dir: /home/ubuntu/sbem/mitochrondria/xy5.9nm40nmz/2000iterations_train_out
+Image Dir: /home/ubuntu/mito_testaugimages/
+Running 1fm predict 1 package(s) to process
+  Processing Pkg001_Z01 1 of 1 ................
+Running StartPostprocessing.m /home/ubuntu/predictout/1fm/Pkg001_Z01
+Running Merge_LargeData.m /home/ubuntu/predictout/1fm
+real 71.41
+user 45.18
+sys 25.91
+Running 3fm predict 1 package(s) to process
+  Processing Pkg001_Z01 1 of 1 ................
+Running StartPostprocessing.m /home/ubuntu/predictout/3fm/Pkg001_Z01
+Running Merge_LargeData.m /home/ubuntu/predictout/3fm
+real 93.30
+user 67.20
+sys 26.18
+Running 5fm predict 1 package(s) to process
+  Processing Pkg001_Z01 1 of 1 ................
+Running StartPostprocessing.m /home/ubuntu/predictout/5fm/Pkg001_Z01
+Running Merge_LargeData.m /home/ubuntu/predictout/5fm
+real 93.36
+user 66.43
+sys 27.02
+Prediction has completed. Have a nice day!
+Prediction has completed. Results are stored in /home/ubuntu/predictout
+Have a nice day!
+```
+
+### Step 4) Run EnsemblePredictions.m
+
+```Bash
+EnsemblePredictions.m ~/predictout/1fm ~/predictout/3fm ~/predictout/5fm ~/predictout/ensembled
+```
+
+Output:
+
+```Bash
+octave: X11 DISPLAY environment variable not set
+octave: disabling GUI features
+warning: your version of GraphicsMagick limits images to 16 bits per pixel
+warning: called from
+    imformats>default_formats at line 256 column 11
+    imformats at line 79 column 3
+    imageIO at line 106 column 11
+    imread at line 106 column 30
+    /home/ubuntu/cdeep3m/EnsemblePredictions.m at line 50 column 31
+Saving Image # 1 of 5: /home/ubuntu/predictout/ensembled/Segmented_0001.png
+Saving Image # 2 of 5: /home/ubuntu/predictout/ensembled/Segmented_0002.png
+Saving Image # 3 of 5: /home/ubuntu/predictout/ensembled/Segmented_0003.png
+Saving Image # 4 of 5: /home/ubuntu/predictout/ensembled/Segmented_0004.png
+Saving Image # 5 of 5: /home/ubuntu/predictout/ensembled/Segmented_0005.png
+Elapsed time for merging predictions is 000002 seconds.
+```
