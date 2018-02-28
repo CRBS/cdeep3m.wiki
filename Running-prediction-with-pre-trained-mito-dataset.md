@@ -134,7 +134,7 @@ The final results can be seen when running **ls**
 
 ```Bash
 ls ~/predictout/ensembled
-``
+```
 
 Output:
 
