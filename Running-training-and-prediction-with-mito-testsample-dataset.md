@@ -4,7 +4,7 @@ The following instructions use the **mito_testsample** dataset stored with this 
 
 **[To just try prediction with a pre-trained mitochrondria model click here](Running-prediction-with-pre-trained-mito-dataset)**
 
-### Step 1) Connect via ssh to instance created by these instructions [Running CDeep3M via AWS CloudFormation](Running-CDeep3m-via-AWS-CloudFormation)
+### Step 1) Connect via ssh to instance created by these [instructions](Running-CDeep3m-via-AWS-CloudFormation)
 
 ```Bash
 ssh ubuntu@PublicDNS_VALUEFROM_WEBPAGE_ABOVE
