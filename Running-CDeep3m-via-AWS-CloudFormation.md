@@ -16,7 +16,7 @@ This page describes steps to run Deep3m via an [AWS][aws] [EC2][ec2] instance vi
 [Disclaimer](Disclaimer)
 
 
-**WARNING: Running the CloudFormation stack described below will result in EC2 charges (0.9-3$ per hour runtime)**
+**WARNING: Running the CloudFormation stack described below will result in EC2 charges ($0.9-$3 per hour runtime)**
 
 ## Prerequisites
 
