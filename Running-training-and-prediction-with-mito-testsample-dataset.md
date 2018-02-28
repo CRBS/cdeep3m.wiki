@@ -67,7 +67,9 @@ Training data stored in /home/ubuntu/mito_testaugtrain
 For training your model please run CreateTrainJob.m /home/ubuntu/mito_testaugtrain <desired output directory>
 ```
 
-### Step 3) Run runtraining.sh 
+### Step 3) Run [runtraining.sh](runtraining.sh)
+
+Run **[runtraining.sh](runtraining.sh)** to train CDeep3M and created trained models.
 
 ```Bash
 runtraining.sh --numiterations 100 ~/mito_testaugtrain ~/train_out
