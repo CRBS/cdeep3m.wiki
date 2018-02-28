@@ -28,6 +28,8 @@ ls ~/predictout/ensembled
 
 ### Step 2) Run PreprocessTrainingData.m
 
+[More information about PreprocessTrainingData.m can be found here](PreprocessTrainingData.m)
+
 ```Bash
 cd ~
 PreprocessTrainingData.m ~/cdeep3m/mito_testsample/training/images/ ~/cdeep3m/mito_testsample/training/labels/ ~/mito_testaugtrain
@@ -108,6 +110,8 @@ Have a nice day!
 ```
 
 ### Step 4) Run PreprocessImageData.m
+
+[More information about PreprocessImageData.m can be found here](PreprocessImageData.m)
 
 ```Bash
 PreprocessImageData.m ~/cdeep3m/mito_testsample/testset/ ~/mito_testaugimages
