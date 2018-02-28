@@ -120,7 +120,9 @@ Note the ip address circled in red. This will appear and be available once the [
 
 [Click here for instructions on how to run Deep3M with test dataset](Running-training-and-prediction-with-mito-testsample-dataset)
 
-## Shutting down [CloudFormation stack][stack]
+## Shutting down CloudFormation stack
+
+**WARNING:** Until this operation described below is done AWS charges will continue to acrue
 
 [Click here for instructions on how to shutdown/delete CloudFormation stack created above](Shutting-down-CDeep3M-AWS-CloudFormation)
 
