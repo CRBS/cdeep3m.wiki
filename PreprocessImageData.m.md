@@ -37,6 +37,8 @@ de_augmentation_info.mat
 
 ## test_data_full_stacks_v##.h5 files
 
-Under each **Pkg###_Z##/** directory are **16** hdf5 **.h5** files. [A description of format of .h5 output files can be found here](Format-of-h5-augmented-training-data)
+Under each **Pkg###_Z##/** directory are **16** hdf5 **.h5** files. 
+
+A description of format of .h5 output files can be found [here](Format-of-h5-augmented-training-data)
 
 ## Pkg###_Z## directories
