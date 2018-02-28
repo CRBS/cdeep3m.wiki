@@ -2,7 +2,8 @@
 
 These steps skip the training and go straight to prediction by using a 30,000 iteration pretrained mitochrondria model. 
 
-### Step 1) Connect via ssh to instance created from link above
+### Step 1) Connect via ssh to instance created by these [instructions](Running-CDeep3m-via-AWS-CloudFormation)
+
 
 ```Bash
 ssh ubuntu@PublicDNS_VALUEFROM_WEBPAGE_ABOVE
