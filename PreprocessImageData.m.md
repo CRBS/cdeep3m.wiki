@@ -2,6 +2,7 @@
 
 This script takes a stack of images and performs necessary conversions so they can be processed by CDeep3M. 
 
+
 **Usage:**
 ```Bash
 Use -> PreProcessImageData /ImageData/EMdata1/ /ImageData/AugmentedEMData/
@@ -71,3 +72,7 @@ Under each **Pkg###_Z##/** directory are **16** hdf5 **.h5** files.
 A description of format of .h5 output files can be found [here](Format-of-h5-augmented-training-data)
 
 ## Pkg###_Z## directories
+
+CDeep3M can only process image stacks of 1,024 x 1,024 pixels by 100 slices. This tool will break up larger image volumes into separate stacks that are put in these PkgXXX_ZYY directories, where XXX is the package number 
+ in and the YY is the Z offset.
+
