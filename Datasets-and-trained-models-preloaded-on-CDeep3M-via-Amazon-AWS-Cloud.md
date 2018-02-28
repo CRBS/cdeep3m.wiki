@@ -8,6 +8,10 @@ This dataset is also distributed with the CDeep3M source code as well as the rel
 
 **Location on virtual machine:** /home/ubuntu/cdeep3m/mito_testsample
 
+* testset -- contains 5 test images
+* images -- contains 20 training images
+* labels -- contains 20 label images that tell CDeep3M what features in the training images to segment.
+
 **Output of tree command on directory**
 
 ```Bash
