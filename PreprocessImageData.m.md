@@ -1,3 +1,5 @@
+[octave]: https://www.gnu.org/software/octave/
+
 This script takes a stack of images and performs necessary conversions so they can be processed by CDeep3M. 
 
 **Usage:**
@@ -34,6 +36,33 @@ de_augmentation_info.mat
 ```
 
 ## de_augmentation_info.mat file
+
+Binary file in [Octave's][octave] binary data format that contains information about the **Pkg###_Z##** directories.
+
+Structure when loaded via [Octave][octave]
+```Bash
+>> load('de_augmentation_info.mat')
+>> res = load('de_augmentation_info.mat')
+res =
+
+  scalar structure containing the fields:
+
+    packages = 
+    {
+      [1,1] =
+
+            1   1024      1   1024
+
+    }
+    num_of_pkg =  1
+    imagesize =
+
+       1024   1024      5
+
+    z_blocks =
+
+       1   5
+```
 
 ## test_data_full_stacks_v##.h5 files
 
