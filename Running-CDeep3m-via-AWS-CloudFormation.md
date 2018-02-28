@@ -43,7 +43,7 @@ Click the **Next** button circled in red below.
 ![Initial create stack page](images/initial_create_stack_page.png)
 
 ## Step 3 Create Stack - Specify Details
-After clicking **Next** a page similiar the one below will be displayed. 
+After clicking **Next** a page similiar to the one below will be displayed. 
 
 This page lets one configure details about the [CloudFormation][cloudformation] stack. Information about the fields are below this figure. 
 
