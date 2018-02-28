@@ -130,3 +130,15 @@ Saving Image # 4 of 5: /home/ubuntu/predictout/ensembled/Segmented_0004.png
 Saving Image # 5 of 5: /home/ubuntu/predictout/ensembled/Segmented_0005.png
 Elapsed time for merging predictions is 000002 seconds.
 ```
+The final results can be seen when running **ls**
+
+```Bash
+ls ~/predictout/ensembled
+``
+
+Output:
+
+```Bash
+Segmented_0001.png  Segmented_0003.png  Segmented_0005.png
+Segmented_0002.png  Segmented_0004.png
+```
