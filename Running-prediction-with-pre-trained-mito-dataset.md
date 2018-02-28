@@ -100,6 +100,9 @@ Have a nice day!
 
 ### Step 4) Run EnsemblePredictions.m
 
+
+Merges segmentations from 1fm, 3fm, and 5fm models. Final segmentations will be put in directory specified by last argument to **EnsemblePredictions.m** in case below its **~/predictout/ensembled which will contain a set of png files.
+
 ```Bash
 EnsemblePredictions.m ~/predictout/1fm ~/predictout/3fm ~/predictout/5fm ~/predictout/ensembled
 ```
