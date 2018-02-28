@@ -1,3 +1,5 @@
+[caffe]: http://caffe.berkeleyvision.org
+
 This script runs CDeep3M training to generated what is known as a trained model. In the case of CDeep3M we are actually training 3 separate models which will be described below. 
 
 This script is actually a wrapper that invokes [CreateTrainJob.m](CreateTrainJob.m) and [run_all_train.sh](run_all_train.sh)
@@ -65,7 +67,7 @@ These directories contain the trained models and each one has an identical struc
 │   └── valid_file.txt
 ```
 
-The actual trained model resides under **#fm/trainedmodel** in the **.caffemodel** file. The other file **.solverstate** is needed to resume training, but not needed for prediction.
+The actual trained model resides under **#fm/trainedmodel** in the **.caffemodel** file. The other file **.solverstate** is needed to resume training, but not needed for prediction. The **###** in the **.caffemodel** and **.solverstate** denote the iteration of the model file. As [caffe][caffe] trains multiple **.caffemodel** files will be output so in this **#fm/trainedmodel** can exist multiple files at different iterations of completion. 
 
 
 
