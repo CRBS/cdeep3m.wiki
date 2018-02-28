@@ -71,13 +71,13 @@ mito_testsample/
 
 ## Large Mitochrondria dataset with pre-trained model
 
-This dataset comprises of 80 training images and labels as well as a model trained with 30,000 iterations by CDeep3M **runtraining.sh**
+This dataset comprises of 80 training images and labels as well as a model trained with 30,000 iterations by CDeep3M **[runtraining.sh](runtraining.sh)**
 
 **Location on virtual machine:** /home/ubuntu/cdeep3m/sbem
 
 * **sbem/mitochrondria/xy5.9nm40nmz/images** -- 80 training images
 * **sbem/mitochrondria/xy5.9nm40nmz/labels** -- 80 training labels
-* **sbem/mitochrondria/xy5.9nm40nmz/30000iterations_train_out** -- trained model that has structure like output of **runtraining.sh** so it can be used as input for **runprediction.sh**
+* **sbem/mitochrondria/xy5.9nm40nmz/30000iterations_train_out** -- trained model that has structure like output of **[runtraining.sh](runtraining.sh)** so it can be used as input for **runprediction.sh**
 
 
 **Output of tree command on directory**
