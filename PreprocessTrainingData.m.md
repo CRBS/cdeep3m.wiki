@@ -4,6 +4,8 @@ This script takes a stack of images and labels performs necessary conversions so
 ```Bash
 Use -> PreprocessTrainingData /ImageData/training/images/ /ImageData/training/labels/ /ImageData/augmentedtraining/
 ```
+Images and labels should be in format described [here](Format-of-input-image-training-data)
+
 
 [Description of format of .h5 output files can be found here](Format-of-h5-augmented-training-data)
 
