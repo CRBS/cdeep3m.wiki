@@ -39,3 +39,6 @@ Using the **Trained Model** on real images to segment desired features from imag
 
 The process of teaching the [Artificial neural network][ann]. For CDeep3M, it involves running caffe with the model in this source tree on training data to learn how to segment desired features from images. This knowledge is stored in a set of files known as a **Trained Model**
 
+### Trained Model
+
+For CDeep3M this is the stored knowledge on how to segment desired features from images. The model comprises (in case of CDeep3M 3 separate models) is stored in **.caffemodel** files and is created by invocation of **[runtraining.sh](runtraining.sh)** script that is part of CDeep3M.
