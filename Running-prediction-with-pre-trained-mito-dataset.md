@@ -24,7 +24,7 @@ ls ~/predictout/ensembled
 
 ### Step 2) Run PreprocessImageData.m
 
-This step converts the png image files in **~/cdeep3m/mito_testsample/testset/** to hdf5 format. 
+This step converts the png image files in **~/cdeep3m/mito_testsample/testset/** to hdf5 format and for the small test dataset takes only seconds to run.
 
 ```Bash
 PreprocessImageData.m ~/cdeep3m/mito_testsample/testset/ ~/mito_testaugimages
@@ -81,23 +81,23 @@ Running 1fm predict 1 package(s) to process
   Processing Pkg001_Z01 1 of 1 ................
 Running StartPostprocessing.m /home/ubuntu/predictout/1fm/Pkg001_Z01
 Running Merge_LargeData.m /home/ubuntu/predictout/1fm
-real 71.41
-user 45.18
-sys 25.91
+real 140.78
+user 52.74
+sys 26.08
 Running 3fm predict 1 package(s) to process
   Processing Pkg001_Z01 1 of 1 ................
 Running StartPostprocessing.m /home/ubuntu/predictout/3fm/Pkg001_Z01
 Running Merge_LargeData.m /home/ubuntu/predictout/3fm
-real 93.30
-user 67.20
-sys 26.18
+real 95.75
+user 66.90
+sys 27.04
 Running 5fm predict 1 package(s) to process
   Processing Pkg001_Z01 1 of 1 ................
 Running StartPostprocessing.m /home/ubuntu/predictout/5fm/Pkg001_Z01
 Running Merge_LargeData.m /home/ubuntu/predictout/5fm
-real 93.36
-user 66.43
-sys 27.02
+real 97.15
+user 67.03
+sys 26.78
 Prediction has completed. Have a nice day!
 Prediction has completed. Results are stored in /home/ubuntu/predictout
 Have a nice day!
