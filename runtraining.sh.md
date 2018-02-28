@@ -1,4 +1,4 @@
-This script runs CDeep3M training.
+This script runs CDeep3M training to generated what is known as a trained model. This script is actually a wrapper that invokes [CreateTrainJob.m](CreateTrainJob.m) and [run_all_train.sh](run_all_train.sh)
 
 Usage:
 
@@ -20,5 +20,4 @@ optional arguments:
   -h, --help           show this help message and exit
   --1fmonly            Only train 1fm model
   --numiterations      Number of training iterations to run (default 2000)
-
 ```
