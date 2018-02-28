@@ -10,7 +10,7 @@ ssh ubuntu@PublicDNS_VALUEFROM_WEBPAGE_ABOVE
 
 ### Quick and Dirty run
 
-Here are the commands to run once logged into the instance. Below in Steps 2+ are more detailed instructions on what is happening.
+Here are the commands to run once logged into the instance. Below in Steps 2+ are more detailed instructions on what is happening. The commands below will take 15 minutes to run on p2.xlarge and even less on p3.2xlarge instance.
 
 ```Bash
 cd ~
