@@ -1,6 +1,6 @@
 ## Training with pretrained mitochrondria model
 
-These steps skip the training and go straight to prediction by using a 2,000 pretrained mitochrondria model. 
+These steps skip the training and go straight to prediction by using a 30,000 iteration pretrained mitochrondria model. 
 
 ### Step 1) Connect via ssh to instance created from link above
 
@@ -15,7 +15,7 @@ Here are the commands to run once logged into the instance. Below in Steps 2+ ar
 ```Bash
 cd ~
 PreprocessImageData.m ~/cdeep3m/mito_testsample/testset/ ~/mito_testaugimages
-runprediction.sh ~/sbem/mitochrondria/xy5.9nm40nmz/2000iterations_train_out ~/mito_testaugimages/ ~/predictout
+runprediction.sh ~/sbem/mitochrondria/xy5.9nm40nmz/30000iterations_train_out ~/mito_testaugimages/ ~/predictout
 EnsemblePredictions.m ~/predictout/1fm ~/predictout/3fm ~/predictout/5fm ~/predictout/ensembled
 # results are in ~/predictout/ensembled
 ls ~/predictout/ensembled
@@ -70,7 +70,7 @@ There are also two scripts:
 caffe_predict.sh -- Runs caffe prediction single model
 run_all_predict.sh -- Runs caffe_predict.sh serially for all 3 models
 Running Prediction
-Trained Model Dir: /home/ubuntu/sbem/mitochrondria/xy5.9nm40nmz/2000iterations_train_out
+Trained Model Dir: /home/ubuntu/sbem/mitochrondria/xy5.9nm40nmz/30000iterations_train_out
 Image Dir: /home/ubuntu/mito_testaugimages/
 Running 1fm predict 1 package(s) to process
   Processing Pkg001_Z01 1 of 1 ................
