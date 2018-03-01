@@ -1,4 +1,4 @@
-As a convenience a few datasets have been preloaded into the virtual machine launched by [Running CDeep3m via AWS CloudFormation](Running-CDeep3m-via-AWS-CloudFormation)
+As a convenience a few datasets have been preloaded into the virtual machine launched by [Launching CDeep3m via AWS CloudFormation](Launching-CDeep3m-via-AWS-CloudFormation)
 
 ## Mitochrondria test sample dataset
 
