@@ -1,4 +1,4 @@
-## Training with pretrained mitochrondria model
+## Segmentation with pretrained model (for mitochondria in a SBEM dataset)
 
 These steps skip the training and go straight to prediction by using a [30,000 iteration pretrained mitochrondria model that has been preloaded](Datasets-and-trained-models-preloaded-on-CDeep3M-via-Amazon-AWS-Cloud#large-mitochrondria-dataset-with-pre-trained-model). 
 
