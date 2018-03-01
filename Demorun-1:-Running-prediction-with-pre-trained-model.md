@@ -2,7 +2,7 @@
 
 These steps skip the training and go straight to prediction by using a [30,000 iteration pretrained mitochrondria model that has been preloaded](Datasets-and-trained-models-preloaded-on-CDeep3M-via-Amazon-AWS-Cloud#large-mitochrondria-dataset-with-pre-trained-model). 
 
-### Step 1) Connect via ssh to instance created by these [instructions](Running-CDeep3m-via-AWS-CloudFormation)
+### Step 1) Connect via ssh to instance created by these [instructions](Launching-CDeep3m-via-AWS-CloudFormation)
 
 
 ```Bash
