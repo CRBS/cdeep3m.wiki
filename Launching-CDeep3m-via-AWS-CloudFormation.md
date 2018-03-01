@@ -118,7 +118,9 @@ Note the ip address circled in red. This will appear and be available once the [
 
 ## Step 10 Connecting to server and running Deep3M
 
-[Click here for instructions on how to run Deep3M with test dataset](Demorun-2-Running-small-training-and-prediction-with-mito-testsample-dataset)
+[Demorun 1 Running prediction with pre trained model](Demorun-1-Running-prediction-with-pre-trained-model)
+
+[Demorun 2 Running small training and prediction with mito testsample dataset](Demorun-2-Running-small-training-and-prediction-with-mito-testsample-dataset)
 
 ## Shutting down CloudFormation stack
 
