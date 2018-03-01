@@ -116,7 +116,9 @@ Note the ip address circled in red. This will appear and be available once the [
 
 ![public ip address](images/get_public_address.png)
 
-## Step 10 Connecting to server and running Deep3M
+## Step 10 Connecting to server and running CDeep3M
+
+Below are instructions for running CDeep3M with a pre-trained model or starting from scratch and training a model before running prediction.
 
 [Demorun 1 Running prediction with pre trained model](Demorun-1-Running-prediction-with-pre-trained-model)
 
