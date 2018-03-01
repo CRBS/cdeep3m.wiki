@@ -1,1 +1,1 @@
-[Run CDeep3m via Amazon AWS Cloud](Launching-CDeep3m-via-AWS-CloudFormation)
+[Launching CDeep3m via AWS CloudFormation](Launching-CDeep3m-via-AWS-CloudFormation)
