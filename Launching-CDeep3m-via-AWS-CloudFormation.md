@@ -23,6 +23,7 @@ This page describes steps to run Deep3m via an [AWS][aws] [EC2][ec2] instance vi
 * [AWS][aws] account
 * Ability to launch [p2][p2] or [p3][p3] instances. To check [click here.](Check-and-increase-AWS-EC2-limits)
 * A [ssh][ssh] client
+* Import or create AWS key pair used to connect to instance via [ssh][ssh]. Information about key pairs can be found [here][ec2keypair]
 
 ## Step 1 Launch CDeep3m CloudFormation Create Stack
 
