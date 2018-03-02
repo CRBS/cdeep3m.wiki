@@ -2,9 +2,9 @@
 
 New to working on the cloud or using command line?
 
-# How to login to my cloud stack?
+## How to login to my cloud stack?
 
-## Where to find your cloud stack address:
+### Where to find your cloud stack address:
 
 Return to the [cloudformation page][cloudformation]
 
@@ -12,19 +12,33 @@ Tick the box on the left side of your cloud, to select your cloud stack (Make su
 
 Click the output tab, and copy the output value in PublicDNS, typically something like: ec2-**-***-**-**.us-west-2.compute.amazonaws.com
 
-## Now connect to CDeep3M cloud
+### Now connect to CDeep3M cloud
 
 Open a SSH client (e.g. Terminal for Mac)
 
 ssh -i ~/.ssh/your-sshkey.pma ubuntu@ec2-**-***-**-**.us-west-2.compute.amazonaws.com
 
 
-# How to copy to my cloud stack
+## How to copy to my cloud stack
 
 You can copy using the SCP command. To simply transfer entire folders add the -r flag.
 
 scp -i ~/.ssh/your-sshkey.pma -r ~/local_directory ubuntu@ec2-**-***-**-**.us-west-2.compute.amazonaws.com:~/
 
-# 
+## Working while CDeep3M is processing?
+
+If you wish to work on the cloud or check the status while you are processing data, use the screen command before starting your processing. Most important commands to 
+
+Open new screen:
+`screen`
+
+Leave the screen running but stop watching:
+Ctrl-A Ctrl-D
+
+Resume your screen:
+`screen -r`
+
+Done Processing? Close down your screen:
+`exit`
 
 If you are completely new to Linux and command line tools, please see Linux cheatsheets for basic commands.
