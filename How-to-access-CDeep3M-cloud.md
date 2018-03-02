@@ -1,10 +1,13 @@
 [cloudformation]: [https://us-west-2.console.aws.amazon.com/cloudformation/]
+[cloudDNS]: [https://github.com/CRBS/cdeep3m/wiki/Launching-CDeep3m-via-AWS-CloudFormation#step-9-get-public-ip-address]
 
 New to working on the cloud or using command line?
 
 ## How to login to my cloud stack?
 
 ### Where to find your cloud stack address:
+
+[See image here][cloudDNS], or follow instructions below
 
 Return to the [cloudformation page][cloudformation]
 
