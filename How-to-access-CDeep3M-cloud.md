@@ -24,9 +24,9 @@ ssh -i ~/.ssh/your-sshkey.pma ubuntu@ec2-**-***-**-**.us-west-2.compute.amazonaw
 
 ## How to copy to my cloud stack
 
-You can copy using the SCP command. To simply transfer entire folders add the -r flag.
+You can copy using the SCP command. To simply transfer entire folders add the -r flag. E.g.
 
-scp -i ~/.ssh/your-sshkey.pma -r ~/local_directory ubuntu@ec2-**-***-**-**.us-west-2.compute.amazonaws.com:~/
+`scp -i ~/.ssh/your-sshkey.pma -r ~/local_directory ubuntu@ec2-**-***-**-**.us-west-2.compute.amazonaws.com:~/`
 
 ## Working while CDeep3M is processing?
 
@@ -35,7 +35,7 @@ If you wish to work on the cloud or check the status while you are processing da
 Open new screen:
 `screen`
 
-Leave the screen running but stop watching:
+To leave the screen running (processing) but stop watching:
 Ctrl-A Ctrl-D
 
 Resume your screen:
