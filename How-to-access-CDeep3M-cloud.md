@@ -7,13 +7,13 @@ New to working on the cloud or using command line?
 
 ### Where to find your cloud stack address:
 
-[See image here][cloudDNS], or follow instructions below
+*  [See image here][cloudDNS], or follow instructions below
 
-Return to the [cloudformation page][cloudformation]
+1. Return to the [cloudformation page][cloudformation]
 
-Tick the box on the left side of your cloud, to select your cloud stack (Make sure Status changed to Create_Complete)
+2. Tick the box on the left side of your cloud, to select your cloud stack (Make sure Status changed to Create_Complete)
 
-Click the output tab, and copy the output value in PublicDNS, typically something like: ec2-**-***-**-**.us-west-2.compute.amazonaws.com
+3. Click the output tab, and copy the output value in PublicDNS, typically something like: ec2-**-***-**-**.us-west-2.compute.amazonaws.com
 
 ### Now connect to CDeep3M cloud
 
