@@ -1,5 +1,5 @@
-[cloudformation]: [https://us-west-2.console.aws.amazon.com/cloudformation/]
-[cloudDNS]: [https://github.com/CRBS/cdeep3m/wiki/Launching-CDeep3m-via-AWS-CloudFormation#step-9-get-public-ip-address]
+[cloudformation]: https://us-west-2.console.aws.amazon.com/cloudformation/
+[cloudDNS]: https://github.com/CRBS/cdeep3m/wiki/Launching-CDeep3m-via-AWS-CloudFormation#step-9-get-public-ip-address
 
 New to working on the cloud or using command line?
 
