@@ -7,7 +7,7 @@ New to working on the cloud or using command line?
 
 ### Where to find your cloud stack address:
 
-#### [See image here][cloudDNS], or follow instructions below
+#### [See image here][cloudDNS], or go through following points
 
 1. Return to the [cloudformation page][cloudformation]
 
