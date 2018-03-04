@@ -19,7 +19,7 @@ New to working on the cloud or using command line?
 
 Open a SSH client (e.g. Terminal for Mac)
 
-ssh -i ~/.ssh/your-sshkey.pma ubuntu@ec2-**-***-**-**.us-west-2.compute.amazonaws.com
+`ssh -i ~/.ssh/your-sshkey.pma ubuntu@ec2-**-***-**-**.us-west-2.compute.amazonaws.com`
 
 
 ## How to copy to my cloud stack
@@ -36,7 +36,7 @@ Open new screen:
 `screen`
 
 To leave the screen running (processing) but stop watching:
-Ctrl-A Ctrl-D
+`Ctrl-A Ctrl-D`
 
 Resume your screen:
 `screen -r`
