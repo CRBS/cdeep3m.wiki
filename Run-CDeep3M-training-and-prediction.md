@@ -40,8 +40,7 @@ This will create the data variations needed to train the network.
 
 `runtraining.sh --numiterations 50000 ~/augmentedtraining/ ~/trained_network`
 
-This will start the actual training of the CNN of CDeep3M. Setting a reasonable number of iterations is important here.
-All three models are trained sequentially. Hitting `Ctrl-c` a single time will stop training of the model currently training early, and is useful to test the performance at an earlier iteration. Training can be resumed at the current iteration easily later on. By default every 2000 are saved, additionally when the training is stopped early the current iteration is saved. Therefore no data will be lost.
+This will start the actual training of the CNN of CDeep3M. Setting a reasonable number of iterations (e.g. 20000-50000) is important here. All three models are trained sequentially. Hitting `Ctrl-c` a single time will stop training of the model currently training early, and is useful to test the performance at an earlier iteration. Training can be resumed at the current iteration easily later on. By default every 2000 are saved, additionally when the training is stopped early the current iteration is saved. Therefore no data will be lost.
 
 ### Upload images to segment
 
