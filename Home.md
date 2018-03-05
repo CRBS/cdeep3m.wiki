@@ -4,4 +4,4 @@ The easiest way to try out CDeep3M is to use AWS cloud to spin up a virtual mach
 
 [Instructions on this can be found here](Launching-CDeep3m-via-AWS-CloudFormation)
 
-![Deep3m Processing Diagram](images/Deep3m_flow.png)
+![Deep3m Processing Diagram](wiki/images/Deep3m_flow.png)
