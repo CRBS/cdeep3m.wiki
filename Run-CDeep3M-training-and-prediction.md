@@ -42,6 +42,10 @@ This will create the data variations needed to train the network.
 
 This will start the actual training of the CNN of CDeep3M. Setting a reasonable number of iterations (e.g. 20000-50000) is important here. All three models are trained sequentially. Hitting `Ctrl-c` a single time will stop training of the model currently training early, and is useful to test the performance at an earlier iteration. Training can be resumed at the current iteration easily later on. By default every 2000 are saved, additionally when the training is stopped early the current iteration is saved. Therefore no data will be lost.
 
+To train for 2D data only (no 3D component) add the 1fmonly flag:
+
+`runtraining.sh --1fmonly --numiterations 50000 ~/augmentedtraining/ ~/trained_network`
+
 ### Upload images to segment
 
 `scp -i ~/.ssh/your-sshkey.pma -r ./my_images ubuntu@ec2-**-***-**-**.us-west-2.compute.amazonaws.com:~/`
@@ -54,6 +58,9 @@ This will start the actual training of the CNN of CDeep3M. Setting a reasonable 
 
 `runprediction.sh ~/my_augmented_images ~/predictout`
 
+To segment 2D data, use 1fm only:
+
+`runprediction.sh --1fmonly ~/my_augmented_images ~/predictout`
 
 ## Working while CDeep3M is processing?
 
