@@ -57,9 +57,11 @@ To train for 2D data only (no 3D component) add the 1fmonly flag:
 ### Run Segmentation
 
 `runprediction.sh ~/my_augmented_images ~/predictout`
+
 This will run the prediction for all three models of CDeep3M. Each image package will be segmented in 16 variations, those will be de-augmented. Then all data-packages will be merged in 3D into the original image size. The results of all three models will be stored as .png images in the ~/predictout folder in 1fm, 3fm and 5fm respectively.
 
 To segment 2D data, use 1fm only:
+
 `runprediction.sh --1fmonly ~/my_augmented_images ~/predictout`
 
 ## Working while CDeep3M is processing?
