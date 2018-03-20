@@ -17,7 +17,7 @@ Here are the commands to run once logged into the instance. Below in Steps 2+ ar
 ```Bash
 cd ~
 PreprocessTrainingData.m ~/cdeep3m/mito_testsample/training/images/ ~/cdeep3m/mito_testsample/training/labels/ ~/mito_testaugtrain
-runtraining.sh --numiterations 20 ~/mito_testaugtrain ~/train_out
+runtraining.sh --numiterations 100 ~/mito_testaugtrain ~/train_out
 PreprocessImageData.m ~/cdeep3m/mito_testsample/testset/ ~/mito_testaugimages
 runprediction.sh ~/train_out/ ~/mito_testaugimages/ ~/predictout
 EnsemblePredictions.m ~/predictout/1fm ~/predictout/3fm ~/predictout/5fm ~/predictout/ensembled
