@@ -21,6 +21,14 @@ Open a SSH client (e.g. Terminal for Mac)
 
 `ssh -i ~/.ssh/your-sshkey.pma ubuntu@ec2-**-***-**-**.us-west-2.compute.amazonaws.com`
 
+If you generated your ssh key on AWS you might see an error the first time you try to connect using this ssh key:
+> @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+> @         WARNING: UNPROTECTED PRIVATE KEY FILE!          @
+> @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+
+If this is the case, reconfigure the permissions of your private ssh key using chmod. E.g.
+`chmod 400 ~/.ssh/your-sshkey.pma`
+
 
 ## How to copy to my cloud stack
 
