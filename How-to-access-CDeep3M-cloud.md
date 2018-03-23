@@ -29,6 +29,7 @@ If you generated your ssh key on AWS you might see an error the first time you t
 > This private key will be ignored.
 
 If this is the case, reconfigure the permissions of your private ssh key using chmod. E.g.
+
 `chmod 400 ~/.ssh/your-sshkey.pma`
 
 
