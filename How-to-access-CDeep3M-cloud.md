@@ -25,6 +25,8 @@ If you generated your ssh key on AWS you might see an error the first time you t
 > @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 > @ WARNING: UNPROTECTED PRIVATE KEY FILE! @
 > @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+> It is required that your private key files are NOT accessible by others.
+> This private key will be ignored.
 
 If this is the case, reconfigure the permissions of your private ssh key using chmod. E.g.
 `chmod 400 ~/.ssh/your-sshkey.pma`
