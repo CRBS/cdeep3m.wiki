@@ -19,7 +19,7 @@ New to working on the cloud or using command line?
 
 Open a SSH client (e.g. Terminal for Mac)
 
-`ssh -i ~/.ssh/your-sshkey.pma ubuntu@ec2-**-***-**-**.us-west-2.compute.amazonaws.com`
+`ssh -i ~/.ssh/your-sshkey.pem ubuntu@ec2-**-***-**-**.us-west-2.compute.amazonaws.com`
 
 If you generated your ssh key on AWS you might see an error the first time you try to connect using this ssh key:
 > @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
@@ -30,14 +30,14 @@ If you generated your ssh key on AWS you might see an error the first time you t
 
 If this is the case, reconfigure the permissions of your private ssh key using chmod. E.g.
 
-`chmod 400 ~/.ssh/your-sshkey.pma`
+`chmod 400 ~/.ssh/your-sshkey.pem`
 
 
 ## How to copy to my cloud stack
 
 You can copy using the SCP command. To simply transfer entire folders add the -r flag. E.g.
 
-`scp -i ~/.ssh/your-sshkey.pma -r ~/local_directory ubuntu@ec2-**-***-**-**.us-west-2.compute.amazonaws.com:~/`
+`scp -i ~/.ssh/your-sshkey.pem -r ~/local_directory ubuntu@ec2-**-***-**-**.us-west-2.compute.amazonaws.com:~/`
 
 ## Working while CDeep3M is processing?
 
