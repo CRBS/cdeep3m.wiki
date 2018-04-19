@@ -1,0 +1,15 @@
+# Want your results faster?
+Options to speed up segmentation:
+### - Use a multi-GPU instance for speeding up the processing. Segmentation will work parallelized and number of GPUs translates into a proportionally decrease of processing time.
+
+### - Set the speed parameter:
+This speeds up processing, but potentially with a negative effect on accuracy (speed of 1 equals highest accuracy).
+Speed of 2 and 4 (twice and ~four times as fast result in a slightly less accurate result) 
+A value of 10 is expected to result in a somewhat reduced accuracy, but the speed-up is >10 times faster.
+Speed: supported values 1,2,4 or 10
+
+### - Using the 1fm flag (2D only)
+using the 1fm flag together with the speed-up value of 10 results in fastest processing.
+
+Estimated time gain is up to 3* 16 = 48 times (compared to the original publication)
+If using 8 GPUs we expect the waiting for results in real-time can be decreased by ~350 times.
