@@ -18,4 +18,4 @@ Speed: supported values 1,2,4 or 10
 using the 1fm flag together with the speed-up value of 10 will result in fastest processing (however may be significantly less precise)
 
 Estimated time gain is up to 3* 16 = 48 times (compared to the original publication).
-If using 8 GPUs it may be possible to reduce the wait to have results nearly in real-time with the time being decreased by up to ~350 times. However, this is mainly recommended to check if the model is adequate for your purpose.
+If using 8 GPUs it may be possible to reduce the wait to ~350 times and receive results nearly in real-time. However, this least precise configuration is mainly recommended to check if the model is adequate for your purpose.
