@@ -2,6 +2,7 @@
 Options to speed up segmentation:
 
 ****- Use a multi-GPU instance:****
+
 To reduce wall-time speed up the processing using a multi-GPU instance. Segmentation will work parallelized and number of GPUs translates into a proportionally decrease of processing time. However read/write speed of the 
 
 ****- Set the speed parameter:****
@@ -13,7 +14,7 @@ Speed: supported values 1,2,4 or 10
 
 ****- Using the 1fm flag (2D only):****
 
-using the 1fm flag together with the speed-up value of 10 results in fastest processing.
+using the 1fm flag together with the speed-up value of 10 will result in fastest processing (however may be significantly less precise)
 
 Estimated time gain is up to 3* 16 = 48 times (compared to the original publication)
 If using 8 GPUs we expect the waiting for results in real-time can be decreased by ~350 times.
