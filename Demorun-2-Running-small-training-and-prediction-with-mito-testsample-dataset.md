@@ -101,34 +101,57 @@ Have a nice day!
 ### Step 5) Run runprediction.sh
 
 ```Bash
-runprediction.sh ~/train_out/ ~/mito_testaugimages/ ~/predictout
+runprediction.sh ~/train_out/ ~/cdeep3m/mito_testsample/testset/ ~/predictout
 ```
 Output:
 
 ```Bash
 octave: X11 DISPLAY environment variable not set
 octave: disabling GUI features
-Verifying input training data is valid ... skipping check, TODO need to fix this.
-Verifying image data and getting Pkg folders ... skipping check, TODO need to fix this.
-Creating output directories and creating run scripts ... success
+Starting Image Augmentation
+Check image size of: 
+/home/ubuntu/cdeep3m/mito_testsample/testset/
+Reading file: /home/ubuntu/cdeep3m/mito_testsample/testset/images.081.png
+warning: your version of GraphicsMagick limits images to 16 bits per pixel
+warning: called from
+    imformats>default_formats at line 256 column 11
+    imformats at line 79 column 3
+    imageIO at line 106 column 11
+    imfinfo at line 159 column 8
+    check_image_size at line 43 column 18
+    /home/ubuntu/cdeep3m/DefDataPackages.m at line 40 column 11
+z_blocks =
 
-A new directory has been created: /home/ubuntu/predictout
-In this directory are 3 directories 1fm,3fm,5fm which
-will contain the results from running prediction with caffeThere are also two scripts:
-
-caffe_predict.sh -- Runs caffe prediction single model
-run_all_predict.sh -- Runs caffe_predict.sh serially for all 3 models
-
-To run prediction for all 3 models run this: /home/ubuntu/predictout/run_all_predict.sh
+   1   5
 
 
 Running Prediction
 
 Trained Model Dir: /home/ubuntu/train_out/
-Image Dir: /home/ubuntu/mito_testaugimages/
+Image Dir: /home/ubuntu/cdeep3m/mito_testsample/testset/
+Models: 1fm,3fm,5fm
+Speed: 1
 
 Running 1fm predict 1 package(s) to process
+  Processing Pkg001_Z01 1 of 1 octave: X11 DISPLAY environment variable not set
+octave: disabling GUI features
+Starting Image Augmentation
+z_stack =
 
+   1   5
+
+Image importer loading ... 
+/home/ubuntu/cdeep3m/mito_testsample/testset/
+Reading file: /home/ubuntu/cdeep3m/mito_testsample/testset/images.081.png
+warning: your version of GraphicsMagick limits images to 16 bits per pixel
+warning: called from
+    imformats>default_formats at line 256 column 11
+    imformats at line 79 column 3
+    imageIO at line 92 column 11
+    imread at line 106 column 30
+    imageimporter_large at line 52 column 31
+    /home/ubuntu/cdeep3m/PreprocessPackage.m at line 62 column 8
+Reading file: /home/ubuntu/cdeep3m/mito_testsample/testset/images.082.png
 ```
 
 ### Step 6) Run EnsemblePredictions.m
