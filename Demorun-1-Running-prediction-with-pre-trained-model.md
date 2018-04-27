@@ -15,50 +15,18 @@ Here are the commands to run once logged into the instance. Below in Steps 2+ ar
 
 ```Bash
 cd ~
-PreprocessImageData.m ~/cdeep3m/mito_testsample/testset/ ~/mito_testaugimages
-runprediction.sh ~/sbem/mitochrondria/xy5.9nm40nmz/30000iterations_train_out ~/mito_testaugimages/ ~/predictout30k
+runprediction.sh ~/sbem/mitochrondria/xy5.9nm40nmz/30000iterations_train_out ~/cdeep3m/mito_testsample/testset/ ~/predictout30k
 EnsemblePredictions.m ~/predictout30k/1fm ~/predictout30k/3fm ~/predictout30k/5fm ~/predictout30k/ensembled
 # results are in ~/predictout30k/ensembled
 ls ~/predictout30k/ensembled
 ```
 
-### Step 2) Run PreprocessImageData.m
-
-This step converts the png image files in **~/cdeep3m/mito_testsample/testset/** to hdf5 format and for the small test dataset takes 10-20 seconds to run.
-
-```Bash
-PreprocessImageData.m ~/cdeep3m/mito_testsample/testset/ ~/mito_testaugimages
-```
-
-Output:
-
-```Bash
-octave: X11 DISPLAY environment variable not set
-octave: disabling GUI features
-Starting Image Augmentation
-Check image size of:
-/home/ubuntu/cdeep3m/mito_testsample/testset/
-Reading file: /home/ubuntu/cdeep3m/mito_testsample/testset/images.040.png
-warning: your version of GraphicsMagick limits images to 16 bits per pixel
-Reading file: /home/ubuntu/cdeep3m/mito_testsample/testset/images.044.png
-Padding images
-.
-.
-.
-Saving: /home/ubuntu/mito_testaugimages/Pkg001_Z01/test_data_full_stacks_v16.h5
-Elapsed time is 1.75296 seconds.
-Image Augmentation completed
-Created 1 packages in x/y with 1 z-stacks
-Data stored in:
- /home/ubuntu/mito_testaugimages
-```
-
-### Step 3) Run runprediction.sh
+### Step 2) Run runprediction.sh
 
 This step runs caffe prediction writing results to **~/predictout30k** directory and takes about 3-5 minutes.
 
 ```Bash
-runprediction.sh ~/train_out/ ~/mito_testaugimages/ ~/predictout30k
+runprediction.sh ~/train_out/ ~/cdeep3m/mito_testsample/testset/ ~/predictout30k
 ```
 Output:
 
@@ -103,7 +71,7 @@ Prediction has completed. Results are stored in /home/ubuntu/predictout30k
 Have a nice day!
 ```
 
-### Step 4) Run EnsemblePredictions.m
+### Step 3) Run EnsemblePredictions.m
 
 Merges segmentations from 1fm, 3fm, and 5fm models. Final segmentations will be put in directory specified by last argument to **EnsemblePredictions.m** in case below its **~/predictout30k/ensembled** which will contain a set of 8-bit grayscale png files where pixel intensity denotes likelihood of feature that model was trained to detect. This step only takes a few seconds to run.
 
