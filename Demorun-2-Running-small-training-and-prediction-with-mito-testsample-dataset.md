@@ -18,8 +18,7 @@ Here are the commands to run once logged into the instance. Below in Steps 2+ ar
 cd ~
 PreprocessTrainingData.m ~/cdeep3m/mito_testsample/training/images/ ~/cdeep3m/mito_testsample/training/labels/ ~/mito_testaugtrain
 runtraining.sh --numiterations 100 ~/mito_testaugtrain ~/train_out
-PreprocessImageData.m ~/cdeep3m/mito_testsample/testset/ ~/mito_testaugimages
-runprediction.sh ~/train_out/ ~/mito_testaugimages/ ~/predictout
+runprediction.sh ~/train_out/ ~/cdeep3m/mito_testsample/testset/ ~/predictout
 EnsemblePredictions.m ~/predictout/1fm ~/predictout/3fm ~/predictout/5fm ~/predictout/ensembled
 # results are in ~/predictout/ensembled
 ls ~/predictout/ensembled
@@ -92,52 +91,11 @@ correspond to 3 caffe models that need to be trainedas well as two scripts:
 caffe_train.sh -- Runs caffe for a single model
 run_all_train.sh -- Runs caffe_train.sh serially for all 3 models
 
-Running 1fm train, this could take a while
-real 540.15
-user 460.86
-sys 79.90
-Running 3fm train, this could take a while
-real 181.50
-user 166.45
-sys 30.35
-Running 5fm train, this could take a while
-real 112.99
-user 102.26
-sys 20.05
+Single GPU detected.
+
 Training has completed. Have a nice day!
 Training has completed. Results are stored in /home/ubuntu/train_out
 Have a nice day!
-```
-
-### Step 4) Run PreprocessImageData.m
-
-[More information about PreprocessImageData.m can be found here](PreprocessImageData.m)
-
-```Bash
-PreprocessImageData.m ~/cdeep3m/mito_testsample/testset/ ~/mito_testaugimages
-```
-
-Output:
-
-```Bash
-octave: X11 DISPLAY environment variable not set
-octave: disabling GUI features
-Starting Image Augmentation
-Check image size of:
-/home/ubuntu/cdeep3m/mito_testsample/testset/
-Reading file: /home/ubuntu/cdeep3m/mito_testsample/testset/images.040.png
-warning: your version of GraphicsMagick limits images to 16 bits per pixel
-Reading file: /home/ubuntu/cdeep3m/mito_testsample/testset/images.044.png
-Padding images
-.
-.
-.
-Saving: /home/ubuntu/mito_testaugimages/Pkg001_Z01/test_data_full_stacks_v16.h5
-Elapsed time is 1.75296 seconds.
-Image Augmentation completed
-Created 1 packages in x/y with 1 z-stacks
-Data stored in:
- /home/ubuntu/mito_testaugimages
 ```
 
 ### Step 5) Run runprediction.sh
