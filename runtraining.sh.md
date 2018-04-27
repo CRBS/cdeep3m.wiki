@@ -7,14 +7,23 @@ This script is actually a wrapper that invokes [CreateTrainJob.m](CreateTrainJob
 Usage:
 
 ```Bash
-runtraining.sh 
 usage: runtraining.sh [-h] [--1fmonly] [--numiterations NUMITERATIONS]
-                      augtrainimages trainoutdir
+                              [--base_lr BASE_LR] [--power POWER] 
+                              [--momentum MOMENTUM] 
+                              [--weight_decay WEIGHT_DECAY] 
+                              [--average_loss AVERAGE_LOSS] 
+                              [--lr_policy POLICY] [--iter_size ITER_SIZE] 
+                              [--snapshot_interval SNAPSHOT_INTERVAL]
+                              augtrainimages trainoutdir
 
-              Version: 0.13.0
+              Version: 0.20.0
 
-              Trains CDeep3M model using caffe with training data
+              Trains Deep3M model using caffe with training data
               passed into script. 
+
+              For further information about parameters below please see: 
+              https://github.com/BVLC/caffe/wiki/Solver-Prototxt
+
     
 positional arguments:
   augtrainimages       Augmented training data from PreprocessTrainingData.m
@@ -23,7 +32,20 @@ positional arguments:
 optional arguments:
   -h, --help           show this help message and exit
   --1fmonly            Only train 1fm model
-  --numiterations      Number of training iterations to run (default 2000)
+  --base_learn         Base learning rate (default 1e-02)
+  --power              Used in poly and sigmoid lr_policies. (default 0.8)
+  --momentum           Indicates how much of the previous weight will be 
+                       retained in the new calculation. (default 0.9)
+  --weight_decay       Factor of (regularization) penalization of large
+                       weights (default 0.0005)
+  --average_loss       Number of iterations to use to average loss
+                       (default 16)
+  --lr_policy          Learning rate policy (default poly)
+  --iter_size          Accumulate gradients across batches through the 
+                       iter_size solver field. (default 8)
+  --snapshot_interval  How often caffe should output a model and solverstate.
+                       (default 2000)
+  --numiterations      Number of training iterations to run (default 30000)
 ```
 
 This script will create a new directory, denoted as **trainoutdir** in usage above, which will be structured as follows:
@@ -41,6 +63,7 @@ This script will create a new directory, denoted as **trainoutdir** in usage abo
 │   ├── log
 │   ├── trainedmodel
 ├── caffe_train.sh
+├── parallel.jobs
 ├── readme.txt
 ├── run_all_train.sh
 └── train_file.txt
