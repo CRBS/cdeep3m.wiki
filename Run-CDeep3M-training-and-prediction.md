@@ -42,27 +42,23 @@ This will create the data variations needed to train the network.
 
 This will start the actual training of the CNN of CDeep3M. Setting a reasonable number of iterations (e.g. 20000-50000) is important here. All three models are trained sequentially. Hitting `Ctrl-c` a single time will stop training of the model currently training early, and is useful to test the performance at an earlier iteration. Training can be resumed at the current iteration easily later on. By default every 2000 are saved, additionally when the training is stopped early the current iteration is saved. Therefore no data will be lost.
 
-To train for 2D data only (no 3D component) add the 1fmonly flag:
+To train for 2D data only (no 3D component) add the --models 1fm flag:
 
-`runtraining.sh --1fmonly --numiterations 50000 ~/augmentedtraining/ ~/trained_network`
+`runtraining.sh --models 1fm --numiterations 50000 ~/augmentedtraining/ ~/trained_network`
 
 ### Upload images to segment
 
 `scp -i ~/.ssh/your-sshkey.pma -r ./my_images ubuntu@ec2-**-***-**-**.us-west-2.compute.amazonaws.com:~/`
 
-### Pre process images
-
-`PreprocessImageData.m ~/my_images ~/my_augmented_images`
-
 ### Run Segmentation
 
-`runprediction.sh ~/my_augmented_images ~/predictout`
+`runprediction.sh ~/my_images ~/predictout`
 
 This will run the prediction for all three models of CDeep3M. Each image package will be segmented in 16 variations, those will be de-augmented. Then all data-packages will be merged in 3D into the original image size. The results of all three models will be stored as .png images in the ~/predictout folder in 1fm, 3fm and 5fm respectively.
 
 To segment 2D data, use 1fm only:
 
-`runprediction.sh --1fmonly ~/my_augmented_images ~/predictout`
+`runprediction.sh --models 1fm ~/my_images ~/predictout`
 
 ## Working while CDeep3M is processing?
 
