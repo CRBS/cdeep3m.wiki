@@ -98,7 +98,7 @@ Training has completed. Results are stored in /home/ubuntu/train_out
 Have a nice day!
 ```
 
-### Step 5) Run runprediction.sh
+### Step 4) Run runprediction.sh
 
 ```Bash
 runprediction.sh ~/train_out/ ~/cdeep3m/mito_testsample/testset/ ~/predictout
@@ -154,7 +154,7 @@ warning: called from
 Reading file: /home/ubuntu/cdeep3m/mito_testsample/testset/images.082.png
 ```
 
-### Step 6) Run EnsemblePredictions.m
+### Step 5) Run EnsemblePredictions.m
 
 Merges segmentations from 1fm, 3fm, and 5fm models. Final segmentations will be put in directory specified by last argument to **EnsemblePredictions.m** in case below its **~/predictout/ensembled** which will contain a set of png files.
 
