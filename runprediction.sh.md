@@ -3,20 +3,25 @@ This script runs CDeep3M prediction
 Usage:
 
 ```Bash
-runprediction.sh 
-usage: runprediction.sh [-h] [--1fmonly]
-                      trainoutdir augimagesdir predictoutdir
+usage: runprediction.sh [-h] [--models MODELS] [--augspeed AUGSPEED]
+                      trainoutdir imagesdir predictoutdir
 
-              Version: 0.13.0
+              Version: 0.20.0
 
               Runs Deep3M prediction using via caffe
     
 positional arguments:
   trainoutdir          Directory containing Deep3m trained models
-  augimages            Augmented image data from PreprocessImageData.m
+  images               Directory of images to process
   predictoutdir        Directory containing output from prediction
 
 optional arguments:
   -h, --help           show this help message and exit
-  --1fmonly            Only run prediction on 1fm model
+  --models             Only run prediction on models specified
+                       in comma delimited list. (default 1fm,3fm,5fm)
+  --augspeed           Augmentation speed. Higher the number
+                       the less augmentations generated and
+                       faster performance at cost of lower
+                       accuracy. (valid values 1, 2, 4, 10)
+                       (default 1)
 ```
