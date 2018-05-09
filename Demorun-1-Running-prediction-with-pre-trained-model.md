@@ -63,6 +63,7 @@ Saving Image # 4 of 5: /home/ubuntu/predictout30k/ensembled/Segmented_0004.png
 Saving Image # 5 of 5: /home/ubuntu/predictout30k/ensembled/Segmented_0005.png
 Elapsed time for merging predictions is 000001 seconds.
 
-Prediction has completed. Results are stored in /home/ubuntu/predictout30k
+Prediction has completed. Results are stored in /home/ubuntu/predictout30k/ensembled
 Have a nice day!
 ```
+Final results are stored in **/home/ubuntu/predictout30k/ensembled**
