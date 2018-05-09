@@ -19,7 +19,6 @@ cd ~
 PreprocessTrainingData.m ~/cdeep3m/mito_testsample/training/images/ ~/cdeep3m/mito_testsample/training/labels/ ~/mito_testaugtrain
 runtraining.sh --numiterations 100 ~/mito_testaugtrain ~/train_out
 runprediction.sh ~/train_out/ ~/cdeep3m/mito_testsample/testset/ ~/predictout
-EnsemblePredictions.m ~/predictout/1fm ~/predictout/3fm ~/predictout/5fm ~/predictout/ensembled
 # results are in ~/predictout/ensembled
 ls ~/predictout/ensembled
 ```
