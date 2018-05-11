@@ -62,8 +62,9 @@ Training data stored in /home/ubuntu/mito_testaugtrain
 For training your model please run CreateTrainJob.m /home/ubuntu/mito_testaugtrain <desired output directory>
 ```
 
-### Step 3) Run [runtraining.sh](runtraining.sh)
+### Step 3) Run [run_all_train.sh](run_all_train.sh)
 
+In this step since we already have a trained model in **30000_iterations_train_out** directory we are going to directly invoke [run_all_train.sh](run_all_train.sh) with **--retrain** flag passing the path to the new augmented training data to use. We also set **--numiterations**, in this case, to a value 2,000 iterations higher then what the model had been trained to. 
 
 ```Bash
 cd ~/sbem/mitochrondria/xy5.9nm40nmz/30000iterations_train_out
