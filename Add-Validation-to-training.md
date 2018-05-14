@@ -6,6 +6,6 @@
 
 Run PlotValidation on the log folder of each model
 
-`PlotValidation ~/trained_network/1fm/log`
+`PlotValidation.m ~/trained_network/1fm/log`
 
 This will create plots of loss and accuracy and save them as .pdf in the same log folder.
