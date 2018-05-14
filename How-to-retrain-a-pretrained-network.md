@@ -15,10 +15,8 @@ Here are the commands to run once logged into the instance. Below in Steps 2+ ar
 ```Bash
 cd ~
 PreprocessTrainingData.m ~/cdeep3m/mito_testsample/training/images/ ~/cdeep3m/mito_testsample/training/labels/ ~/mito_testaugtrain
-cd ~/sbem/mitochrondria/xy5.9nm40nmz/30000iterations_train_out
-./run_all_train.sh --numiterations 32000 --retrain ~/mito_testaugtrain
+runtraining.sh --additerations 2000 --retrain ~/sbem/mitochrondria/xy5.9nm40nmz/30000iterations_train_out ~/mito_testaugtrain ~/mito_retrainout
 ```
-
 
 ### Step 2) Run PreprocessTrainingData.m
 
@@ -62,34 +60,17 @@ Training data stored in /home/ubuntu/mito_testaugtrain
 For training your model please run CreateTrainJob.m /home/ubuntu/mito_testaugtrain <desired output directory>
 ```
 
-### Step 3) Run [run_all_train.sh](run_all_train.sh)
+### Step 3) Run [runtraining.sh](runtraining.sh)
 
-In this step since we already have a trained model in **30000_iterations_train_out** directory we are going to directly invoke [run_all_train.sh](run_all_train.sh) with **--retrain** flag passing the path to the new augmented training data to use. We also set **--numiterations**, in this case, to a value 2,000 iterations higher then what the model had been trained to. 
+In this step since we already have a trained model in **30000_iterations_train_out** directory so we are going to pass this model directory to [runtraining.sh](runtraining.sh) via the **--retrain** flag. We also set **--additerations**, in this case, to a value 2,000 iterations higher then what the model in **30000_iterations_train_out** had been trained to. 
 
 ```Bash
-cd ~/sbem/mitochrondria/xy5.9nm40nmz/30000iterations_train_out
-./run_all_train.sh --numiterations 32000 --retrain ~/mito_testaugtrain
+runtraining.sh --additerations 2000 --retrain ~/sbem/mitochrondria/xy5.9nm40nmz/30000iterations_train_out ~/mito_testaugtrain ~/mito_retrainout
 ```
 
 Output:
 
 ```Bash
-octave: X11 DISPLAY environment variable not set
-octave: disabling GUI features
-Verifying input training data is valid ... success
-Copying over model files and creating run scripts ... success
-
-A new directory has been created: /home/ubuntu/sbem/mitochrondria/xy5.9nm40nmz/30000iterations_train_out
-In this directory are 3 directories 1fm,3fm,5fm which
-correspond to 3 caffe models that need to be trainedas well as two scripts:
-
-caffe_train.sh -- Runs caffe for a single model
-run_all_train.sh -- Runs caffe_train.sh serially for all 3 models
-
-Detected 4 GPU(s). Will run in parallel.
-
-Training has completed. Have a nice day!
-Training has completed. Results are stored in /home/ubuntu/train_out
-Have a nice day!
+TODO
 ```
 
