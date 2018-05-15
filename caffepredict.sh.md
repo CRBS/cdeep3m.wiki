@@ -1,20 +1,21 @@
 [caffe]: http://caffe.berkeleyvision.org/
 
-Runs [caffe][caffe] prediction on a specific model within the directory created by **runprediction.sh**
+This is an internal script run by [runprediction.sh][runprediction.sh] that runs [caffe][caffe] prediction on a specific model within the directory created by **runprediction.sh**
 
 **Usage:**
 
 ```Bash
-./caffepredict.sh 
 usage: caffepredict.sh [-h]
                       model augimagesdir outputdir
 
-              Version: 0.20.0
+              Version: 1.1.0rc1
 
               Runs caffe on CDeep3M model specified by model argument 
               to perform training. The trained model will be stored in
               <model>/trainedmodel directory
               Output from caffe will be redirected to <model>/log/out.log
+              When script completes <outputdir>/DONE file will be created
+              with last line containing 0 upon success. 
     
 positional arguments:
   model                Path to .caffemodel file or directory with caffe
@@ -31,5 +32,5 @@ optional arguments:
 **Example usage:**
 
 ```Bash
-TODO
+caffepredict.sh ~/sbem/mitochrondria/xy5.9nm40nmz/30000iterations_train_out ~/augimages ~/predictout
 ```
