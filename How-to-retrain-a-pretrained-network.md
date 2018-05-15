@@ -62,7 +62,7 @@ For training your model please run CreateTrainJob.m /home/ubuntu/mito_testaugtra
 
 ### Step 3) Run [runtraining.sh](runtraining.sh)
 
-In this step since we already have a trained model in **30000_iterations_train_out** directory so we are going to pass this model directory to [runtraining.sh](runtraining.sh) via the **--retrain** flag. We also set **--additerations**, in this case, to a value 2,000 iterations higher then what the model in **30000_iterations_train_out** had been trained to. 
+In this step since we already have a trained model in **30000_iterations_train_out** directory so we are going to pass this model directory to [runtraining.sh](runtraining.sh) via the **--retrain** flag. We also set **--additerations**, in this case, to a value 200 iterations higher then what the model in **30000_iterations_train_out** had been trained to. 
 
 ```Bash
 runtraining.sh --additerations 200 --retrain ~/sbem/mitochrondria/xy5.9nm40nmz/30000iterations_train_out ~/mito_testaugtrain ~/mito_retrainout
@@ -87,5 +87,14 @@ Copy of /home/ubuntu/sbem/mitochrondria/xy5.9nm40nmz/30000iterations_train_out/3
 Copy of /home/ubuntu/sbem/mitochrondria/xy5.9nm40nmz/30000iterations_train_out/5fm/trainedmodel to /home/ubuntu/mito_retrainout/5fm/trainedmodel success
 
 Detected 4 GPU(s). Will run in parallel.
+Resuming run from snapshot file: /home/ubuntu/mito_retrainout/1fm/trainedmodel/1fm_classifer_iter_30000.solverstate
+Resuming run from snapshot file: /home/ubuntu/mito_retrainout/3fm/trainedmodel/3fm_classifer_iter_30000.solverstate
+Resuming run from snapshot file: /home/ubuntu/mito_retrainout/5fm/trainedmodel/5fm_classifer_iter_30000.solverstate
+
+Training has completed. Have a nice day!
+
+
+Training has completed. Results are stored in /home/ubuntu/mito_retrainout
+Have a nice day!
 ```
 
