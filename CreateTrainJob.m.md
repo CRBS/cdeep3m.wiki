@@ -31,9 +31,6 @@ Copying over model files and creating run scripts ... success
 A new directory has been created: /home/ubuntu/out
 In this directory are 3 directories 1fm,3fm,5fm which
 correspond to 3 caffe models that need to be trainedas well as two scripts:
-
-[caffe_train.sh](caffe_train.sh) -- Runs caffe for a single model
-[run_all_train.sh](run_all_train.sh) -- Runs [caffe_train.sh](caffe_train.sh) serially for all 3 models
 ```
 
 ### Output from CreateTrainJob.m
@@ -42,12 +39,4 @@ correspond to 3 caffe models that need to be trainedas well as two scripts:
 
 * **1fm**, **3fm**, and **5fm** directories
   * Contains the **X** model definition along with configuration files telling caffe how to learn (solver.prototxt)
-
-
-* **[caffe_train.sh](caffe_train.sh)**
-  * Shell script to run caffe to train for an individual model (1fm, 3fm, or 5fm). Output from running this will be written to **out.log** file stored in **\<model\>/log** directory (example: 1fm/log/out.log) This script is usually run by **[run_all_train.sh](run_all_train.sh)**, but can be invoked directly.
-
-* **[run_all_train.sh](run_all_train.sh)**
-  * Shell script that invokes **[caffe_train.sh](caffe_train.sh)** on all three models (1fm, 3fm, and 5fm)
-
 
