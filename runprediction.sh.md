@@ -1,14 +1,16 @@
-This script runs CDeep3M prediction
+Runs Deep3M prediction using via caffe writing output to predictoutdir
 
 Usage:
 
 ```Bash
 usage: runprediction.sh [-h] [--models MODELS] [--augspeed AUGSPEED]
+                              [--maxpackages PACKAGES]
                       trainoutdir imagesdir predictoutdir
 
-              Version: 0.20.0
+              Version: 1.1.0
 
-              Runs Deep3M prediction using via caffe
+              Runs Deep3M prediction using via caffe writing output
+              to predictoutdir
     
 positional arguments:
   trainoutdir          Directory containing Deep3m trained models
@@ -24,4 +26,9 @@ optional arguments:
                        faster performance at cost of lower
                        accuracy. (valid values 1, 2, 4, 10)
                        (default 1)
+  --maxpackages        Number of packages to preprocess before
+                       waiting for prediction to catch up. The
+                       larger the number the more disk space used,
+                       but less likely prediction has to wait
+                       for data to be preprocessed. (default 3)
 ```
