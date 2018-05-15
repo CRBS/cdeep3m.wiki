@@ -7,7 +7,7 @@ usage: runprediction.sh [-h] [--models MODELS] [--augspeed AUGSPEED]
                               [--maxpackages PACKAGES]
                       trainoutdir imagesdir predictoutdir
 
-              Version: 1.1.0rc1
+              Version: 1.1.0
 
               Runs Deep3M prediction using via caffe writing output
               to predictoutdir
