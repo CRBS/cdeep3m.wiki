@@ -62,10 +62,9 @@ This script will create a new directory, denoted as **trainoutdir** in usage abo
 ├── 5fm
 │   ├── log
 │   ├── trainedmodel
-├── caffe_train.sh
 ├── parallel.jobs
 ├── readme.txt
-├── run_all_train.sh
+├── valid_file.txt
 └── train_file.txt
 ```
 
