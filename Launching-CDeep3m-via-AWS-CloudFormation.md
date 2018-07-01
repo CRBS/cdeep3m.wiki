@@ -30,7 +30,7 @@ This page describes steps to run Deep3m via an [AWS][aws] [EC2][ec2] instance vi
 
 **Link below will launch in Oregon Region:**
 
-[![Launch CDeep3m AWS CloudFormation link](https://s3.amazonaws.com/cloudformation-examples/cloudformation-launch-stack.png)](https://console.aws.amazon.com/cloudformation/home?region=us-west-2#/stacks/new?stackName=cdeep3m-stack-1-2-1&templateURL=https://s3-us-west-2.amazonaws.com/cdeep3m-releases/1.2.1/cdeep3m_1.2.1_basic_cloudformation.json)
+[![Launch CDeep3m AWS CloudFormation link](https://s3.amazonaws.com/cloudformation-examples/cloudformation-launch-stack.png)](https://console.aws.amazon.com/cloudformation/home?region=us-west-2#/stacks/new?stackName=cdeep3m-stack-1-2-2&templateURL=https://s3-us-west-2.amazonaws.com/cdeep3m-releases/1.2.2/cdeep3m_1.2.2_basic_cloudformation.json)
 
 **WARNING: Running the above CloudFormation stack will result in EC2 charges**
 
