@@ -16,7 +16,7 @@ This page provides instructions on how to generate training data using [IMOD][im
 
 ## Step 1 Download and unzip the dataset
 
-_A._ Download the [ZIP][zip] file entitled **datasetone.zip** from: 
+**A.** Download the [ZIP][zip] file entitled **datasetone.zip** from: 
 
 https://github.com/CRBS/cdeep3m/wiki/data/datasetone.zip
 
@@ -28,15 +28,15 @@ https://github.com/CRBS/cdeep3m/wiki/data/datasetone.zip
 
  * **For Linux:** Unzip the file into a new folder (e.g. **/home/\<username\>/datasetone**).
 
-C. Open your terminal program
+**C.** Open your terminal program
 
-D. Navigate to the directory to which you unzipped the dataset, using the `cd` command in the terminal:
+**D.** Navigate to the directory to which you unzipped the dataset, using the `cd` command in the terminal:
 
 ```Bash
 cd ~/datasetone
 ```
 
-E. 
+**E.** List the directory's contents using the `ls` command. you should see two files, _sbem_train.mrc_ and _sbem_model.mod`
 
 
 
