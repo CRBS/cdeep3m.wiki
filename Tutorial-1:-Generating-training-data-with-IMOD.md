@@ -38,6 +38,11 @@ cd ~/datasetone
 
 **E.** List the directory's contents using the `ls` command. you should see two files, _sbem_train.mrc_ and _sbem_model.mod_
 
+## Step 2 Determine the properties of the Dataset
+
+**A.** At the command line type `header sbem_train.mrc`
+
+ * The program `header` is part of the [IMOD][imod] software suite, and reads pertinent details from MRC files. The output should contain the following:
 
 
 
