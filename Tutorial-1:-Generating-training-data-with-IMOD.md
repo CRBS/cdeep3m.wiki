@@ -4,17 +4,17 @@
 
 This page provides instructions on how to generate training data using [IMOD][imod] that can be used to train CDeep3M
 
-### Goals
+## Goals
 
 1. Use [IMOD][imod] program to get information about SBEM image stack
 1. Generate a training dataset from training data using [IMOD][imod] to train CDeep3M
 
-### Requirements
+## Requirements
 
 * [IMOD][imod] 
 * ...
 
-### Step 1 Download and unzip the dataset
+## Step 1 Download and unzip the dataset
 
 A. Download the [ZIP][zip] file entitled **datasetone.zip** from: 
 
