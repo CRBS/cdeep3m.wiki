@@ -24,4 +24,18 @@ B. Unzip the contents to an easily accessible location:
 
  * **For Windows 7/8/10:** Unzip the file into a new folder in your home directory. If you used the [IMOD][imod] [cygwin][cygwin] install, the home directory will be **C:\Users\\<username\>** (for windows 10 it may be **C:\cygwin\home\\<username\>**)
 
+ * **For Mac:** Unzip the file into a new folder (e.g. **/Users/<username>/datasetone**).
+
+ * **For Linux:** Unzip the file into a new folder (e.g. **/home/<username>/datasetone**).
+
+C. Open your terminal program
+
+D. Navigate to the directory to which you unzipped the dataset, using the `cd` command in the terminal:
+
+```Bash
+cd ~/datasetone
+```
+
+
+
 
