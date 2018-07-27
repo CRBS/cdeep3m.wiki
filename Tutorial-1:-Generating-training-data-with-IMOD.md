@@ -10,6 +10,7 @@ This page provides instructions on how to generate training data using [IMOD][im
 ### Step 1 Download and unzip the dataset
 
 A. Download dataset from: 
+https://github.com/CRBS/cdeep3m/wiki/data/datasetone.zip
 
 B. 
 
