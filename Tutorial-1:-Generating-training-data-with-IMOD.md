@@ -36,6 +36,8 @@ D. Navigate to the directory to which you unzipped the dataset, using the `cd` c
 cd ~/datasetone
 ```
 
+E. 
+
 
 
 
