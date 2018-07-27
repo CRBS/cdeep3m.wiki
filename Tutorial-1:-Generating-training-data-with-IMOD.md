@@ -36,7 +36,7 @@ https://github.com/CRBS/cdeep3m/wiki/data/datasetone.zip
 cd ~/datasetone
 ```
 
-**E.** List the directory's contents using the `ls` command. you should see two files, _sbem_train.mrc_ and _sbem_model.mod`
+**E.** List the directory's contents using the `ls` command. you should see two files, _sbem_train.mrc_ and _sbem_model.mod_
 
 
 
