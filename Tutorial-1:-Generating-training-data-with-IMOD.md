@@ -52,5 +52,9 @@ cd ~/datasetone
 
 **B.** To save time open the existing model file _sbem_model.mod_ by clicking File->Open Model in **3dmod** as seen in here:
 
-**C.** In this course, we will be generating training data for mitochondria. Using the techniques described in the lecture or this **TODO add link**, manually segment all instances of mitochondria in tile number **2** of your training data stack. For more information on segmentation and model files click [here][3dmodguide]. A useful video illustrating the use of IMOD's Drawing tools can be found [here][drawingtoolsvideo]
+**C.** In this course, we will be generating training data for mitochondria. Using the techniques described in the lecture or this **TODO add link**, manually segment all instances of mitochondria in tile number **2** of your training data stack. 
+
+For more information on segmentation and model files click [here][3dmodguide]. 
+
+A useful video illustrating the use of IMOD's Drawing tools can be found [here][drawingtoolsvideo]
 
