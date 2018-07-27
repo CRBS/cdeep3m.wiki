@@ -1,6 +1,8 @@
 [imod]: https://bio3d.colorado.edu/imod/
 [sbem]: http://www.gatan.com/techniques/serial-block-face-imaging
 [zip]: https://en.wikipedia.org/wiki/Zip_(file_format)
+[3dmodguide]: https://bio3d.colorado.edu/imod/doc/3dmodguide.html
+[drawingtoolsvideo]: https://www.youtube.com/watch?v=BsNSVLIQ-cE
 
 This page provides instructions on how to generate training data using [IMOD][imod] that can be used to train CDeep3M
 
@@ -44,5 +46,11 @@ cd ~/datasetone
 
  * The program `header` is part of the [IMOD][imod] software suite, and reads pertinent details from MRC files. The output should contain the following:
 
+## Step 3 Update IMOD Model File for Training labels
 
+**A.** Open the training data stack in 3dmod: `3dmod sbem_train.mrc`
+
+**B.** To save time open the existing model file _sbem_model.mod_ by clicking File->Open Model in **3dmod** as seen in here:
+
+**C.** In this course, we will be generating training data for mitochondria. Using the techniques described in the lecture or this **TODO add link**, manually segment all instances of mitochondria in tile number **2** of your training data stack. For more information on segmentation and model files click [here][3dmodguide]. A useful video illustrating the use of IMOD's Drawing tools can be found [here][drawingtoolsvideo]
 
