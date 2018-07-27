@@ -1,6 +1,13 @@
 [imod]: https://bio3d.colorado.edu/imod/
+[sbem]: http://www.gatan.com/techniques/serial-block-face-imaging
+[zip]: https://en.wikipedia.org/wiki/Zip_(file_format)
 
 This page provides instructions on how to generate training data using [IMOD][imod] that can be used to train CDeep3M
+
+### Goals
+
+1. Use [IMOD][imod] program to get information about SBEM image stack
+1. Generate a training dataset from training data using [IMOD][imod] to train CDeep3M
 
 ### Requirements
 
@@ -9,8 +16,13 @@ This page provides instructions on how to generate training data using [IMOD][im
 
 ### Step 1 Download and unzip the dataset
 
-A. Download dataset from: 
+A. Download the [ZIP][zip] file entitled **datasetone.zip** from: 
+
 https://github.com/CRBS/cdeep3m/wiki/data/datasetone.zip
 
-B. 
+B. Unzip the contents to an easily accessible location:
+
+* * i. hi
+* * ii. bye
+
 
