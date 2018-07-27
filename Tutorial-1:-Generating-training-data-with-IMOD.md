@@ -58,3 +58,5 @@ For more information on segmentation and model files click [here][3dmodguide].
 
 A useful video illustrating the use of IMOD's Drawing tools can be found [here][drawingtoolsvideo]
 
+**D.** Be sure to save the model when done with name _sbem_model.mod_
+
