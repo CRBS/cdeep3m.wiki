@@ -22,7 +22,7 @@ https://github.com/CRBS/cdeep3m/wiki/data/datasetone.zip
 
 B. Unzip the contents to an easily accessible location:
 
-* * i. hi
-* * ii. bye
+ * i. hi
+ * ii. bye
 
 
