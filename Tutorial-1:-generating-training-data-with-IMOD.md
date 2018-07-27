@@ -9,7 +9,7 @@ This page provides instructions on how to generate training data using [IMOD][im
 
 ### Step 1 Download and unzip the dataset
 
-1a. hi
+A. Download dataset from: 
 
-1a. bye
+B. 
 
