@@ -53,8 +53,6 @@ cd ~/datasetone
 
 ![Detailed view showing output of header sbem_train.mrc](images/tutorial1/headerdetails.png)
 
-![Terminal showing output of header sbem_train.mrc](images/tutorial1/header.png)
-
  * The program `header` is part of the [IMOD][imod] software suite, and reads pertinent details from MRC files. 
 
 ![Terminal showing output of header sbem_train.mrc](images/tutorial1/header.png)
