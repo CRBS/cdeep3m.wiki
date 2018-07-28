@@ -53,6 +53,8 @@ cd ~/datasetone
 
  * The program `header` is part of the [IMOD][imod] software suite, and reads pertinent details from MRC files. The output should contain the following:
 
+![Terminal showing output of header sbem_train.mrc](images/tutorial1/header.png)
+
 ## Step 3 Update [IMOD][imod] model file for training labels
 
 **A.** Open the training data stack in 3dmod: `3dmod sbem_train.mrc`
