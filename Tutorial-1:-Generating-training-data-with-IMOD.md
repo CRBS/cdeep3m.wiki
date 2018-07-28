@@ -39,6 +39,8 @@ https://github.com/CRBS/cdeep3m/wiki/data/datasetone.zip
 cd ~/datasetone
 ```
 
+![Terminal showing unzip of datasetone.zip file](images/tutorial1/download.png)
+
 **E.** List the directory's contents using the `ls` command. you should see two files, **_sbem_train.mrc_** and **_sbem_model.mod_**
 
 ## Step 2 Determine the properties of the dataset
