@@ -25,7 +25,12 @@ https://github.com/CRBS/cdeep3m/wiki/data/datasetone.zip
 
 **B.** Unzip the contents to an easily accessible location:
 
- * **For Windows 7/8/10:** Unzip the file into a new folder in your home directory. If you used the [IMOD][imod] [cygwin][cygwin] install, the home directory will be **C:\Users\\<username\>** (for windows 10 it may be **C:\cygwin\home\\<username\>**)
+ * **For Windows 7/8/10:** Unzip the file into a new folder in your home directory. If you used the [IMOD][imod] [cygwin][cygwin] install, the home directory will be **C:\Users\\<username\>** (for windows 10 it may be **C:\cygwin\home\\<username\>**) From the [cygwin][cygwin] terminal this can be done with this command:
+
+```Bash
+unzip $HOMEPATH/Downloads/datasetone.zip
+```
+
 
  * **For Mac:** Unzip the file into a new folder (e.g. **/Users/\<username\>/datasetone**).
 
