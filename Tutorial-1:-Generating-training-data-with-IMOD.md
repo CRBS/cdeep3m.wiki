@@ -40,13 +40,13 @@ cd ~/datasetone
 
 **E.** List the directory's contents using the `ls` command. you should see two files, _sbem_train.mrc_ and _sbem_model.mod_
 
-## Step 2 Determine the properties of the Dataset
+## Step 2 Determine the properties of the dataset
 
 **A.** At the command line type `header sbem_train.mrc`
 
  * The program `header` is part of the [IMOD][imod] software suite, and reads pertinent details from MRC files. The output should contain the following:
 
-## Step 3 Update IMOD Model File for Training labels
+## Step 3 Update [IMOD][imod] model file for training labels
 
 **A.** Open the training data stack in 3dmod: `3dmod sbem_train.mrc`
 
@@ -59,4 +59,27 @@ For more information on segmentation and model files click [here][3dmodguide].
 A useful video illustrating the use of IMOD's Drawing tools can be found [here][drawingtoolsvideo]
 
 **D.** Be sure to save the model when done with name _sbem_model.mod_
+
+## Step 4. Generate a Training label stack
+
+Goal: generate a new MRC stack with same dimensions as the training images (we previously segmented)
+All pixels inside of the traced contours value = 1,
+All pixels outside of the traced contours value = 0.
+Binary label stack will be created that will serve to tell the CDeep3M training algorithm where mitochondria are.
+We will use the [IMOD][imod] program `imodmop` to generate this stack.
+
+**A.** Create the binary label stack using the following command:
+
+```Bash
+imodmop -mask 1 sbem_model.mod sbem_train.mrc sbem_train_labels.mrc
+```
+
+(To understance the meaning of these arguments and the `imodmop` syntax, view the **imodmop** man page in the terminal by typing `man imodmop` -- to exit the man page type `q` 
+
+**B.** Visuallize the label stack using 3dmod:
+
+```Bash
+3dmod sbem_train_labels.mrc
+```
+
 
