@@ -38,7 +38,7 @@ https://github.com/CRBS/cdeep3m/wiki/data/datasetone.zip
 cd ~/datasetone
 ```
 
-**E.** List the directory's contents using the `ls` command. you should see two files, _sbem_train.mrc_ and _sbem_model.mod_
+**E.** List the directory's contents using the `ls` command. you should see two files, **_sbem_train.mrc_** and **_sbem_model.mod_**
 
 ## Step 2 Determine the properties of the dataset
 
@@ -94,7 +94,7 @@ mkdir -p train/images
 mkdir -p train/labels
 ```
 
-**B.** Next, convert the MRC stack of raw training images to individually numbered PNGs using the [IMOD][imod} program `mrc2tif`. The **'-p'** forces conversion to PNG, rant then TIF and the **'x'** at end is needed by `mrc2tif` as a filename prefix:
+**B.** Next, convert the MRC stack of raw training images to individually numbered PNGs using the [IMOD][imod] program `mrc2tif`. The **'-p'** forces conversion to PNG, rant then TIF and the **'x'** at end is needed by `mrc2tif` as a filename prefix:
 
 ```Bash
 mrc2tif -p sbem_train_labels.mrc train/images/x
