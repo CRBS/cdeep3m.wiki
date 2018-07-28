@@ -49,11 +49,15 @@ cd ~/datasetone
 
 ## Step 2 Determine the properties of the dataset
 
-**A.** At the command line type `header sbem_train.mrc`
+**A.** At the command line type `header sbem_train.mrc` and output like the following will be displayed:
+
+![Terminal showing output of header sbem_train.mrc](images/tutorial1/header.png)
 
  * The program `header` is part of the [IMOD][imod] software suite, and reads pertinent details from MRC files. The output should contain the following:
 
-![Terminal showing output of header sbem_train.mrc](images/tutorial1/header.png)
+![Detailed view showing output of header sbem_train.mrc](images/tutorial1/headerdetails.png)
+
+
 
 ## Step 3 Update [IMOD][imod] model file for training labels
 
