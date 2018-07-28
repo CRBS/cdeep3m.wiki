@@ -31,7 +31,6 @@ https://github.com/CRBS/cdeep3m/wiki/data/datasetone.zip
 unzip $HOMEPATH/Downloads/datasetone.zip
 ```
 
-
  * **For Mac:** Unzip the file into a new folder (e.g. **/Users/\<username\>/datasetone**).
 
  * **For Linux:** Unzip the file into a new folder (e.g. **/home/\<username\>/datasetone**).
