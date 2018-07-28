@@ -3,6 +3,7 @@
 [zip]: https://en.wikipedia.org/wiki/Zip_(file_format)
 [3dmodguide]: https://bio3d.colorado.edu/imod/doc/3dmodguide.html
 [drawingtoolsvideo]: https://www.youtube.com/watch?v=BsNSVLIQ-cE
+[cygwin]: http://www.cygwin.com/
 
 This page provides instructions on how to generate training data using [IMOD][imod] that can be used to train CDeep3M
 
@@ -14,7 +15,7 @@ This page provides instructions on how to generate training data using [IMOD][im
 ## Requirements
 
 * [IMOD][imod] 
-* ...
+* Command line terminal (on Windows the Cygwin Terminal that is installed with [IMOD][imod] will work just fine)
 
 ## Step 1 Download and unzip the dataset
 
