@@ -75,7 +75,7 @@ For more information on segmentation and model files click [here][3dmodguide].
 
 A useful video illustrating the use of IMOD's Drawing tools can be found [here][drawingtoolsvideo]
 
-**D.** Be sure to save the model when done with name _sbem_model.mod_
+**D.** Be sure to save the model when done using the same name _sbem_model.mod_
 
 ## Step 4. Generate a Training label stack
 
