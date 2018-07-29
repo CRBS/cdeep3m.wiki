@@ -114,7 +114,7 @@ The CDeep3M training algorithm can take PNGs (or tifs). So we will convert from 
 
 ```Bash
 mkdir -p train/images
-mkdir -p train/labels
+mkdir train/labels
 ```
 
 **B.** Next, convert the MRC stack of raw training images to individually numbered PNGs using the [IMOD][imod] program `mrc2tif`. The **'-p'** forces conversion to PNG, rant then TIF and the **'x'** at end is needed by `mrc2tif` as a filename prefix:
@@ -126,6 +126,9 @@ mrc2tif -p sbem_train_labels.mrc train/images/x
 **C.** Convert the MRC stack of training labels to individually numbered PNGs using the [IMOD][imod] program `mrc2tif`:
 
 ```Bash
-mrc2tif -p sbem_train_labels.mrc train/labels/x
+mrc2tif  sbem_train_labels.mrc train/labels/x
 ```
+
+![Terminal showing commands to generate training data](images/tutorial1/gentrain.png)
+
 
