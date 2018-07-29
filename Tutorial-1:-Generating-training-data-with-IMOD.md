@@ -85,9 +85,13 @@ A useful video illustrating the use of IMOD's Drawing tools can be found [here][
 ## Step 4. Generate a Training label stack
 
 Goal: generate a new MRC stack with same dimensions as the training images (we previously segmented)
+
 All pixels inside of the traced contours value = 1,
+
 All pixels outside of the traced contours value = 0.
+
 Binary label stack will be created that will serve to tell the CDeep3M training algorithm where mitochondria are.
+
 We will use the [IMOD][imod] program `imodmop` to generate this stack.
 
 **A.** Create the binary label stack using the following command:
