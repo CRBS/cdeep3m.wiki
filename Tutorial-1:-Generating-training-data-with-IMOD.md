@@ -103,6 +103,7 @@ imodmop -mask 1 sbem_model.mod sbem_train.mrc sbem_train_labels.mrc
 ```Bash
 3dmod sbem_train_labels.mrc
 ```
+![Shows loaded binary mrc stack in 3dmod](images/tutorial1/binarymodel.png)
 
 ## Step 5 Generate training image and label PNGs
 
