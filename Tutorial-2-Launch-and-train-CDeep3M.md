@@ -10,7 +10,7 @@
 
 This page provides instructions on how to train CDeep3M using training data generated in:
 
-[Tutorial 1: Generating training data with IMOD](https://github.com/CRBS/cdeep3m/wiki/Tutorial-1:-Generating-training-data-with-IMOD)
+[Tutorial 1: Generating training data with IMOD](Tutorial-1-Generating-training-data-with-IMOD)
 
 ## Goals
 
