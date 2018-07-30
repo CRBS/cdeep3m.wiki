@@ -7,7 +7,7 @@
 [tif]: https://en.wikipedia.org/wiki/TIFF
 [aws]: https://aws.amazon.com/
 
-This page provides instructions on how to train CDeep3M using training data generated in [Tutorial 1](Tutorial-1\:-Generating-training-data-with-IMOD)
+This page provides instructions on how to train CDeep3M using training data generated in [Tutorial 1][https://github.com/CRBS/cdeep3m/wiki/Tutorial-1:-Generating-training-data-with-IMOD]
 
 ## Goals
 
