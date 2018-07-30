@@ -30,10 +30,9 @@ This page provides instructions on how to train CDeep3M using training data gene
 
 ## Step 2 Optionally download dataset two
 
-From the previous tutorial (add link) you should have generated training data which is stored in the **_train_** directory and you should have a terminal open to that directory as seen here:
+From the previous [tutorial](Tutorial-1-Generating-training-data-with-IMOD) you should have generated training data which is stored in the **_train_** directory and you should have a terminal open to that directory as seen here:
 
 If not, [click here](Download-datasettwo) to download training data that can be used for this tutorial.
-
 
 ## Step 3 Upload train directory to CDeep3M instance
 
