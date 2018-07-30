@@ -28,37 +28,14 @@ This page provides instructions on how to train CDeep3M using training data gene
 
 [Follow these instructions to launch CDeep3M instance on AWS](Launching-CDeep3m-via-AWS-CloudFormation)
 
-## Step 2 Download and unzip dataset two
+## Step 2 Optionally download dataset two
 
-**A.** Download the [ZIP][zip] file entitled **[datasettwo.zip](https://github.com/CRBS/cdeep3m/wiki/data/datasettwo.zip)** from: 
+From the previous tutorial (add link) you should have generated training data which is stored in the **_train_** directory and you should have a terminal open to that directory as seen here:
 
-https://github.com/CRBS/cdeep3m/wiki/data/datasettwo.zip
+If not, [click here](Download-datasettwo) to download training data that can be used for this tutorial.
 
-**B.** Unzip the contents to an easily accessible location:
 
- * **For Windows 7/8/10:** Unzip the file into a new folder in your home directory. If you used the [IMOD][imod] [cygwin][cygwin] install, the home directory will be **C:\Users\\<username\>** (for windows 10 it may be **C:\cygwin\home\\<username\>**) 
-
-From the [cygwin][cygwin] terminal this can be done with this command (_$HOMEPATH_ is an environment variable in Windows set to the user's home directory):
-
-```Bash
-unzip $HOMEPATH/Downloads/datasettwo.zip
-```
-
- * **For Mac:** Unzip the file into a new folder (e.g. **/Users/\<username\>/datasettwo**).
-
- * **For Linux:** Unzip the file into a new folder (e.g. **/home/\<username\>/datasettwo**).
-
-**C.** Open your terminal program
-
-**D.** Navigate to the directory to which you unzipped the dataset, using the `cd` command in the terminal:
-
-```Bash
-cd ~/datasettwo
-```
-
-**E.** List the directory's contents using the `ls` command. you should see one directory, **_train_**
-
-## Step 3 Upload dataset two to CDeep3M instance
+## Step 3 Upload train directory to CDeep3M instance
 
 ## Step 4 Run CDeep3M train job
 
