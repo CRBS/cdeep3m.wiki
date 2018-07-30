@@ -35,7 +35,7 @@ This page provides instructions on how to train CDeep3M using training data gene
 
 From the previous [tutorial](Tutorial-1-Generating-training-data-with-IMOD) you should have generated training data which is stored in the **_train_** directory and you should have a terminal open where the **_train_** directory is visible as seen here:
 
-![Terminal showing unzip of datasettwo.zip file](images/tutorial2/download2.png)
+![Terminal showing unzip of datasettwo.zip file](images/tutorial2/download3.png)
 
 If not, [click here](Download-datasettwo) to download training data that can be used for this tutorial.
 
