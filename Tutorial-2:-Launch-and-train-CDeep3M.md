@@ -6,6 +6,7 @@
 [png]: https://en.wikipedia.org/wiki/Portable_Network_Graphics
 [tif]: https://en.wikipedia.org/wiki/TIFF
 [aws]: https://aws.amazon.com/
+[ssh]: https://www.ssh.com/ssh/
 
 This page provides instructions on how to train CDeep3M using training data generated in:
 
