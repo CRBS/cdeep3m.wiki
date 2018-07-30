@@ -36,7 +36,8 @@ unzip $HOMEPATH/Downloads/datasettwo.zip
 cd ~/datasettwo
 ```
 
-**E.** List the directory's contents using the `ls` command. you should see one directory, **_train_**
+**E.** List the directory's contents using the `ls` command. you should see one directory, **_train_** Below is a screenshot of example output with additional `ls` commands to display contents of **_train/images_** and **_train/labels_** directories.
 
+![Terminal showing contents of datasettwo.zip file](images/tutorial2/download3.png)
 
 [Click here to continue with Tutorial 2](Tutorial-2-Launch-and-train-CDeep3M#step-3-upload-train-directory-to-cdeep3m-instance)
