@@ -22,6 +22,8 @@ From the [cygwin][cygwin] terminal this can be done with this command (_$HOMEPAT
 unzip $HOMEPATH/Downloads/datasettwo.zip
 ```
 
+![Terminal showing unzip of datasettwo.zip file](images/tutorial2/download2.png)
+
  * **For Mac:** Unzip the file into a new folder (e.g. **/Users/\<username\>/datasettwo**).
 
  * **For Linux:** Unzip the file into a new folder (e.g. **/home/\<username\>/datasettwo**).
