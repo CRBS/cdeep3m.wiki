@@ -10,7 +10,7 @@
 
 This page provides instructions on how to run CDeep3M with trained model created in:
 
-[Tutorial 2: Launch and train CDeep3M](https://github.com/CRBS/cdeep3m/wiki/Tutorial-2:-Launch-and-train-CDeep3M)
+[Tutorial 2: Launch and train CDeep3M](https://github.com/CRBS/cdeep3m/wiki/Tutorial-2-Launch-and-train-CDeep3M)
 
 ## Goals
 
