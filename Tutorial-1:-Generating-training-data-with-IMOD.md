@@ -6,6 +6,7 @@
 [drawingtoolsvideo]: https://www.youtube.com/watch?v=BsNSVLIQ-cE
 [cygwin]: http://www.cygwin.com/
 [png]: https://en.wikipedia.org/wiki/Portable_Network_Graphics
+[tif]: https://en.wikipedia.org/wiki/TIFF
 
 
 This page provides instructions on how to generate training data using [IMOD][imod] that can be used to train CDeep3M
@@ -118,7 +119,7 @@ imodmop -mask 1 sbem_model.mod sbem_train.mrc sbem_train_labels.mrc
 
 ## Step 5 Generate training image and label [PNGs][png]
 
-The CDeep3M training algorithm can take [PNGs][png] (or tifs). So we will convert from [MRC][mrc] to [PNG][png]. 
+The CDeep3M training algorithm can take [PNGs][png] (or [TIFs][tif]). So we will convert from [MRC][mrc] to [PNG][png]. 
 
 **A.** First we need to make sub-directories under the **_train_** folder for images and labels
 (The **'-p'** argument for `mkdir` will automatically create any missing parent directories):
@@ -128,7 +129,7 @@ mkdir -p train/images
 mkdir train/labels
 ```
 
-**B.** Next, convert the [MRC][mrc] stack of raw training images to individually numbered PNGs using the [IMOD][imod] program `mrc2tif`. The **'-p'** forces conversion to [PNG][png], rant then TIF and the **'x'** at end is needed by `mrc2tif` as a filename prefix:
+**B.** Next, convert the [MRC][mrc] stack of raw training images to individually numbered [PNGs][png] using the [IMOD][imod] program `mrc2tif`. The **'-p'** forces conversion to [PNG][png], rant then [TIF][tif] and the **'x'** at end is needed by `mrc2tif` as a filename prefix:
 
 ```Bash
 mrc2tif -p sbem_train_labels.mrc train/images/x
