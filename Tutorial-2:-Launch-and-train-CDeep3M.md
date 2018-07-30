@@ -26,6 +26,8 @@ This page provides instructions on how to train CDeep3M using training data gene
 
 ## Step 1 Launch CDeep3M instance on AWS
 
+[Follow these instructions to launch CDeep3M instance on AWS](Launching-CDeep3m-via-AWS-CloudFormation)
+
 
 ## Step 2 Download and unzip dataset two
 
