@@ -7,6 +7,7 @@
 [cygwin]: http://www.cygwin.com/
 [png]: https://en.wikipedia.org/wiki/Portable_Network_Graphics
 [tif]: https://en.wikipedia.org/wiki/TIFF
+[imodprogramlist]: https://bio3d.colorado.edu/imod/doc/program_listing.html
 
 
 This page provides instructions on how to generate training data using [IMOD][imod] that can be used to train CDeep3M
@@ -59,7 +60,7 @@ cd ~/datasetone
 
 ![Detailed view showing output of header sbem_train.mrc](images/tutorial1/headerdetails.png)
 
- * The program `header` is part of the [IMOD][imod] software suite, and reads pertinent details from [MRC][mrc] files. 
+ * The program `header` is part of the [IMOD][imod] software suite, and reads pertinent details from [MRC][mrc] files. [Click here for a list of tools in IMOD][imodprogramlist]
 
 ![Terminal showing output of header sbem_train.mrc](images/tutorial1/header.png)
 
