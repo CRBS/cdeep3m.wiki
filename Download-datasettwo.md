@@ -35,3 +35,6 @@ cd ~/datasettwo
 ```
 
 **E.** List the directory's contents using the `ls` command. you should see one directory, **_train_**
+
+
+[Click here to continue with Tutorial 2](Tutorial-2-Launch-and-train-CDeep3M#step-3-upload-train-directory-to-cdeep3m-instance)
