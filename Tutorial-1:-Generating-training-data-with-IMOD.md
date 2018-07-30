@@ -83,7 +83,7 @@ Loaded model (mitochondria are outlined in green)
 ![Shows loaded model in 3dmod](images/tutorial1/openmodel3.png)
 
 
-**C.** In this course, we will be generating training data for mitochondria. Using the techniques described in the lecture or this **TODO add link**, manually segment all instances of mitochondria in tile number **2** of your training data stack. 
+**C.** In this tutorial, we will be generating training data for mitochondria. Using the techniques described **TODO add link**, manually segment all instances of mitochondria in tile number **2** of your training data stack. 
 
 For more information on segmentation and model files click [here][3dmodguide]. 
 
