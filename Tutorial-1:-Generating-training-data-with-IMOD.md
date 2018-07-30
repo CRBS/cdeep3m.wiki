@@ -14,7 +14,7 @@ This page provides instructions on how to generate training data using [IMOD][im
 
 ## Requirements
 
-* [IMOD][imod] 
+* [IMOD][imod] installed with [cygwin][cygwin]
 * Command line terminal (on Windows the Cygwin Terminal that is installed with [IMOD][imod] will work just fine)
 
 ## Step 1 Download and unzip the dataset
