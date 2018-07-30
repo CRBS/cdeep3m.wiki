@@ -1,3 +1,13 @@
+[imod]: https://bio3d.colorado.edu/imod/
+[mrc]: https://en.wikipedia.org/wiki/MRC_(file_format)
+[sbem]: http://www.gatan.com/techniques/serial-block-face-imaging
+[zip]: https://en.wikipedia.org/wiki/Zip_(file_format)
+[3dmodguide]: https://bio3d.colorado.edu/imod/doc/3dmodguide.html
+[drawingtoolsvideo]: https://www.youtube.com/watch?v=BsNSVLIQ-cE
+[cygwin]: http://www.cygwin.com/
+[png]: https://en.wikipedia.org/wiki/Portable_Network_Graphics
+[tif]: https://en.wikipedia.org/wiki/TIFF
+
 **A.** Download the [ZIP][zip] file entitled **[datasettwo.zip](https://github.com/CRBS/cdeep3m/wiki/data/datasettwo.zip)** from: 
 
 https://github.com/CRBS/cdeep3m/wiki/data/datasettwo.zip
