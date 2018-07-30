@@ -31,7 +31,7 @@ This page provides instructions on how to train CDeep3M using training data gene
 
 [Follow these instructions to launch CDeep3M instance on AWS](Launching-CDeep3m-via-AWS-CloudFormation)
 
-## Step 2 Optionally download dataset two
+## Step 2 Download dataset two
 
 From the previous [tutorial](Tutorial-1-Generating-training-data-with-IMOD) you should have generated training data which is stored in the **_train_** directory and you should have a terminal open where the **_train_** directory is visible as seen here:
 
@@ -39,9 +39,19 @@ From the previous [tutorial](Tutorial-1-Generating-training-data-with-IMOD) you 
 
 If not, [click here](Download-datasettwo) to download training data that can be used for this tutorial.
 
-## Step 3 Preprocess training data
+## Step 3 Upload train directory to CDeep3M instance
 
-## Step 4 Upload train directory to CDeep3M instance
+**A.** Upload **_train_** directory to CDeep3M instance created in Step 1 using commands below
+
+```Bash
+scp -i ~/.ssh/id_rsa -r train ubuntu@<PublicDNS value from AWS>:/home/ubuntu/.
+```
+
+![Terminal showing upload of train directory to CDeep3M instance](images/tutorial2/uploadtrain.png)
+
+## Step 4 Preprocess training data
+
+
 
 ## Step 5 Run CDeep3M train job
 
