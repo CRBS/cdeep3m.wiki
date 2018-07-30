@@ -39,10 +39,12 @@ From the previous [tutorial](Tutorial-1-Generating-training-data-with-IMOD) you 
 
 If not, [click here](Download-datasettwo) to download training data that can be used for this tutorial.
 
-## Step 3 Upload train directory to CDeep3M instance
+## Step 3 Preprocess training data
 
-## Step 4 Run CDeep3M train job
+## Step 4 Upload train directory to CDeep3M instance
 
-## Step 5 Check CDeep3M train job status
+## Step 5 Run CDeep3M train job
 
-## Step 6 Download results
+## Step 6 Check CDeep3M train job status
+
+## Step 7 Download results
