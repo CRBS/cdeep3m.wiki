@@ -1,9 +1,12 @@
 [imod]: https://bio3d.colorado.edu/imod/
+[mrc]: https://en.wikipedia.org/wiki/MRC_(file_format)
 [sbem]: http://www.gatan.com/techniques/serial-block-face-imaging
 [zip]: https://en.wikipedia.org/wiki/Zip_(file_format)
 [3dmodguide]: https://bio3d.colorado.edu/imod/doc/3dmodguide.html
 [drawingtoolsvideo]: https://www.youtube.com/watch?v=BsNSVLIQ-cE
 [cygwin]: http://www.cygwin.com/
+[png]: https://en.wikipedia.org/wiki/Portable_Network_Graphics
+
 
 This page provides instructions on how to generate training data using [IMOD][imod] that can be used to train CDeep3M
 
@@ -55,7 +58,7 @@ cd ~/datasetone
 
 ![Detailed view showing output of header sbem_train.mrc](images/tutorial1/headerdetails.png)
 
- * The program `header` is part of the [IMOD][imod] software suite, and reads pertinent details from MRC files. 
+ * The program `header` is part of the [IMOD][imod] software suite, and reads pertinent details from [MRC][mrc] files. 
 
 ![Terminal showing output of header sbem_train.mrc](images/tutorial1/header.png)
 
@@ -88,7 +91,7 @@ A useful video illustrating the use of IMOD's Drawing tools can be found [here][
 
 ## Step 4. Generate a Training label stack
 
-Goal: generate a new MRC stack with same dimensions as the training images (we previously segmented)
+**Goal:** generate a new [MRC][mrc] stack with same dimensions as the training images (we previously segmented)
 
 All pixels inside of the traced contours value = 1,
 
@@ -113,9 +116,9 @@ imodmop -mask 1 sbem_model.mod sbem_train.mrc sbem_train_labels.mrc
 ```
 ![Shows loaded binary mrc stack in 3dmod](images/tutorial1/binarymodel.png)
 
-## Step 5 Generate training image and label PNGs
+## Step 5 Generate training image and label [PNGs][png]
 
-The CDeep3M training algorithm can take PNGs (or tifs). So we will convert from MRC to PNG. 
+The CDeep3M training algorithm can take [PNGs][png] (or tifs). So we will convert from [MRC][mrc] to [PNG][png]. 
 
 **A.** First we need to make sub-directories under the **_train_** folder for images and labels
 (The **'-p'** argument for `mkdir` will automatically create any missing parent directories):
@@ -125,13 +128,13 @@ mkdir -p train/images
 mkdir train/labels
 ```
 
-**B.** Next, convert the MRC stack of raw training images to individually numbered PNGs using the [IMOD][imod] program `mrc2tif`. The **'-p'** forces conversion to PNG, rant then TIF and the **'x'** at end is needed by `mrc2tif` as a filename prefix:
+**B.** Next, convert the [MRC][mrc] stack of raw training images to individually numbered PNGs using the [IMOD][imod] program `mrc2tif`. The **'-p'** forces conversion to [PNG][png], rant then TIF and the **'x'** at end is needed by `mrc2tif` as a filename prefix:
 
 ```Bash
 mrc2tif -p sbem_train_labels.mrc train/images/x
 ```
 
-**C.** Convert the MRC stack of training labels to individually numbered PNGs using the [IMOD][imod] program `mrc2tif`:
+**C.** Convert the [MRC][mrc] stack of training labels to individually numbered [PNGs][png] using the [IMOD][imod] program `mrc2tif`:
 
 ```Bash
 mrc2tif  sbem_train_labels.mrc train/labels/x
