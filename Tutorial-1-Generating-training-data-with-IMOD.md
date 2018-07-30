@@ -20,8 +20,7 @@ This page provides instructions on how to generate training data using [IMOD][im
 
 ## Requirements
 
-* IMOD [Click here for installation instructions][imodinstall]
-* Command line terminal (on Windows the Cygwin Terminal that is installed with [IMOD][imod] will work just fine)
+* [Follow these instructions to install IMOD and setup an ssh key][imodinstall]
 
 ## Step 1 Download and unzip the dataset
 
