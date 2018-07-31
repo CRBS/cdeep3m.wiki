@@ -73,6 +73,7 @@ ls train
 ```Bash
 PreprocessTrainingData.m ~/train/images ~/train/labels ~/augtrain
 ```
+
 **Output:**
 
 ```Bash
@@ -111,6 +112,8 @@ For training your model please run runtraining.sh /home/ubuntu/augtrain <desired
 ```
 
 ![Terminal showing run of PreprocessTrainingData.m](images/tutorial2/preprocess.png)
+
+[Click here for more information about PreprocessTrainingData.m](PreprocessTrainingData.m)
 
 ## Step 5 Run CDeep3M train job
 
