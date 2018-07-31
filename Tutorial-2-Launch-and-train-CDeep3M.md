@@ -67,6 +67,51 @@ ls train
 
 ## Step 4 Preprocess training data
 
+**A.** Preprocess training data by running `PreprocessTrainingData.m` command which takes three arguments in order; images directory, labels directory, and output directory:
+
+```Bash
+PreprocessTrainingData.m ~/train/images ~/train/labels ~/augtrain
+```
+**Output:**
+
+```Bash
+octave: X11 DISPLAY environment variable not set
+octave: disabling GUI features
+Starting Training data Preprocessing
+Training Image Path:
+/home/ubuntu/train/images
+Training Label Path:
+/home/ubuntu/train/labels/
+Output Path:
+/home/ubuntu/augtrain
+Loading:
+/home/ubuntu/train/images
+Image importer loading ...
+/home/ubuntu/train/images
+Reading file: /home/ubuntu/train/images/x.000.png
+.
+.
+Verifying labels
+Checking image dimensions
+Augmenting training data 1-8 and 9-16
+
+Create variation 1 and 9
+Saving: /home/ubuntu/augtrain/training_full_stacks_v1.h5
+Saving: /home/ubuntu/augtrain/training_full_stacks_v9.h5
+.
+.
+Create variation 8 and 16
+Saving: /home/ubuntu/augtrain/training_full_stacks_v8.h5
+Saving: /home/ubuntu/augtrain/training_full_stacks_v16.h5
+Elapsed time is 9.76223 seconds.
+-> Training data augmentation completed
+Training data stored in /home/ubuntu/augtrain
+For training your model please run runtraining.sh /home/ubuntu/augtrain <desired output directory>
+```
+
+![Terminal showing run of PreprocessTrainingData.m](images/tutorial2/preprocess.png)
+
+
 
 
 ## Step 5 Run CDeep3M train job
