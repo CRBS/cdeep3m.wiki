@@ -74,6 +74,8 @@ ls train
 PreprocessTrainingData.m ~/train/images ~/train/labels ~/augtrain
 ```
 
+[Click here for more information about PreprocessTrainingData.m](PreprocessTrainingData.m)
+
 **Output:**
 
 ```Bash
@@ -113,8 +115,6 @@ For training your model please run runtraining.sh /home/ubuntu/augtrain <desired
 
 ![Terminal showing run of PreprocessTrainingData.m](images/tutorial2/preprocess.png)
 
-[Click here for more information about PreprocessTrainingData.m](PreprocessTrainingData.m)
-
 ## Step 5 Run CDeep3M train job
 
 **A.** Since training can take a while (hours to even days) we will be using the `screen` command so we can disconnect. Information about `screen` can be found [here][screen] or by typing `man screen` from the terminal. Type `screen` as seen below. 
@@ -127,11 +127,13 @@ screen
 
 Hit **space** bar key to continue
 
-**B.** CDeep3M training is done by invoking `runtraining.sh` command. Type in the following command:
+**B.** CDeep3M training is done by invoking `runtraining.sh` command. In the example below we will be training for **20** iterations which is too short to be of any value, but shows the process. Type the following command:
 
 ```Bash
 runtraining.sh --numiterations 20 ~/augtrain ~/model
 ```
+
+[Click here for more information about runtraining.sh](runtraining.sh)
 
 ![Terminal showing run of runtraining.sh](images/tutorial2/runtraining.png)
 
