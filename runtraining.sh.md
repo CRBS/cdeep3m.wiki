@@ -4,6 +4,8 @@ This script runs CDeep3M training to generated what is known as a trained model.
 
 This script is actually a wrapper that invokes [CreateTrainJob.m](CreateTrainJob.m) and [run_all_train.sh](run_all_train.sh)
 
+**NOTE:** If multiple GPUs are available this script will run the training in parallel
+
 Usage:
 
 ```Bash
@@ -89,7 +91,13 @@ These directories contain the trained models and each one has an identical struc
 │   └── valid_file.txt
 ```
 
-The actual trained model resides under **#fm/trainedmodel** in the **.caffemodel** file. The other file **.solverstate** is needed to resume training, but not needed for prediction. The **###** in the **.caffemodel** and **.solverstate** denote the iteration of the model file. As [caffe][caffe] trains multiple **.caffemodel** files will be output so in this **#fm/trainedmodel** can exist multiple files at different iterations of completion. 
+The actual trained model resides under **#fm/trainedmodel** in the **.caffemodel** file. 
+
+The other file **.solverstate** is needed to resume training, but not needed for prediction. 
+
+The **###** in the **.caffemodel** and **.solverstate** denote the iteration of the model file. 
+
+As [caffe][caffe] trains multiple **.caffemodel** files will be output so in this **#fm/trainedmodel** can exist multiple files at different iterations of completion. 
 
 
 
