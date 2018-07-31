@@ -120,10 +120,17 @@ For training your model please run runtraining.sh /home/ubuntu/augtrain <desired
 screen
 ```
 
-Hit **space** bar to continue
+![Terminal showing screen command message window](images/tutorial2/screen.png)
 
+Hit **space** bar key to continue
 
+**B.** CDeep3M training is done by invoking `runtraining.sh` command. Type in the following command:
 
+```Bash
+runtraining.sh --numiterations 20 ~/augtrain ~/model
+```
+
+![Terminal showing run of runtraining.sh](images/tutorial2/runtraining.png)
 
 ## Step 6 Check CDeep3M train job status
 
