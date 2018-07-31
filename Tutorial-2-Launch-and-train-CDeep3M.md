@@ -146,3 +146,15 @@ screen -r
 ```
 
 ![Terminal showing run of runtraining.sh](images/tutorial2/reattach.png)
+
+Once training has finished go to the next step.
+
+## Step 7 Optionally download trained model
+
+
+**A.** Exit from CDeep3M instance by typing `exit`. This might need to be done twice since we are in a `screen`
+
+```Bash
+exit
+```
+
