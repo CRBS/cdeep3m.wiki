@@ -192,3 +192,7 @@ ls
 Congratulations on completing Tutorial 2
 
 [Click here to continue with Tutorial 3: Run CDeep3M](Tutorial-3-Run-CDeep3M)
+
+**NOTE:** If you are not continuing to the next tutorial be sure to shutdown your CDeep3M to avoid incurring additional EC2 charges. 
+
+[Instructions for shutdown can be found here](Shutting-down-CDeep3M-AWS-CloudFormation)
