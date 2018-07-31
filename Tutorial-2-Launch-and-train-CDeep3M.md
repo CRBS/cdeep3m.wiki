@@ -173,10 +173,21 @@ Once training has finished go to the next step.
 
 ## Step 7 Optionally download trained model
 
-
 **A.** Exit from CDeep3M instance by typing `exit`. This might need to be done twice since we are in a `screen`
 
 ```Bash
 exit
 ```
+
+![Terminal showing exit from CDeep3M instance](images/tutorial2/exit.png)
+
+
+**B.** Download the trained model by using the `scp` command as seen here:
+
+```Bash
+scp -i ~/.ssh/id_rsa -r ubuntu@<PublicDNS value from AWS>:/home/ubuntu/model .
+ls
+```
+
+![Terminal showing download of trained model](images/tutorial2/modeldownload.png)
 
