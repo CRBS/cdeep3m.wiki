@@ -120,7 +120,7 @@ Note the ip address circled in red. This will appear and be available once the [
 
 Below are instructions for running CDeep3M with a pre-trained model or starting from scratch and training a model before running prediction.
 
-[Click here to return to Tutorial 2](Tutorial-2-Launch-and-train-CDeep3M)
+[Click here to return to Tutorial 2](Tutorial-2-Launch-and-train-CDeep3M#step-2-download-dataset-two)
 
 [Demorun 1 Running prediction with pre trained model](Demorun-1-Running-prediction-with-pre-trained-model)
 
