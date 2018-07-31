@@ -7,6 +7,7 @@
 [tif]: https://en.wikipedia.org/wiki/TIFF
 [aws]: https://aws.amazon.com/
 [ssh]: https://www.ssh.com/ssh/
+[screen]: https://www.decf.berkeley.edu/help/unix/screen.html
 
 This page provides instructions on how to train CDeep3M using training data generated in:
 
@@ -111,10 +112,18 @@ For training your model please run runtraining.sh /home/ubuntu/augtrain <desired
 
 ![Terminal showing run of PreprocessTrainingData.m](images/tutorial2/preprocess.png)
 
-
-
-
 ## Step 5 Run CDeep3M train job
+
+**A.** Since training can take a while (hours to even days) we will be using the `screen` command so we can disconnect. Information about `screen` can be found [here][screen] or by typing `man screen` from the terminal. Type `screen` as seen below. 
+
+```Bash
+screen
+```
+
+Hit **space** bar to continue
+
+
+
 
 ## Step 6 Check CDeep3M train job status
 
