@@ -55,7 +55,7 @@ scp -i ~/.ssh/id_rsa -r train ubuntu@<PublicDNS value from AWS>:/home/ubuntu/.
 ```Bash
 ssh -i ~/.ssh/id_rsa ubuntu@<PublicDNS value from AWS>
 ```
-![Terminal showing connection to CDeep3M instance and verification of upload](images/tutorial2/connect1.png)
+![Terminal showing connection to CDeep3M instance](images/tutorial2/connect1.png)
 
 **C.** Verify **_train_** directory was uploaded
 
@@ -63,7 +63,7 @@ ssh -i ~/.ssh/id_rsa ubuntu@<PublicDNS value from AWS>
 ls train
 ```
 
-
+![Terminal showing verification of upload with ls train command](images/tutorial2/verifyupload.png)
 
 ## Step 4 Preprocess training data
 
