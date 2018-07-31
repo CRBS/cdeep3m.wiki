@@ -135,6 +135,16 @@ runtraining.sh --numiterations 20 ~/augtrain ~/model
 
 ![Terminal showing run of runtraining.sh](images/tutorial2/runtraining.png)
 
+**C.** Detach screen from CDeep3M training job. This can be done by hitting the key combination **Control-a** then the **d** key or in shorter form: **Ctrl-a d**
+
 ## Step 6 Check CDeep3M train job status
+
+**A.** Re-attach to screen running CDeep3M training job by typing `screen -r` as seen here:
+
+```Bash
+screen -r
+```
+
+![Terminal showing run of runtraining.sh](images/tutorial2/reattach.png)
 
 ## Step 7 Download results
