@@ -146,5 +146,3 @@ screen -r
 ```
 
 ![Terminal showing run of runtraining.sh](images/tutorial2/reattach.png)
-
-## Step 7 Download results
