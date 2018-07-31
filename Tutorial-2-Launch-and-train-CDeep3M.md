@@ -159,19 +159,15 @@ Have a nice day!
 
 **C.** Detach screen from CDeep3M training job. This can be done by hitting the key combination **Control-a** then the **d** key or in shorter form: **Ctrl-a d**
 
-## Step 6 Check CDeep3M train job status
-
-**A.** Re-attach to screen running CDeep3M training job by typing `screen -r` as seen here:
+**D.** Re-attach to screen running CDeep3M training job by typing `screen -r` as seen here:
 
 ```Bash
 screen -r
 ```
 
-![Terminal showing run of runtraining.sh](images/tutorial2/reattach.png)
+Once training has finished go to the next step which will output text as seen above
 
-Once training has finished go to the next step.
-
-## Step 7 Optionally download trained model
+## Step 6 Optionally download trained model
 
 **A.** Exit from CDeep3M instance by typing `exit`. This might need to be done twice since we are in a `screen`
 
@@ -190,4 +186,3 @@ ls
 ```
 
 ![Terminal showing download of trained model](images/tutorial2/modeldownload.png)
-
