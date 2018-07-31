@@ -6,6 +6,12 @@ This script is actually a wrapper that invokes [CreateTrainJob.m](CreateTrainJob
 
 **NOTE:** If multiple GPUs are available this script will run the training in parallel
 
+Example:
+
+```Bash
+runtraining.sh --numiterations 1000 ~/augtrain ~/model
+```
+
 Usage:
 
 ```Bash
