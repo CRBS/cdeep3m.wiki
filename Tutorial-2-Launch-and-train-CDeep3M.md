@@ -135,6 +135,26 @@ runtraining.sh --numiterations 20 ~/augtrain ~/model
 
 [Click here for more information about runtraining.sh](runtraining.sh)
 
+Output:
+```Bash
+octave: X11 DISPLAY environment variable not set
+octave: disabling GUI features
+Verifying input training data is valid ... success
+Copying over model files and creating run scripts ... success
+
+A new directory has been created: /home/ubuntu/model
+In this directory are 3 directories 1fm,3fm,5fm which
+correspond to 3 caffe models that need to be trained
+
+Single GPU detected.
+
+Training has completed. Have a nice day!
+
+
+Training has completed. Results are stored in /home/ubuntu/model
+Have a nice day!
+```
+
 ![Terminal showing run of runtraining.sh](images/tutorial2/runtraining.png)
 
 **C.** Detach screen from CDeep3M training job. This can be done by hitting the key combination **Control-a** then the **d** key or in shorter form: **Ctrl-a d**
