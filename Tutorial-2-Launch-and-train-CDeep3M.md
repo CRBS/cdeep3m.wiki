@@ -186,3 +186,9 @@ ls
 ```
 
 ![Terminal showing download of trained model](images/tutorial2/modeldownload.png)
+
+## Next
+
+Congratulations on completing Tutorial 2
+
+[Click here to continue with Tutorial 3: Run CDeep3M](Tutorial-3-Run-CDeep3M)
