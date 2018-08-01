@@ -56,7 +56,7 @@ cd ~/datasetthree
 
 **E.** List the directory's contents using the `ls` command. you should see one file, **_sbem_volume.mrc_** 
 
-![Terminal showing contents of datasetthree.zip file](images/tutorial3/download3ls.png)
+![Terminal showing unzip of datasetthree.zip file](images/tutorial3/download3.png)
 
 ## Step 2 Extract images from MRC volume
 
