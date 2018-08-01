@@ -1,6 +1,6 @@
 As a convenience a few datasets have been preloaded into the virtual machine launched by [Launching CDeep3m via AWS CloudFormation](Launching-CDeep3m-via-AWS-CloudFormation)
 
-## Mitochrondria test sample dataset
+## Mitochondria test sample dataset
 
 The Mito test sample dataset is a very small dataset with 20 training images and labels along with 5 additional images that can be used to test the prediction. Each image is 1,024 x 1,024 pixels and is a 8-bit grayscale png file. The label images have 0 intensity for background and 1 intensity for features to be segmented.
 
@@ -69,7 +69,7 @@ mito_testsample/
 4 directories, 45 files
 ```
 
-## Large Mitochrondria dataset with pre-trained model
+## Large Mitochondria dataset with pre-trained model
 
 This dataset comprises of 80 training images and labels as well as a model trained with 30,000 iterations by CDeep3M **[runtraining.sh](runtraining.sh)**
 
