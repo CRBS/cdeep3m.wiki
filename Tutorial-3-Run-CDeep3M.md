@@ -57,7 +57,23 @@ cd ~/datasetthree
 
 ![Terminal showing contents of datasetthree.zip file](images/tutorial3/download3ls.png)
 
-## Step 2 Upload dataset three to CDeep3M instance
+## Step 2 Extract images from MRC volume
+
+**A.** CDeep3M works on stacks of images, but not [MRC][mrc] files so lets convert the volume. First lets create a directory to hold the images using the `mkdir` command as seen below
+
+```Bash
+mkdir images
+```
+
+**B.** To extract images we will use the `mrc2tif` program again. Run the following:
+
+```Bash
+mrc2tif -p sbem_volume.mrc images/x
+```
+
+**C.** The above should have populated the **_images/_** directory with [PNG][png] files as shown below:
+
+## Step 2 Upload images to CDeep3M instance
 
 ## Step 3 Run CDeep3M job
 
