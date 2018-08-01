@@ -28,7 +28,7 @@ unzip $HOMEPATH/Downloads/datasettwo.zip
 
  * **For Linux:** Unzip the file into a new folder (e.g. **/home/\<username\>/datasettwo**).
 
-**C.** Open your terminal program
+**C.** If not already open already, open your terminal program
 
 **D.** Navigate to the directory to which you unzipped the dataset, using the `cd` command in the terminal:
 
