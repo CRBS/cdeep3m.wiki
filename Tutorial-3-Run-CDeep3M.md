@@ -39,7 +39,7 @@ From the [cygwin][cygwin] terminal this can be done with this command (_$HOMEPAT
 unzip $HOMEPATH/Downloads/datasetthree.zip
 ```
 
-![Terminal showing unzip of datasetthree.zip file](images/tutorial2/download3.png)
+![Terminal showing unzip of datasetthree.zip file](images/tutorial3/download3.png)
 
  * **For Mac:** Unzip the file into a new folder (e.g. **/Users/\<username\>/datasetthree**).
 
