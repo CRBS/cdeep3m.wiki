@@ -20,8 +20,8 @@ This page provides instructions on how to run CDeep3M with trained model created
 
 ## Requirements
 
-* Command line terminal (on Windows the Cygwin Terminal that is installed with [IMOD][imod] will work just fine)
-* [Ssh client][ssh] (on Windows the Cygwin Terminal that is installed with [IMOD][imod] will work just fine)
+* Command line terminal (on Windows the Cygwin Terminal that is installed with [IMOD][imod] will work)
+* [Ssh client][ssh] (on Windows the Cygwin Terminal that is installed with [IMOD][imod] will work)
 
 ## Step 1 Download and unzip dataset three
 
@@ -57,12 +57,10 @@ cd ~/datasetthree
 
 ![Terminal showing contents of datasetthree.zip file](images/tutorial3/download3ls.png)
 
+## Step 2 Upload dataset three to CDeep3M instance
 
+## Step 3 Run CDeep3M job
 
-## Step 3 Upload dataset three to CDeep3M instance
+## Step 4 Check CDeep3M job status
 
-## Step 4 Run CDeep3M job
-
-## Step 5 Check CDeep3M job status
-
-## Step 6 Download results
+## Step 5 Download results
