@@ -101,6 +101,76 @@ ls images
 
 ## Step 3 Run CDeep3M job
 
-## Step 4 Check CDeep3M job status
+**A.** Run `screen` command
+
+```Bash
+screen
+```
+
+**B.** Run CDeep3M prediction by invoking `runprediction.sh` 
+
+```Bash
+runprediction.sh --augspeed 10 ~/sbem/mitochrondria/xy5.9nm40nmz/30000iterations_train_out ~/images ~/predict
+```
+Output:
+
+```Bash
+octave: X11 DISPLAY environment variable not set
+octave: disabling GUI features
+Starting Image Augmentation
+Check image size of:
+/home/ubuntu/images/
+Reading file: /home/ubuntu/images/x.000.png
+z_blocks =
+
+    1   80
+
+Start up worker to generate packages to process
+Start up worker to run prediction on packages
+Start up worker to run post processing on packages
+
+To see progress run the following command in another window:
+
+tail -f /home/ubuntu/predict/logs/*.log
+octave: X11 DISPLAY environment variable not set
+octave: disabling GUI features
+warning: your version of GraphicsMagick limits images to 16 bits per pixel
+warning: called from
+    imformats>default_formats at line 256 column 11
+    imformats at line 79 column 3
+    imageIO at line 106 column 11
+    imread at line 106 column 30
+    /home/ubuntu/cdeep3m/EnsemblePredictions.m at line 50 column 31
+Saving Image # 1 of 80: /home/ubuntu/predict/ensembled/Segmented_0001.png
+.
+.
+Saving Image # 80 of 80: /home/ubuntu/predict/ensembled/Segmented_0080.png
+Elapsed time for merging predictions is 000024 seconds.
+
+Prediction has completed. Results are stored in /home/ubuntu/predict/ensembled
+Have a nice day!
+```
 
 ## Step 5 Download results
+
+**A.** Exit from `screen` and Cdeep3M instance
+
+```Bash
+exit
+exit
+```
+
+**B.** From local terminal copy results back
+
+```Bash
+scp -i ~/.ssh/id_rsa -r ubuntu@<PublicDNS value from AWS>:/home/ubuntu/predict/ensembled ./ensembled
+```
+
+**C.** View results
+
+For **Windows** the following can be run:
+
+```
+cd ensembled
+explorer .
+```
