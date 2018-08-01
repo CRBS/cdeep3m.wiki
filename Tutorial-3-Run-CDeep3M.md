@@ -85,21 +85,14 @@ scp -i ~/.ssh/id_rsa -r images ubuntu@<PublicDNS value from AWS>:/home/ubuntu/.
 
 ![Terminal showing upload of images directory to CDeep3M instance](images/tutorial3/upload.png)
 
-**B.** Connect to CDeep3M instance
+**B.** Connect to CDeep3M instance and verify **_images_** directory was uploaded
 
 ```Bash
 ssh -i ~/.ssh/id_rsa ubuntu@<PublicDNS value from AWS>
-```
-
-![Terminal showing connection to CDeep3M instance](images/tutorial3/connect1.png)
-
-**C.** Verify **_images_** directory was uploaded
-
-```Bash
 ls images
 ```
 
-![Terminal showing verification of upload with ls images command](images/tutorial3/verifyupload.png)
+![Terminal showing connection to CDeep3M instance](images/tutorial3/connectandverify.png)
 
 ## Step 3 Run CDeep3M job
 
