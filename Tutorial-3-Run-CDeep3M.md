@@ -40,8 +40,6 @@ From the [cygwin][cygwin] terminal this can be done with this command (_$HOMEPAT
 unzip $HOMEPATH/Downloads/datasetthree.zip
 ```
 
-![Terminal showing unzip of datasetthree.zip file](images/tutorial3/download3.png)
-
  * **For Mac:** Unzip the file into a new folder (e.g. **/Users/\<username\>/datasetthree**).
 
  * **For Linux:** Unzip the file into a new folder (e.g. **/home/\<username\>/datasetthree**).
@@ -72,7 +70,10 @@ mkdir images
 mrc2tif -p sbem_volume.mrc images/x
 ```
 
-**C.** The above should have populated the **_images/_** directory with [PNG][png] files as shown below:
+**C.** The above should have populated the **_images/_** directory with [PNG][png] files as shown below with `ls` command:
+
+![Terminal showing extraction of images from sbem_volume.mrc with mrc2tif](images/tutorial3/extract.png)
+
 
 ## Step 2 Upload images to CDeep3M instance
 
