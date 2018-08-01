@@ -75,7 +75,7 @@ mrc2tif -p sbem_volume.mrc images/x
 ![Terminal showing extraction of images from sbem_volume.mrc with mrc2tif](images/tutorial3/extract.png)
 
 
-## Step 2 Upload images to CDeep3M instance
+## Step 3 Upload images to CDeep3M instance
 
 **A.** Upload **_images_** directory to CDeep3M instance created in [Step 1](Tutorial-2-Launch-and-train-CDeep3M#step-1-launch-cdeep3m-instance-on-aws) \<PublicDNS\> can be found circled in red on [Step 9 from Launching CDeep3M via AWS CloudFormation](Launching-CDeep3m-via-AWS-CloudFormation#step-9-get-public-ip-address)
 
@@ -83,13 +83,14 @@ mrc2tif -p sbem_volume.mrc images/x
 scp -i ~/.ssh/id_rsa -r images ubuntu@<PublicDNS value from AWS>:/home/ubuntu/.
 ```
 
-![Terminal showing upload of train directory to CDeep3M instance](images/tutorial3/uploadtrain.png)
+![Terminal showing upload of images directory to CDeep3M instance](images/tutorial3/upload.png)
 
 **B.** Connect to CDeep3M instance
 
 ```Bash
 ssh -i ~/.ssh/id_rsa ubuntu@<PublicDNS value from AWS>
 ```
+
 ![Terminal showing connection to CDeep3M instance](images/tutorial3/connect1.png)
 
 **C.** Verify **_images_** directory was uploaded
