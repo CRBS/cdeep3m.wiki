@@ -22,8 +22,8 @@ This page provides instructions on how to train CDeep3M using training data gene
 
 ## Requirements
 
-* Command line terminal (on Windows the Cygwin Terminal that is installed with [IMOD][imod] will work just fine)
-* [ssh client][ssh] (on Windows the Cygwin Terminal that is installed with [IMOD][imod] will work just fine)
+* Command line terminal (on Windows the Cygwin Terminal that is installed with [IMOD][imod] will work)
+* [ssh client][ssh] (on Windows the Cygwin Terminal that is installed with [IMOD][imod] will work)
 * [Amazon Web Services (AWS)][aws] account
 
 ## Step 1 Launch CDeep3M instance on AWS
