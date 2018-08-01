@@ -94,7 +94,7 @@ ls images
 
 ![Terminal showing connection to CDeep3M instance](images/tutorial3/connectandverify.png)
 
-## Step 3 Run CDeep3M job
+## Step 4 Run CDeep3M job
 
 **A.** Run `screen` command and hit **enter** key to get past screen information.
 
