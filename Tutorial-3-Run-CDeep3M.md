@@ -96,7 +96,7 @@ ls images
 
 ## Step 3 Run CDeep3M job
 
-**A.** Run `screen` command
+**A.** Run `screen` command and hit **enter** key to get past screen information.
 
 ```Bash
 screen
@@ -145,6 +145,8 @@ Elapsed time for merging predictions is 000024 seconds.
 Prediction has completed. Results are stored in /home/ubuntu/predict/ensembled
 Have a nice day!
 ```
+![Terminal showing running CDeep3M prediction with runprediction.sh](images/tutorial3/runpredict.png)
+
 
 ## Step 5 Download results
 
