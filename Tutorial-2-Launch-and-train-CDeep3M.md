@@ -165,18 +165,17 @@ Have a nice day!
 screen -r
 ```
 
-Once training has finished go to the next step which will output text as seen above
+Once training has finished go to the next step. A completed train job will have output text as seen above.
 
 ## Step 6 Optionally download trained model
 
-**A.** Exit from CDeep3M instance by typing `exit`. This might need to be done twice since we are in a `screen`
+**A.** Exit from CDeep3M instance by typing `exit`. `exit` will need to be done twice since we are in a `screen` virtual terminal.
 
 ```Bash
 exit
 ```
 
 ![Terminal showing exit from CDeep3M instance](images/tutorial2/exit.png)
-
 
 **B.** Download the trained model by using the `scp` command as seen here:
 
@@ -193,6 +192,6 @@ Congratulations on completing Tutorial 2
 
 [Click here to continue with Tutorial 3: Run CDeep3M](Tutorial-3-Run-CDeep3M)
 
-**NOTE:** If you are not continuing to the next tutorial be sure to shutdown your CDeep3M to avoid incurring additional EC2 charges. 
+**NOTE:** If you are **not** continuing to the next tutorial be sure to shutdown your CDeep3M to avoid incurring additional EC2 charges. 
 
 [Instructions for shutdown can be found here](Shutting-down-CDeep3M-AWS-CloudFormation)
