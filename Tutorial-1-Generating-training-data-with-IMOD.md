@@ -120,7 +120,7 @@ imodmop -mask 1 sbem_model.mod sbem_train.mrc sbem_train_labels.mrc
 
 ## Step 5 Generate training image and label [PNGs][png]
 
-The CDeep3M training algorithm can take [PNGs][png] (or [TIFs][tif]). So we will convert from [MRC][mrc] to [PNG][png]. 
+The CDeep3M training algorithm can take [PNGs][png] (or [TIFs][tif]). Since [PNG][png] files are smaller we will convert from [MRC][mrc] to [PNG][png]. 
 
 **A.** First we need to make sub-directories under the **_train_** folder for images and labels
 (The **'-p'** argument for `mkdir` will automatically create any missing parent directories):
