@@ -125,7 +125,7 @@ screen
 
 ![Terminal showing screen command message window](images/tutorial2/screen.png)
 
-Hit **space** bar key to continue
+Hit **enter/return** key to continue
 
 **B.** CDeep3M training is done by invoking `runtraining.sh` command. In the example below we will be training for **20** iterations which is too short to be of any value, but shows the process. Type the following command:
 
