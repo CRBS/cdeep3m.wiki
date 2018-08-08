@@ -170,7 +170,14 @@ scp -i ~/.ssh/id_rsa -r ubuntu@<PublicDNS value from AWS>:/home/ubuntu/predict/e
 
 For **Windows** the following can be run:
 
-```
+```Bash
 cd ensembled
 explorer .
+```
+
+For **Mac** the following can be run:
+
+```Bash
+cd ensembled
+open .
 ```
