@@ -177,6 +177,8 @@ explorer .
 
 The above will open a window showing a list of [PNG][png] image files (the result of CDeep3M). Double click on one of the files to see it in an image viewer as seen in screenshot below:
 
+![Screenshot in windows showing contents of ensembled directory and of image result from cdeep3m](images/tutorial3/explorer.png)
+
 
 
 For **Mac** the following can be run:
