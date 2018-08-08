@@ -173,6 +173,7 @@ Once training has finished go to the next step. A completed train job will have 
 
 ```Bash
 exit
+exit
 ```
 
 ![Terminal showing exit from CDeep3M instance](images/tutorial2/exit.png)
