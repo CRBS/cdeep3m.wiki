@@ -17,6 +17,7 @@ This page provides instructions on how to run CDeep3M with trained model created
 1. Upload data to segment to CDeep3M instance
 1. Run CDeep3M
 1. Check on CDeep3M status
+1. Download results
 
 ## Requirements
 
