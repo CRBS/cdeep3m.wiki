@@ -110,7 +110,7 @@ screen
 [Information about runprediction.sh can be found here](runprediction.sh)
 
 ```Bash
-runprediction.sh --augspeed 10 ~/sbem/mitochrondria/xy5.9nm40nmz/30000iterations_train_out ~/images ~/predict
+runprediction.sh --augspeed 10 ~/model ~/images ~/predict
 ```
 Output:
 
