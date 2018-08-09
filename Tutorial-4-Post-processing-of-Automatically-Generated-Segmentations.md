@@ -78,6 +78,10 @@ newstack *.tif pm_mito.mrc
 
 This will append all of the newly made [TIF][tif] files, in alphanumerical order, to a new [MRC][mrc] stack named in the above case **_pm_mito.mrc_**
 
+![Terminal conversion of tif files via newstack](images/tutorial4/convert_to_mrc.png)
+
+![Terminal rest of conversion of tif files via newstack](images/tutorial4/convert_to_mrc_part2.png)
+
 ## Step 3 Alter the Header Info of Converted [MRC][mrc] Stack
 
 ## Step 4 Generate Contours from Probability Map Stack
