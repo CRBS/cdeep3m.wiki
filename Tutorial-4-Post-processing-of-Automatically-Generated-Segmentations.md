@@ -100,8 +100,25 @@ alterheader -del "59 59 400" pm_mito.mrc
 
 ![Terminal showing alterheader run on pm_mito.mrc](images/tutorial4/alterheader.png)
 
-
 ## Step 4 Generate Contours from Probability Map Stack
+
+**A.** For this tutorial, we will apply a single-level threshold to the probability maps and generate contours around the output. The [IMOD][imod] program `imodauto` is used to do this. The following `imodauto` arguments are useful to use and understand for this purpose:
+
+ * **-h** Pixel intensity value for the high threshold. Contours will be drawn about all the pixels above this value. Since the data are 8-bit, values ranging from 0 to 255 are valid.
+ * **-u** Uses unscaled pixel intensity values for the threshold cutoff. Highly recommended.
+ * **-R** Proportion of points to remove from the final contours. This can have the effects of producing smoother contours and reducing file size. Useful values typically range from 0.25 - 0.5.
+ * **-k** Smooths the probability map stack with a kernel filter whose Gaussian sigma is given by the entered value.
+
+For these data, a good segmentation can be achieved using a 50% cutoff for pixel intensity (= 128).
+
+```Bash
+imodauto -h 128 -u pm_mito.mrc seg_mito.mod
+```
+
+**B.** Though the above command will yield good output, it is worthwhile to take some time experimenting with different combinations of arguments and visualizing how they affect the output. For example, increasing the high threshold value will reduce false positives, but may also increase false negatives by being too stringent. Similarly, check how the **-R** and **-k** arguments change the output.
+
+![Terminal showing imodauto and 3dmod displaying results](images/tutorial4/imodauto_step4.png)
+
 
 ## Step 5 Create 3D Meshes from Contours
 
