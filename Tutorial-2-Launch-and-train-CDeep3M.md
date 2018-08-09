@@ -17,7 +17,7 @@ This page provides instructions on how to train CDeep3M using training data gene
 
 1. Launch CDeep3M instance in [Amazon Web Services (AWS)][aws]
 1. Upload training data to CDeep3M instance
-1. Run CDeep3M train
+1. Run CDeep3M train to perform augmented training
 1. Check on CDeep3M train status
 
 ## Requirements
