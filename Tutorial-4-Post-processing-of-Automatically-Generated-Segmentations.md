@@ -8,9 +8,9 @@
 [aws]: https://aws.amazon.com/
 [ssh]: https://www.ssh.com/ssh/
 
-This page provides instructions on how to convert results of CDeep3M (probability map images) into 3D models as well as perform some basic filtering and obtain some quantitative metrics of segmented objects
+This page provides instructions on how to create and quantify 3D models from CDeep3M results created in:
 
-[Tutorial 2: Launch and train CDeep3M](https://github.com/CRBS/cdeep3m/wiki/Tutorial-2-Launch-and-train-CDeep3M)
+[Tutorial 3: Run CDeep3M](Tutorial-3-Run-CDeep3M)
 
 ## Goals
 
