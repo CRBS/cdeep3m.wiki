@@ -7,6 +7,8 @@
 [tif]: https://en.wikipedia.org/wiki/TIFF
 [aws]: https://aws.amazon.com/
 [ssh]: https://www.ssh.com/ssh/
+[imodinstall]: https://github.com/CRBS/nbcrtrainingvm/blob/master/Installation_instructions_for_required_tools.pdf
+
 
 This page provides instructions on how to create and quantify 3D models from CDeep3M results created in:
 
