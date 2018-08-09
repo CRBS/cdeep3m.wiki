@@ -29,9 +29,9 @@ This page provides instructions on how to create and quantify 3D models from CDe
 
 ## Step 1 Download dataset four
 
-**A.** Download the [ZIP][zip] file entitled **[datasetthree.zip](https://github.com/CRBS/cdeep3m/wiki/data/datasetthree.zip)** from: 
+**A.** Download the [ZIP][zip] file entitled **[datasetfour.zip](https://github.com/CRBS/cdeep3m/wiki/data/datasetfour.zip)** from: 
 
-https://github.com/CRBS/cdeep3m/wiki/data/datasetthree.zip
+https://github.com/CRBS/cdeep3m/wiki/data/datasetfour.zip
 
 **B.** Unzip the contents to an easily accessible location:
 
@@ -55,6 +55,7 @@ unzip $HOMEPATH/Downloads/datasetfour.zip
 cd ~/datasetfour
 ```
 
+**NOTE:** Advanced users: Although beyond the scope of this tutorial, if you want to use the **_mitochondria_** directory generated from [tutorial 3](Tutorial-3-Run-CDeep3M) simply rename the existing **_mitochondria_** directory under **_datasetfour_** and copy or move the **_mitochondria_** directory from **_datasetthree_** directory.
 
 ## Step 2 Convert Mitochondrial Probability Maps to [MRC][mrc]
 
