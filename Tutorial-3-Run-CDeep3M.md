@@ -156,14 +156,7 @@ Have a nice day!
 
 ## Step 5 Download results
 
-**A.** Exit from `screen` and Cdeep3M instance
-
-```Bash
-exit
-exit
-```
-
-**B.** Convert [PNG][png] files to [TIF][tif] files
+**A.** Convert [PNG][png] files to [TIF][tif] files
 
 Although this can be done after the download, lets convert the [PNG][png] files to [TIF][tif] files here since the [IMOD][imod] command we will be using in the next tutorial requires [TIF][tif] files. This will be done with the [ImageMagick command convert][convert] and a [bash for loop][bashforloop]. Run the following from the terminal (it is best to copy and paste this text):
 
@@ -172,6 +165,13 @@ Although this can be done after the download, lets convert the [PNG][png] files 
 ```Bash
 mkdir ~/mitochondria
 for Y in `/bin/ls ~/predict/ensembled/*.png` ; do convert ~/predict/ensembled/$Y ~/mitochondria/$Y.tif ; done
+```
+
+**B.** Exit from `screen` and Cdeep3M instance
+
+```Bash
+exit
+exit
 ```
 
 **C.** From local terminal copy results back
