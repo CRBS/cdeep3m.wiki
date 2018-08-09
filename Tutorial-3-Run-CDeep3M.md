@@ -9,6 +9,7 @@
 [ssh]: https://www.ssh.com/ssh/
 [backtick]: https://www.computerhope.com/jargon/b/backquot.htm
 [bashforloop]: http://tldp.org/HOWTO/Bash-Prog-Intro-HOWTO-7.html
+[convert]: https://www.imagemagick.org/script/convert.php
 
 This page provides instructions on how to run CDeep3M with trained model created in:
 
@@ -167,6 +168,9 @@ mkdir ~/mitochondria
 for Y in `/bin/ls ~/predict/ensembled` ; do convert ~/predict/ensembled/$Y ~/mitochondria/$Y.tif ; done
 ```
 
+![Screenshot in terminal showing above convert command](images/tutorial3/convert_to_tif.png)
+
+
 **B.** Exit from `screen` and Cdeep3M instance
 
 ```Bash
@@ -192,8 +196,6 @@ explorer .
 The above will open a window showing a list of [PNG][png] image files (the result of CDeep3M). Double click on one of the files to see it in an image viewer as seen in screenshot below:
 
 ![Screenshot in windows showing contents of ensembled directory and of image result from cdeep3m](images/tutorial3/explorer.png)
-
-
 
 For **Mac** the following can be run:
 
