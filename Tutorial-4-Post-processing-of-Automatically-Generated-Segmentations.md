@@ -9,7 +9,6 @@
 [ssh]: https://www.ssh.com/ssh/
 [imodinstall]: https://github.com/CRBS/nbcrtrainingvm/blob/master/Installation_instructions_for_required_tools.pdf
 
-
 This page provides instructions on how to create and quantify 3D models from CDeep3M results created in:
 
 [Tutorial 3: Run CDeep3M](Tutorial-3-Run-CDeep3M)
@@ -49,11 +48,17 @@ unzip $HOMEPATH/Downloads/datasetfour.zip
 
 **C.** If not already open already, open your terminal program
 
+![Terminal showing unzip of datasetfour.zip file](images/tutorial4/datasetfour.png)
+
 **D.** Navigate to the directory to which you unzipped the dataset, using the `cd` command in the terminal:
 
 ```Bash
 cd ~/datasetfour
 ```
+
+**E.** List the directory's contents using the `ls` command. you should see one file, **_sbem_volume.mrc_** and one directory, **_mitochondria_**
+
+![Terminal showing cd and ls of datasetfour directory](images/tutorial4/datasetfour_part2.png)
 
 **NOTE:** Although beyond the scope of this tutorial, if you want to use the **_mitochondria_** directory generated from [tutorial 3](Tutorial-3-Run-CDeep3M) simply rename the existing **_mitochondria_** directory under **_datasetfour_** and copy or move the **_mitochondria_** directory from **_datasetthree_** directory.
 
