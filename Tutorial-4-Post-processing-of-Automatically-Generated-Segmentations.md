@@ -92,13 +92,13 @@ Note that the Pixel Spacing entry is "59 59 400" and the Origin entry is "0 0 0"
 
 ![Terminal showing header on sbem_volume.mrc](images/tutorial4/header_of_volume.png)
 
-
 **B.** At the command line, enter the following:
 
 ```Bash
 alterheader -del "59 59 400" pm_mito.mrc
 ```
 
+![Terminal showing alterheader run on pm_mito.mrc](images/tutorial4/alterheader.png)
 
 
 ## Step 4 Generate Contours from Probability Map Stack
