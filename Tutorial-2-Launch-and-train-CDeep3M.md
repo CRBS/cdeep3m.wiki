@@ -9,7 +9,7 @@
 [ssh]: https://www.ssh.com/ssh/
 [screen]: https://www.decf.berkeley.edu/help/unix/screen.html
 
-This page provides instructions on how to train CDeep3M using training data generated in:
+This page provides instructions on how to perform augmented training of CDeep3M using training data generated in:
 
 [Tutorial 1: Generating training data with IMOD](Tutorial-1-Generating-training-data-with-IMOD)
 
@@ -130,7 +130,7 @@ Hit **enter/return** key to continue
 **B.** CDeep3M training is done by invoking `runtraining.sh` command. In the example below we will be training for **20** iterations which is too short to be of any value, but shows the process. Type the following command:
 
 ```Bash
-runtraining.sh --numiterations 20 ~/augtrain ~/model
+runtraining.sh --additerations 100 --retrain ~/sbem/mitochrondria/xy5.9nm40nmz/30000iterations_train_out  ~/augtrain ~/model
 ```
 
 [Click here for more information about runtraining.sh](runtraining.sh)
