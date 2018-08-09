@@ -17,7 +17,7 @@ This page provides instructions on how to perform augmented training of CDeep3M 
 
 1. Launch CDeep3M instance in [Amazon Web Services (AWS)][aws]
 1. Upload training data to CDeep3M instance
-1. Run CDeep3M train to perform augmented training
+1. Run CDeep3M train
 1. Check on CDeep3M train status
 
 ## Requirements
@@ -127,7 +127,7 @@ screen
 
 Hit **enter/return** key to continue
 
-**B.** CDeep3M training is done by invoking `runtraining.sh` command. In the example below we will be training for **20** iterations which is too short to be of any value, but shows the process. Type the following command:
+**B.** CDeep3M training is done by invoking `runtraining.sh` command. Since full training can take a couple days, we will be running what is known as augmented training where we will take a previously trained model **_~/sbem/mitochrondria/xy5.9nm40nmz/30000iterations_train_out_** and continue training that model with training data we generated in tutorial 1. This is done by using the `--retrain` and `--additerations` flag as seen below. Type the following command:
 
 ```Bash
 runtraining.sh --additerations 100 --retrain ~/sbem/mitochrondria/xy5.9nm40nmz/30000iterations_train_out  ~/augtrain ~/model
