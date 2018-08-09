@@ -8,6 +8,7 @@
 [aws]: https://aws.amazon.com/
 [ssh]: https://www.ssh.com/ssh/
 [backtick]: https://www.computerhope.com/jargon/b/backquot.htm
+[bashforloop]: http://tldp.org/HOWTO/Bash-Prog-Intro-HOWTO-7.html
 
 This page provides instructions on how to run CDeep3M with trained model created in:
 
@@ -163,7 +164,7 @@ exit
 
 **B.** Convert [PNG][png] files to [TIF][tif] files
 
-Although this can be done after the download, it is easier for this tutorial to convert the [PNG][png] files to [TIF][tif] files here since the [IMOD][imod] command we will be using in the next tutorial requires [TIF][tif] files. Run the following from the terminal (it is best to copy and paste this text):
+Although this can be done after the download, lets convert the [PNG][png] files to [TIF][tif] files here since the [IMOD][imod] command we will be using in the next tutorial requires [TIF][tif] files. This will be done with the [ImageMagick command convert][convert] and a [bash for loop][bashforloop]. Run the following from the terminal (it is best to copy and paste this text):
 
 **NOTE:** In the second line below the [backtick key][backtick] is used and **NOT** the single quote.
 
