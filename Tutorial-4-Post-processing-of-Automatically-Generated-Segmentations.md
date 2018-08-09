@@ -55,7 +55,7 @@ unzip $HOMEPATH/Downloads/datasetfour.zip
 cd ~/datasetfour
 ```
 
-**NOTE:** Advanced users: Although beyond the scope of this tutorial, if you want to use the **_mitochondria_** directory generated from [tutorial 3](Tutorial-3-Run-CDeep3M) simply rename the existing **_mitochondria_** directory under **_datasetfour_** and copy or move the **_mitochondria_** directory from **_datasetthree_** directory.
+**NOTE:** Although beyond the scope of this tutorial, if you want to use the **_mitochondria_** directory generated from [tutorial 3](Tutorial-3-Run-CDeep3M) simply rename the existing **_mitochondria_** directory under **_datasetfour_** and copy or move the **_mitochondria_** directory from **_datasetthree_** directory.
 
 ## Step 2 Convert Mitochondrial Probability Maps to [MRC][mrc]
 
