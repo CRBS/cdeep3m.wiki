@@ -160,10 +160,19 @@ exit
 exit
 ```
 
-**B.** From local terminal copy results back
+**B.** Convert [PNG][png] files to [TIF][tif] files
+
+Although this can be done after the download, it is easier for this tutorial to convert the [PNG][png] files to [TIF][tif] files here since the [IMOD][imod] command we will be using in the next tutorial requires [TIF][tif] files. Run the following from the terminal:
 
 ```Bash
-scp -i ~/.ssh/id_rsa -r ubuntu@<PublicDNS value from AWS>:/home/ubuntu/predict/ensembled ./ensembled
+mkdir ~/mitochondria
+for Y in `/bin/ls ~/predict/ensembled/*.png` ; do convert ~/predict/ensembled/$Y ~/mitochondria/$Y.tif ; done
+```
+
+**C.** From local terminal copy results back
+
+```Bash
+scp -i ~/.ssh/id_rsa -r ubuntu@<PublicDNS value from AWS>:/home/ubuntu/mitochondria ./mitochondria
 ```
 
 **C.** View results
