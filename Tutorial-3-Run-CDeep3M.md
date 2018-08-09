@@ -164,7 +164,7 @@ Although this can be done after the download, lets convert the [PNG][png] files 
 
 ```Bash
 mkdir ~/mitochondria
-for Y in `/bin/ls ~/predict/ensembled/*.png` ; do convert ~/predict/ensembled/$Y ~/mitochondria/$Y.tif ; done
+for Y in `/bin/ls ~/predict/ensembled` ; do convert ~/predict/ensembled/$Y ~/mitochondria/$Y.tif ; done
 ```
 
 **B.** Exit from `screen` and Cdeep3M instance
