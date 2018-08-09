@@ -82,6 +82,21 @@ This will append all of the newly made [TIF][tif] files, in alphanumerical order
 
 ## Step 3 Alter the Header Info of Converted [MRC][mrc] Stack
 
+**A.** View the header information of the raw image stack:
+
+```Bash
+header ../sbem_volume.mrc
+```
+Note that the Pixel Spacing entry is "59 59 400" and the Origin entry is "0 0 0". While the origin is the same as that of the new created **_pm_mito.mrc_**, the pixel spacing is not(it is set to "1 1 1" by default). We will correct this using the [IMOD][imod] program `alterheader`
+
+**B.** At the command line, enter the following:
+
+```Bash
+alterheader -del "59 59 400" pm_mito.mrc
+```
+
+
+
 ## Step 4 Generate Contours from Probability Map Stack
 
 ## Step 5 Create 3D Meshes from Contours
