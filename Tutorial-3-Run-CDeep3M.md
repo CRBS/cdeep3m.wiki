@@ -150,6 +150,7 @@ Elapsed time for merging predictions is 000024 seconds.
 Prediction has completed. Results are stored in /home/ubuntu/predict/ensembled
 Have a nice day!
 ```
+
 ![Terminal showing running CDeep3M prediction with runprediction.sh](images/tutorial3/runpredict.png)
 
 
