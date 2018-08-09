@@ -22,5 +22,5 @@ This page provides instructions on how to create and quantify 3D models from CDe
 
 * Running CDeep3M instance from [Tutorial 2: Launch and train CDeep3M](Tutorial-2-Launch-and-train-CDeep3M)
 * Command line terminal (on Windows the Cygwin Terminal that is installed with [IMOD][imod] will work)
-* [Ssh client][ssh] (on Windows the Cygwin Terminal that is installed with [IMOD][imod] will work)
+* [ssh client][ssh] (on Windows the Cygwin Terminal that is installed with [IMOD][imod] will work)
 * [IMOD][imod] If not done earlier [install instructions can be found here][imodinstall]
