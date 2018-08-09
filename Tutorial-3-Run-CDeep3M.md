@@ -180,7 +180,7 @@ for Y in `/bin/ls ~/predict/ensembled/*.png` ; do convert ~/predict/ensembled/$Y
 scp -i ~/.ssh/id_rsa -r ubuntu@<PublicDNS value from AWS>:/home/ubuntu/mitochondria ./mitochondria
 ```
 
-**C.** View results
+**D.** View results
 
 For **Windows** the following can be run:
 
