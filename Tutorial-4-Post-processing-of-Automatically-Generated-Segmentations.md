@@ -64,6 +64,20 @@ cd ~/datasetfour
 
 ## Step 2 Convert Mitochondrial Probability Maps to [MRC][mrc]
 
+**A.** Breakdown of contents of **_datasetfour_** directory:
+
+ * **_sbem_volume.mrc_**, an [MRC][mrc] stack that has 80 slices
+ * **_mitochondria_**, a directory which contains the CDeep3M probability maps for mitochondria
+
+**B.** The probability maps have already been converted from [PNG][png] to [TIF][tif]. As of version 4.7 most [IMOD][imod] programs can process [TIF][tif] images in the same manner as [MRC][mrc] files. Therefore, we can directly append the [TIF][tif] files to a single [MRC][mrc] stack. Use the following commands:
+
+```Bash
+cd mitochondria
+newstack *.tif pm_mito.mrc
+```
+
+This will append all of the newly made [TIF][tif] files, in alphanumerical order, to a new [MRC][mrc] stack named in the above case **_pm_mito.mrc_**
+
 ## Step 3 Alter the Header Info of Converted [MRC][mrc] Stack
 
 ## Step 4 Generate Contours from Probability Map Stack
