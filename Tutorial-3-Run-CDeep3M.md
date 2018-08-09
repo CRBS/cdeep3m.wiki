@@ -185,7 +185,7 @@ scp -i ~/.ssh/id_rsa -r ubuntu@<PublicDNS value from AWS>:/home/ubuntu/mitochond
 For **Windows** the following can be run:
 
 ```Bash
-cd ensembled
+cd mitochondria
 explorer .
 ```
 
@@ -198,7 +198,7 @@ The above will open a window showing a list of [PNG][png] image files (the resul
 For **Mac** the following can be run:
 
 ```Bash
-cd ensembled
+cd mitochondria
 open .
 ```
 
