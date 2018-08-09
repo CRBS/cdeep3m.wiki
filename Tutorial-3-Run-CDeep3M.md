@@ -206,4 +206,8 @@ open .
 
 The above will open a window showing a list of [PNG][png] image files (the result of CDeep3M). Double click on one of the files to see it in an image viewer.
 
+## Next
 
+Congratulations on completing Tutorial 3.
+
+[Click here](Tutorial-4-Post-processing-of-Automatically-Generated-Segmentations)
