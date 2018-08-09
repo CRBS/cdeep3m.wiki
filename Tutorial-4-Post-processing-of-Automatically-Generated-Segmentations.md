@@ -26,3 +26,25 @@ This page provides instructions on how to create and quantify 3D models from CDe
 * Command line terminal (on Windows the Cygwin Terminal that is installed with [IMOD][imod] will work)
 * [ssh client][ssh] (on Windows the Cygwin Terminal that is installed with [IMOD][imod] will work)
 * [IMOD][imod] If not done earlier [install instructions can be found here][imodinstall]
+
+## Step 1 Convert Mitochondrial Probability Maps to [MRC][mrc]
+
+## Step 2 Alter the Header Info of Converted [MRC][mrc] Stack
+
+## Step 3 Generate Contours from Probability Map Stack
+
+## Step 4 Create 3D Meshes from Contours
+
+## Step 5 Split the Model into Spatially Separated Objects
+
+## Step 6 Filter the Objects Based on Morphology
+
+## Step 7 Quantifying the Results Using IMOD
+
+## Step 8 Generate Contours using thresholding
+
+## Step 9 Manual Proofreading/Correction of the Results
+ 
+## End
+
+Congratulations you have finished the tutorials!!!
