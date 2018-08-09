@@ -9,7 +9,7 @@ New to working on the cloud or using command line?
 
 #### [See image here][cloudDNS], or go through following points
 
-1. Return to the [cloudformation page][cloudformation]
+1. Return to the [cloudformation page this link is for us-west-2][cloudformation] 
 
 2. Tick the box on the left side of your cloud, to select your cloud stack (Make sure Status changed to Create_Complete)
 
