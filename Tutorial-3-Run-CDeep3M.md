@@ -210,4 +210,4 @@ The above will open a window showing a list of [PNG][png] image files (the resul
 
 Congratulations on completing Tutorial 3.
 
-[Click here](Tutorial-4-Post-processing-of-Automatically-Generated-Segmentations)
+[Click here to continue with Tutorial 4: Post processing of Automatically Generated Segmentations](Tutorial-4-Post-processing-of-Automatically-Generated-Segmentations)
