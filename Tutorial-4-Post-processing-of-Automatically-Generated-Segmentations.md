@@ -60,7 +60,7 @@ cd ~/datasetfour
 
 ![Terminal showing cd and ls of datasetfour directory](images/tutorial4/datasetfour_part2.png)
 
-**NOTE:** Although beyond the scope of this tutorial, if you want to use the **_mitochondria_** directory generated from [tutorial 3](Tutorial-3-Run-CDeep3M) simply rename the existing **_mitochondria_** directory under **_datasetfour_** and copy or move the **_mitochondria_** directory from **_datasetthree_** directory.
+**NOTE:** If you want to use the **_mitochondria_** directory generated from [tutorial 3](Tutorial-3-Run-CDeep3M) simply rename the existing **_mitochondria_** directory under **_datasetfour_** and copy or move the **_mitochondria_** directory from **_datasetthree_** directory.
 
 ## Step 2 Convert Mitochondrial Probability Maps to [MRC][mrc]
 
