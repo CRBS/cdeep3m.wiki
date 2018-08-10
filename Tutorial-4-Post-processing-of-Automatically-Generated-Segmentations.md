@@ -159,6 +159,42 @@ Total Z-scale = 6.78    (which is equal to 400/59, the ratio of Z:XY pixel sizes
 
 ## Step 7 Filter the Objects Based on Morphology
 
+Using the suggested parameters, the above step slit the model into **X** putative mitochondria. Some of these objects are false positives, and can be removed by applying some simple morphological filters. As a starting point, we'll remove all objects that have less then a certain number of contours.
+
+Doing this through the [IMOD][imod] GUI is very tedious, and [IMOD][imod] doesn't have any command line programs to automate this process. We will use a set of Python classes to automate this filtering on the CDeep3M instance spun up earlier. First we need to copy our model file to the CDeep3M instance:
+
+**A.** Copy the file to the CDeep3M instance:
+
+```Bash
+scp -i ~/.ssh/id_rsa seg_mito_sort.mod ubuntu@<PUBLIC DNS>:/home/ubuntu/.
+```
+Replace "\<PUBLIC DNS\>" with....
+
+**B.** Connect to CDeep3M instance
+
+```Bash
+ssh -i ~/.ssh/id_rsa ubuntu@<PUBLIC DNS>
+```
+
+**C.** Clone the [PyIMOD][pyimod] repository from Github:
+
+```Bash
+git clone https://github.com/CRBS/PyIMOD.git
+```
+
+**D.** Start Python, import PyIMOD, and perform some basic filtering of the model file (don't type the \>\>\> characters as they are the Python prompts):
+
+```Bash
+python
+>>> import PyIMOD
+>>> mod = PyIMOD.ImodModel('seg_mito_sort.mod')
+>>> mod.filterByNContours('>',3)
+>>> PyIMOD.ImodWrite(mod, 'seg_mito_sort_filter.mod')
+>>> exit()
+```
+
+Starting with the 'import PyIMOD' line, this will import PyIMOD module you cloned. Next, the model file you copied to the CDeep3M instance is read into an ImodModel Python object. The next line performs the filtering. This particular commadn will keep all objects taht have greater then **3** contours, and remove all objects that have less then or equal to **3** contours. This is a very quick and dirty way to filter out potential false positives. Finally, the filtered model file is written to a new file under a different name, and then Python is exited. 
+
 ## Step 8 Quantifying the Results Using IMOD
 
 ## Step 9 Generate Contours using thresholding
