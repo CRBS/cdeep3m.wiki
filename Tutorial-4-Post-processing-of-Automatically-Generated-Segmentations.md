@@ -133,6 +133,11 @@ To view the results run the following command `3dmod` command:
 
 ![Terminal showing model view in 3dmod](images/tutorial4/modelview_step4.png)
 
+**D.** Adjust Model Header. Although the z-scale was set properly earlier to **6.78** with **-z** flag passed to `imodauto`, the xy pixel size needs to be adjusted. This can be done via the main `3dmod` window by clicking **Edit -\> Model -\> Header and either clicking **Set Pixel Size from Image** (if [MRC][mrc] file was loaded with model) or by manually entering **5.9 nm** (yes type the nm) in the **Pixel Size** text field. When done hit **Done**
+
+Be sure to **save** the model by clicking **File -\> Save** from main `3dmod` window.
+
+![Terminal showing set model header](images/tutorial4/setmodelheader_step4.png)
 
 ## Step 5 Create 3D Meshes from Contours
 
