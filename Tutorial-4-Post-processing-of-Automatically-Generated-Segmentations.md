@@ -109,13 +109,14 @@ alterheader -del "59 59 400" pm_mito.mrc
  * **-u** Uses unscaled pixel intensity values for the threshold cutoff. Highly recommended.
  * **-R** Proportion of points to remove from the final contours. This can have the effects of producing smoother contours and reducing file size. Useful values typically range from 0.25 - 0.5.
  * **-k** Smooths the probability map stack with a kernel filter whose Gaussian sigma is given by the entered value.
+ * **-z** Set the zscale for the model.  The zscale is a factor that compensates for 3 dimensional data that is sampled at a different z resolution than the x-y plane data. In the dataset used for this tutorial x-y is 5.9nm a pixel and z is 40nm so the ratio is roughly 6.78. This value can also be adjusted in `3dmod` GUI under the menu **Edit-\>Model-\>Header**
 
 For these data, a good segmentation can be achieved using a 50% cutoff for pixel intensity (= 128).
 
 Run the following command which will create an [MRC][mrc] [model][model] file named **_seg_mito.mod_**:
 
 ```Bash
-imodauto -h 128 -u pm_mito.mrc seg_mito.mod
+imodauto -h 128 -z 6.78 -u pm_mito.mrc seg_mito.mod
 ```
 
 **B.** Though the above command will yield good output, it is worthwhile to take some time experimenting with different combinations of arguments and visualizing how they affect the output. For example, increasing the high threshold value will reduce false positives, but may also increase false negatives by being too stringent. Similarly, check how the **-R** and **-k** arguments change the output.
@@ -127,6 +128,8 @@ To view the results run the following command `3dmod` command:
 ```
 
 ![Terminal showing imodauto and 3dmod displaying results](images/tutorial4/imodauto_step4.png)
+
+**C.** The **_seg_mito.mod_** 
 
 ## Step 5 Create 3D Meshes from Contours
 
