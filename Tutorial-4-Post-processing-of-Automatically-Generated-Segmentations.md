@@ -135,7 +135,7 @@ To view the results run the following command `3dmod` command:
 
 **D.** Adjust Model Header. Although the z-scale was set properly earlier to **6.78** with **-z** flag passed to `imodauto`, the xy pixel size needs to be adjusted. This can be done via the main `3dmod` window by clicking **Edit -\> Model -\> Header and either clicking **Set Pixel Size from Image** (if [MRC][mrc] file was loaded with model) or by manually entering **5.9 nm** (yes type the nm) in the **Pixel Size** text field. When done hit **Done**
 
-Be sure to **save** the model by clicking **File -\> Save** from main `3dmod` window.
+Be sure to **save** the model by clicking **File -\> Save** from main `3dmod` window and exit `3dmod`
 
 ![Terminal showing set model header](images/tutorial4/setmodelheader_step4.png)
 
@@ -148,6 +148,18 @@ imodmesh -CTs -P 3 seg_mito.mod seg_mito.mod
 ```
 
 The most important options to note here are the **-s** and **-P** arguments. The combination of both will cause meshes to be made across slices of the object that have missing data. An object containing a slice with missing data is common, and may occur due to artifacts of the imaging process. The integer value entered after the **-P** flag tells `imodmesh` to skip up to three sections when forming meshes. If this value is too large, there is a risk of erroneously connecting spatially separated objects that shouldn't be joined together (false merge error).
+
+**B.** Load model in `3dmod` to view mesh. Load the model to view the mesh by running this command:
+
+```Bash
+3dmod seg_mito.mod
+```
+
+Click **v** (or via menu **Image -\> Model View**) to bring up model view as seen below.
+
+![Terminal showing set model header](images/tutorial4/imodmesh_step5.png)
+
+
 
 ## Step 6 Split the Model into Spatially Separated Objects
 
