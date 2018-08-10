@@ -8,6 +8,7 @@
 [aws]: https://aws.amazon.com/
 [ssh]: https://www.ssh.com/ssh/
 [imodinstall]: https://github.com/CRBS/nbcrtrainingvm/blob/master/Installation_instructions_for_required_tools.pdf
+[model]: http://bio3d.colorado.edu/imod/doc/binspec.html
 
 This page provides instructions on how to create and quantify 3D models from CDeep3M results created in:
 
@@ -110,6 +111,8 @@ alterheader -del "59 59 400" pm_mito.mrc
  * **-k** Smooths the probability map stack with a kernel filter whose Gaussian sigma is given by the entered value.
 
 For these data, a good segmentation can be achieved using a 50% cutoff for pixel intensity (= 128).
+
+Run the following command which will create an [MRC][mrc] [model][model] file named **_seg_mito.mod_**:
 
 ```Bash
 imodauto -h 128 -u pm_mito.mrc seg_mito.mod
