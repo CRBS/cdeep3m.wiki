@@ -101,6 +101,7 @@ alterheader -del "59 59 400" pm_mito.mrc
 
 ![Terminal showing alterheader run on pm_mito.mrc](images/tutorial4/alterheader.png)
 
+
 ## Step 4 Generate Contours from Probability Map Stack
 
 **A.** For this tutorial, we will apply a single-level threshold to the probability maps and generate contours around the output. The [IMOD][imod] program `imodauto` is used to do this. The following `imodauto` arguments are useful to use and understand for this purpose:
@@ -109,7 +110,7 @@ alterheader -del "59 59 400" pm_mito.mrc
  * **-u** Uses unscaled pixel intensity values for the threshold cutoff. Highly recommended.
  * **-R** Proportion of points to remove from the final contours. This can have the effects of producing smoother contours and reducing file size. Useful values typically range from 0.25 - 0.5.
  * **-k** Smooths the probability map stack with a kernel filter whose Gaussian sigma is given by the entered value.
- * **-z** Set the zscale for the model.  The zscale is a factor that compensates for 3 dimensional data that is sampled at a different z resolution than the x-y plane data. In the dataset used for this tutorial x-y is 5.9nm a pixel and z is 40nm so the ratio is roughly 6.78. This value can also be adjusted in `3dmod` GUI under the menu **Edit-\>Model-\>Header**
+ * **-z** Set the zscale for the model.  The zscale is a factor that compensates for 3 dimensional data that is sampled at a different z resolution than the x-y plane data. In the dataset used for this tutorial x-y is 5.9nm a pixel and z is 40nm so the ratio is roughly 40/5.9 = 6.78. This value can also be adjusted in `3dmod` GUI under the menu **Edit -\> Model -\> Header**
 
 For these data, a good segmentation can be achieved using a 50% cutoff for pixel intensity (= 128).
 
@@ -132,12 +133,6 @@ To view the results run the following command `3dmod` command:
 **C.** Showing the contours in **model** view. In `3dmod` GUI click **Image -\> Model View** or by pressing **'v'** hotkey. An example of this can be seen below.
 
 ![Terminal showing model view in 3dmod](images/tutorial4/modelview_step4.png)
-
-**D.** Adjust Model Header. Although the z-scale was set properly earlier to **6.78** with **-z** flag passed to `imodauto`, the xy pixel size needs to be adjusted. This can be done via the main `3dmod` window by clicking **Edit -\> Model -\> Header and either clicking **Set Pixel Size from Image** (if [MRC][mrc] file was loaded with model) or by manually entering **5.9 nm** (yes type the nm) in the **Pixel Size** text field. When done hit **Done**
-
-Be sure to **save** the model by clicking **File -\> Save** from main `3dmod` window and exit `3dmod`
-
-![Terminal showing set model header](images/tutorial4/setmodelheader_step4.png)
 
 ## Step 5 Create 3D Meshes from Contours
 
@@ -163,7 +158,7 @@ When done viewing exit `3dmod`
 
 ## Step 6 Split the Model into Spatially Separated Objects
 
-**A.** Once the single object has mesh information, it can be split into separate objects based on 3D connectivity by the `imodsortsurf` command. Let's run `imodsortsurf` on the data, using the **-s** argument to create new objects:
+**A.** Once the single object has mesh information, it can be split into separate objects based on 3D connectivity by the `imodsortsurf` command. Let's run `imodsortsurf` on the data, using the **-s** argument to create new objects which will be written to a new file created by `imodsortsurf` which we will name **_seg_mito_sort.mod_**
 
 ```Bash 
 imodsortsurf -s seg_mito.mod seg_mito_sort.mod
@@ -177,7 +172,7 @@ imodmesh -CTs -P 3 seg_mito_sort.mod seg_mito_sort.mod
 
 ![Terminal showing imodsortsurf and imodmesh](images/tutorial4/step6.png)
 
-**C.** Open the model file in `3dmod`:
+**C.** Open the model file in `3dmod` and press **'v'** hot key to display the 3dmodel:
 
 ```Bash
 3dmod seg_mito_sort.mod
@@ -185,23 +180,28 @@ imodmesh -CTs -P 3 seg_mito_sort.mod seg_mito_sort.mod
 
 ![Terminal and 3dmod gui of sorted 3dmodel](images/tutorial4/step6p2.png)
 
+**D.** Adjust Model Pixel Size. Although the z-scale was set properly earlier to **6.78** with **-z** flag passed to `imodauto`, the xy pixel size needs to be adjusted. This can be done via the main `3dmod` window by clicking **Edit -\> Model -\> Header and either clicking **Set Pixel Size from Image** (if [MRC][mrc] file was loaded with model) or by manually entering **5.9 nm** (yes type the nm) in the **Pixel Size** text field. When done hit **Done**
+
+Be sure to **save** the model by clicking **File -\> Save** from main `3dmod` window and exit `3dmod`
+
+![Terminal showing set model header](images/tutorial4/step6p3.png)
+
 ## Step 7 Filter the Objects Based on Morphology
 
-Using the suggested parameters, the above step slit the model into **X** putative mitochondria. Some of these objects are false positives, and can be removed by applying some simple morphological filters. As a starting point, we'll remove all objects that have less then a certain number of contours.
+Using the suggested parameters, the above step slit the model into roughly **340** putative mitochondria. Some of these objects are false positives, and can be removed by applying some simple morphological filters. As a starting point, we'll remove all objects that have less then a certain number of contours.
 
 Doing this through the [IMOD][imod] GUI is very tedious, and [IMOD][imod] doesn't have any command line programs to automate this process. We will use a set of Python classes to automate this filtering on the CDeep3M instance spun up earlier. First we need to copy our model file to the CDeep3M instance:
 
 **A.** Copy the file to the CDeep3M instance:
 
 ```Bash
-scp -i ~/.ssh/id_rsa seg_mito_sort.mod ubuntu@<PUBLIC DNS>:/home/ubuntu/.
+scp -i ~/.ssh/id_rsa seg_mito_sort.mod ubuntu@<PublicDNS value from AWS>:/home/ubuntu/.
 ```
-Replace "\<PUBLIC DNS\>" with....
 
 **B.** Connect to CDeep3M instance
 
 ```Bash
-ssh -i ~/.ssh/id_rsa ubuntu@<PUBLIC DNS>
+ssh -i ~/.ssh/id_rsa ubuntu@<PublicDNS value from AWS>
 ```
 
 **C.** Clone the [PyIMOD][pyimod] repository from Github:
@@ -226,7 +226,7 @@ Starting with the 'import PyIMOD' line, this will import PyIMOD module you clone
 **E.** Exit from Cdeep3M instance and copy the filtered model file back to your computer. Be sure to include a space and the period character at the end of the `scp` command below:
 
 ```Bash
-scp -i ~/.ssh/id_rsa ubuntu@<PUBLIC DNS>:/home/ubuntu/seg_mito_sort_filter.mod .
+scp -i ~/.ssh/id_rsa ubuntu@<PublicDNS value from AWS>:/home/ubuntu/seg_mito_sort_filter.mod .
 ```
 
 **F.** Re-mesh the model file:
