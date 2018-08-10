@@ -159,7 +159,7 @@ Click **v** (or via menu **Image -\> Model View**) to bring up model view as see
 
 ![Terminal showing set model header](images/tutorial4/imodmesh_step5.png)
 
-
+When done viewing exit `3dmod`
 
 ## Step 6 Split the Model into Spatially Separated Objects
 
@@ -175,18 +175,15 @@ imodsortsurf -s seg_mito.mod seg_mito_sort.mod
 imodmesh -CTs -P 3 seg_mito_sort.mod seg_mito_sort.mod
 ```
 
+![Terminal showing imodsortsurf and imodmesh](images/tutorial4/step6.png)
+
 **C.** Open the model file in `3dmod`:
 
 ```Bash
 3dmod seg_mito_sort.mod
 ```
 
-**D.** Make sure the header information for the model file is set properly. From the `3dmod` window, navigate to _Edit -\> Model -\> Header_. Set the 'Pixel Size' and 'Total Z-scale' to correspond with the values of the [MRC][mrc] stack entered when `alterheader` command was run. These values should be (yes type _nm_) : 
-
-```Bash
-Pixel Size = 5.9 nm
-Total Z-scale = 6.78    (which is equal to 400/59, the ratio of Z:XY pixel sizes)
-```
+![Terminal and 3dmod gui of sorted 3dmodel](images/tutorial4/step6p2.png)
 
 ## Step 7 Filter the Objects Based on Morphology
 
