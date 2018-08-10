@@ -129,7 +129,10 @@ To view the results run the following command `3dmod` command:
 
 ![Terminal showing imodauto and 3dmod displaying results](images/tutorial4/imodauto_step4.png)
 
-**C.** The **_seg_mito.mod_** 
+**C.** Showing the contours in **model** view. In `3dmod` GUI click **Image -\> Model View** or by pressing **'v'** hotkey. An example of this can be seen below.
+
+![Terminal showing model view in 3dmod](images/tutorial4/modelview_step4.png)
+
 
 ## Step 5 Create 3D Meshes from Contours
 
