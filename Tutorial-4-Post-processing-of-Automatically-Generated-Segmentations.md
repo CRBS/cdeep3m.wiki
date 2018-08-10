@@ -182,18 +182,40 @@ ssh -i ~/.ssh/id_rsa ubuntu@<PUBLIC DNS>
 git clone https://github.com/CRBS/PyIMOD.git
 ```
 
-**D.** Start Python, import PyIMOD, and perform some basic filtering of the model file (don't type the \>\>\> characters as they are the Python prompts):
+**D.** Start Python, import PyIMOD, and perform some basic filtering of the model file:
 
 ```Bash
 python
->>> import PyIMOD
->>> mod = PyIMOD.ImodModel('seg_mito_sort.mod')
->>> mod.filterByNContours('>',3)
->>> PyIMOD.ImodWrite(mod, 'seg_mito_sort_filter.mod')
->>> exit()
+import PyIMOD
+mod = PyIMOD.ImodModel('seg_mito_sort.mod')
+mod.filterByNContours('>',3)
+PyIMOD.ImodWrite(mod, 'seg_mito_sort_filter.mod')
+exit()
 ```
 
 Starting with the 'import PyIMOD' line, this will import PyIMOD module you cloned. Next, the model file you copied to the CDeep3M instance is read into an ImodModel Python object. The next line performs the filtering. This particular commadn will keep all objects taht have greater then **3** contours, and remove all objects that have less then or equal to **3** contours. This is a very quick and dirty way to filter out potential false positives. Finally, the filtered model file is written to a new file under a different name, and then Python is exited. 
+
+**E.** Exit from Cdeep3M instance and copy the filtered model file back to your computer. Be sure to include a space and the period character at the end of the `scp` command below:
+
+```Bash
+scp -i ~/.ssh/id_rsa ubuntu@<PUBLIC DNS>:/home/ubuntu/seg_mito_sort_filter.mod .
+```
+
+**F.** Re-mesh the model file:
+
+```Bash
+imodmesh -CTs -P 3 seg_mito_sort_filter.mod seg_mito_sort_filter.mod
+```
+
+**G.** Open the model file using the 3D model viewer. Note the differences between this model and the unfiltered version.
+
+**NOTE:** If you have some extra time at the end of the demo, you can try experimenting with some of the different filters in PyIMOD. Instance of filtering by number of contours, you can, for example, filter by object volume using `PyIMOD.filterByVolume`
+
+To remove all objects with volumes less then 0.01 um^3, for example, you would use:
+
+```Bash
+PyIMOD.filterByVolume('>=', 0.01)
+```
 
 ## Step 8 Quantifying the Results Using IMOD
 
