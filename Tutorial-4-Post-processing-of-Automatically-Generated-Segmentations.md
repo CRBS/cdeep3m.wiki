@@ -122,7 +122,40 @@ imodauto -h 128 -u pm_mito.mrc seg_mito.mod
 
 ## Step 5 Create 3D Meshes from Contours
 
+**A.** `imodauto` outputs all contours as part of one, massive object. This is not desirable, ideally each spatially separated mitochondrion to be its own object. To achieve this, a mesh for the model file needs to be generated. This is done using the program `imodmesh` There are man optional arguments for `imodmesh`, and it is a good idea to review them on the program's `man` page. FOr now, let's mesh the contours using the following command:
+
+```Bash
+imodmesh -CTs -P 3 seg_mito.mod seg_mito.mod
+```
+
+The most important options to note here are the **-s** and **-P** arguments. The combination of both will cause meshes to be made across slices of the object that have missing data. An object containing a slice with missing data is common, and may occur due to artifacts of the imaging process. The integer value entered after the **-P** flag tells `imodmesh` to skip up to three sections when forming meshes. If this value is too large, there is a risk of erroneously connecting spatially separated objects that shouldn't be joined together (false merge error).
+
 ## Step 6 Split the Model into Spatially Separated Objects
+
+**A.** Once the single object has mesh information, it can be split into separate objects based on 3D connectivity by the `imodsortsurf` command. Let's run `imodsortsurf` on the data, using the **-s** argument to create new objects:
+
+```Bash 
+imodsortsurf -s seg_mito.mod seg_mito_sort.mod
+```
+
+**B.** Once the process has completed, the split objects can be visualized using `3dmod`. But first, the objects need to be re-meshed to update the mesh info to reflect the colors of the new, sorted objects:
+
+```Bash
+imodmesh -CTs -P 3 seg_mito_sort.mod seg_mito_sort.mod
+```
+
+**C.** Open the model file in `3dmod`:
+
+```Bash
+3dmod seg_mito_sort.mod
+```
+
+**D.** Make sure the header information for the model file is set properly. From the `3dmod` window, navigate to _Edit -\> Model -\> Header_. Set the 'Pixel Size' and 'Total Z-scale' to correspond with the values of the [MRC][mrc] stack entered when `alterheader` command was run. These values should be (yes type _nm_(:+1: 
+
+```Bash
+Pixel Size = 5.9 nm
+Total Z-scale = 6.78    (which is equal to 400/59, the ratio of Z:XY pixel sizes)
+```
 
 ## Step 7 Filter the Objects Based on Morphology
 
