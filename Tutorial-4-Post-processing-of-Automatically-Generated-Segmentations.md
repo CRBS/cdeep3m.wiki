@@ -9,6 +9,8 @@
 [ssh]: https://www.ssh.com/ssh/
 [imodinstall]: https://github.com/CRBS/nbcrtrainingvm/blob/master/Installation_instructions_for_required_tools.pdf
 [model]: http://bio3d.colorado.edu/imod/doc/binspec.html
+[pyimod]: https://github.com/crbs/pyimod
+
 
 This page provides instructions on how to create and quantify 3D models from CDeep3M results created in:
 
@@ -180,7 +182,7 @@ imodmesh -CTs -P 3 seg_mito_sort.mod seg_mito_sort.mod
 
 ![Terminal and 3dmod gui of sorted 3dmodel](images/tutorial4/step6p2.png)
 
-**D.** Adjust Model Pixel Size. Although the z-scale was set properly earlier to **6.78** with **-z** flag passed to `imodauto`, the xy pixel size needs to be adjusted. This can be done via the main `3dmod` window by clicking **Edit -\> Model -\> Header and either clicking **Set Pixel Size from Image** (if [MRC][mrc] file was loaded with model) or by manually entering **5.9 nm** (yes type the nm) in the **Pixel Size** text field. When done hit **Done**
+**D.** Adjust Model Pixel Size. Although the z-scale was set properly earlier to **6.78** with **-z** flag passed to `imodauto`, the xy pixel size needs to be adjusted. This can be done via the main `3dmod` window by clicking **Edit -\> Model -\> Header** by clicking **Set Pixel Size from Image** (if [MRC][mrc] file was loaded with model) or by manually entering **5.9 nm** (yes type the nm) in the **Pixel Size** text field. When done hit **Done**
 
 Be sure to **save** the model by clicking **File -\> Save** from main `3dmod` window and exit `3dmod`
 
@@ -204,6 +206,8 @@ scp -i ~/.ssh/id_rsa seg_mito_sort.mod ubuntu@<PublicDNS value from AWS>:/home/u
 ssh -i ~/.ssh/id_rsa ubuntu@<PublicDNS value from AWS>
 ```
 
+![Terminal showing copy of seg_mito_sort.mod to cdeep3m instance](images/tutorial4/step7.png)
+
 **C.** Clone the [PyIMOD][pyimod] repository from Github:
 
 ```Bash
@@ -221,6 +225,8 @@ PyIMOD.ImodWrite(mod, 'seg_mito_sort_filter.mod')
 exit()
 ```
 
+![Terminal showing copy of seg_mito_sort.mod to cdeep3m instance](images/tutorial4/step7p2.png)
+
 Starting with the 'import PyIMOD' line, this will import PyIMOD module you cloned. Next, the model file you copied to the CDeep3M instance is read into an ImodModel Python object. The next line performs the filtering. This particular commadn will keep all objects taht have greater then **3** contours, and remove all objects that have less then or equal to **3** contours. This is a very quick and dirty way to filter out potential false positives. Finally, the filtered model file is written to a new file under a different name, and then Python is exited. 
 
 **E.** Exit from Cdeep3M instance and copy the filtered model file back to your computer. Be sure to include a space and the period character at the end of the `scp` command below:
@@ -236,6 +242,9 @@ imodmesh -CTs -P 3 seg_mito_sort_filter.mod seg_mito_sort_filter.mod
 ```
 
 **G.** Open the model file using the 3D model viewer. Note the differences between this model and the unfiltered version.
+
+![Terminal showing PyIMOD filtered model](images/tutorial4/step7p4.png)
+
 
 **NOTE:** If you have some extra time at the end of the demo, you can try experimenting with some of the different filters in PyIMOD. Instance of filtering by number of contours, you can, for example, filter by object volume using `PyIMOD.filterByVolume`
 
