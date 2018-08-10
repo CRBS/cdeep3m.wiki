@@ -120,8 +120,13 @@ imodauto -h 128 -u pm_mito.mrc seg_mito.mod
 
 **B.** Though the above command will yield good output, it is worthwhile to take some time experimenting with different combinations of arguments and visualizing how they affect the output. For example, increasing the high threshold value will reduce false positives, but may also increase false negatives by being too stringent. Similarly, check how the **-R** and **-k** arguments change the output.
 
-![Terminal showing imodauto and 3dmod displaying results](images/tutorial4/imodauto_step4.png)
+To view the results run the following command `3dmod` command:
 
+```Bash
+3dmod ../sbem_volume.mrc seg_mito.mod
+```
+
+![Terminal showing imodauto and 3dmod displaying results](images/tutorial4/imodauto_step4.png)
 
 ## Step 5 Create 3D Meshes from Contours
 
