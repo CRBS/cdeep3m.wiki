@@ -125,7 +125,7 @@ imodauto -h 128 -u pm_mito.mrc seg_mito.mod
 
 ## Step 5 Create 3D Meshes from Contours
 
-**A.** `imodauto` outputs all contours as part of one, massive object. This is not desirable, ideally each spatially separated mitochondrion to be its own object. To achieve this, a mesh for the model file needs to be generated. This is done using the program `imodmesh` There are man optional arguments for `imodmesh`, and it is a good idea to review them on the program's `man` page. FOr now, let's mesh the contours using the following command:
+**A.** `imodauto` outputs all contours as part of one, massive object. This is not desirable, ideally each spatially separated mitochondrion to be its own object. To achieve this, a mesh for the model file needs to be generated. This is done using the program `imodmesh` There are man optional arguments for `imodmesh`, and it is a good idea to review them on the program's `man` page. For now, let's mesh the contours using the following command:
 
 ```Bash
 imodmesh -CTs -P 3 seg_mito.mod seg_mito.mod
