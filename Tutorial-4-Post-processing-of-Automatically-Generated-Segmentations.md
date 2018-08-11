@@ -201,14 +201,17 @@ Doing this through the [IMOD][imod] GUI is very tedious, and [IMOD][imod] doesn'
 
 **A.** Copy the file to the CDeep3M instance:
 
+**NOTE:** This tutorial assumes `$cdeep3mhost` variable is set, [Click here for instructions](Tutorial-2-Launch-and-train-CDeep3M#step-3-upload-train-directory-to-cdeep3m-instance)
+
+
 ```Bash
-scp -i ~/.ssh/id_rsa seg_mito_sort.mod ubuntu@<PublicDNS value from AWS>:/home/ubuntu/.
+scp -i ~/.ssh/id_rsa seg_mito_sort.mod ubuntu@$cdeep3mhost:/home/ubuntu/.
 ```
 
 **B.** Connect to CDeep3M instance
 
 ```Bash
-ssh -i ~/.ssh/id_rsa ubuntu@<PublicDNS value from AWS>
+ssh -i ~/.ssh/id_rsa ubuntu@$cdeep3mhost
 ```
 
 ![Terminal showing copy of seg_mito_sort.mod to cdeep3m instance](images/tutorial4/step7.png)
@@ -237,7 +240,7 @@ Starting with the 'import PyIMOD' line, this will import PyIMOD module you clone
 **E.** Exit from Cdeep3M instance and copy the filtered model file back to your computer. Be sure to include a space and the period character at the end of the `scp` command below:
 
 ```Bash
-scp -i ~/.ssh/id_rsa ubuntu@<PublicDNS value from AWS>:/home/ubuntu/seg_mito_sort_filter.mod .
+scp -i ~/.ssh/id_rsa ubuntu@$cdeep3mhost:/home/ubuntu/seg_mito_sort_filter.mod .
 ```
 
 **F.** Re-mesh the model file:
