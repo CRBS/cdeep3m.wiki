@@ -6,9 +6,9 @@
 
 The following tools are required to run through the tutorial.
 
-### 1. A web browser (e.g. [Firefox][firefox], [Chrome][chrome])
+## 1. A web browser (e.g. [Firefox][firefox], [Chrome][chrome])
 
-### 1. The [IMOD][imod] software package, a set of image processing and visualization tools for microscopic data.
+## 2. The [IMOD][imod] software package, a set of image processing and visualization tools for microscopic data.
 
 **A.** For Windows:
 
