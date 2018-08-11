@@ -26,7 +26,7 @@ The following tools are required to run through the tutorial.
       ```Bash
       ssh-keygen -f ~/.ssh/id_rsa
       ```
-    and hit enter. Follow instructions and enter a unique password.
+      and hit enter. Follow instructions and enter a unique password.
 
    1. In the same command line window type:           
       ```Bash
