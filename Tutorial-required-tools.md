@@ -32,7 +32,7 @@ The following tools are required to run through the tutorial.
 
 **B.** For Mac:
 
- 1. Download the appropriate installer from:
+ 1. Download the appropriate installer from: 
     http://bio3d.colorado.edu/imod/download.html#Latest-Mac
 
  1. Follow the installation instructions at:
