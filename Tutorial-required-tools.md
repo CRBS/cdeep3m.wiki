@@ -32,10 +32,10 @@ The following tools are required to run through the tutorial.
 
 **B.** For Mac:
 
- 1. Download the appropriate installer from: 
+ 1. Download the appropriate installer from:      
     http://bio3d.colorado.edu/imod/download.html#Latest-Mac
 
- 1. Follow the installation instructions at:
+ 1. Follow the installation instructions at:    
     http://bio3d.colorado.edu/imod/doc/guide.html#InstallingMac
 
  1. Verify that you can open the [IMOD][imod] GUI, `3dmod`.
