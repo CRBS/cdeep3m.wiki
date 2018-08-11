@@ -10,7 +10,9 @@
 [imodinstall]: https://github.com/CRBS/nbcrtrainingvm/blob/master/Installation_instructions_for_required_tools.pdf
 [model]: http://bio3d.colorado.edu/imod/doc/binspec.html
 [pyimod]: https://github.com/crbs/pyimod
-
+[pipe]: https://www.geeksforgeeks.org/piping-in-unix-or-linux/
+[grep]: https://www.geeksforgeeks.org/grep-command-in-unixlinux/
+[cut]: https://www.geeksforgeeks.org/cut-command-linux-examples/
 
 This page provides instructions on how to create and quantify 3D models from CDeep3M results created in:
 
@@ -276,10 +278,46 @@ The output should look like the following:
 
 ![Terminal showing output of imodinfo](images/tutorial4/step8p2.png)
 
+**C.** Of course, it would be nice to get the volume of say, every mitochondrion, printed out in a format that can be easily improted to a program like Excel. 
+
+We can do this on the command line using a [unix pipe][pipe] `|` to send the output of `imodinfo` to the [grep][grep] command which selects lines matching text passed to it. We then [pipe][pipe] that output to the [cut][cut] command which "cuts out sections of text in each line it receives. 
+
+Run the following:
+
+```Bash
+imodinfo seg_mito_sort_filter.mod | grep 'volume inside mesh' | cut -d '=' -f2
+```
+
+For the surface area, the analogous command would be:
+
+```Bash
+imodinfo seg_mito_sort_filter.mod | grep 'surface area' | cut -d '=' -f2
+```
+
+You should see an output to the terminal resembling the screenshot below, in which each line corresponds to the metric of each individual mitochondrion.
+
+![Terminal showing output of imodinfo](images/tutorial4/step8p3.png)
+
 ## Step 9 Generate Contours using thresholding
 
 ## Step 10 Manual Proofreading/Correction of the Results
+
+Since no automatic segmentation is perfect, the quantified results are, of course, not perfect. 
+
+The degree to which the automatic results need to be corrected depends upon the goals of your experiment and what you want to quantify.
+
+For example, if you are only looking to quantify a metric like mitochondrial volume fraction (the sum volume of all mitochondria divided by the volume of the tissue), the purely automatic results may be accurate to within a few percent and may be sufficient.
+
+If you are looking to quantify individual mitochondrial metrics, like the average mitochondrial volume, you may need to proofread the automatic output more carefully.
+
+**A.** Let's spend the remaining time using the [IMOD][imod] segmentation tools we learned about in the first session to correct our automatically generated model. 
+
+We can also spend time re-running some of the steps to check for their effects on the output.
  
 ## End
 
 Congratulations you have finished the tutorials!!!
+
+Be sure to shutdown your CDeep3M instance to avoid additional charges:
+
+[Instructions for shutdown can be found here](Shutting-down-CDeep3M-AWS-CloudFormation)
