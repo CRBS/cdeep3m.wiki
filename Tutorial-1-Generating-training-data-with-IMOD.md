@@ -8,8 +8,6 @@
 [png]: https://en.wikipedia.org/wiki/Portable_Network_Graphics
 [tif]: https://en.wikipedia.org/wiki/TIFF
 [imodprogramlist]: https://bio3d.colorado.edu/imod/doc/program_listing.html
-[imodinstall]: https://github.com/CRBS/nbcrtrainingvm/blob/master/Installation_instructions_for_required_tools.pdf
-
 
 This page provides instructions on how to generate training data using [IMOD][imod] that can be used to train CDeep3M
 
@@ -20,7 +18,7 @@ This page provides instructions on how to generate training data using [IMOD][im
 
 ## Requirements
 
-* [Follow these instructions to install IMOD and setup an ssh key][imodinstall]
+* [Follow these instructions to install IMOD and setup an ssh key](Tutorial-required-tools)
 * Command line terminal (on Windows the Cygwin Terminal that is installed with [IMOD][imod] will work)
 
 ## Step 1 Download and unzip the dataset
