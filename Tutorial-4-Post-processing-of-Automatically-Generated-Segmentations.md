@@ -300,6 +300,18 @@ You should see an output to the terminal resembling the screenshot below, in whi
 
 ## Step 9 Generate Contours using thresholding
 
+**A.** It is important to point out that one can use `imodauto` to attempt to segment features directly from the [MRC][mrc] file. Here we are using the **-l** flag (lower case L) to extract features darker then X pixel value:
+
+ * **-l** Pixel intensity value for the low threshold. Contours will be drawn about all pixels below this value. Since the data are 8-bit, values ranging from 0-255 are valid.
+
+```Bash
+imodauto -l 15 ../sbem_volume.mrc seg_thresh.mod
+```
+
+**B.** Once a model file has been created the same process applied earlier to the _.mod_ files can be used to create 3D models. This method can work very well on data that stands out (very dark or very bright) obviating the need for more complex segmentation approaches.
+
+![Terminal showing imodauto command and 3dmod gui](images/tutorial4/step9.png)
+
 ## Step 10 Manual Proofreading/Correction of the Results
 
 Since no automatic segmentation is perfect, the quantified results are, of course, not perfect. 
