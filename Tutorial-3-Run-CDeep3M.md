@@ -24,9 +24,8 @@ This page provides instructions on how to run CDeep3M with trained model created
 
 ## Requirements
 
+* [Required tool installation instructions](Tutorial-required-tools)
 * Running CDeep3M instance from [Tutorial 2: Launch and train CDeep3M](Tutorial-2-Launch-and-train-CDeep3M)
-* Command line terminal (on Windows the Cygwin Terminal that is installed with [IMOD][imod] will work)
-* [ssh client][ssh] (on Windows the Cygwin Terminal that is installed with [IMOD][imod] will work)
 
 ## Step 1 Download and unzip dataset three
 
