@@ -61,7 +61,21 @@ To check if it has been set run the following from the terminal:
 echo $cdeep3mhost
 ```
 
-If nothing is output this variable needs to be set, continue to instructions below.
+If set output will look like this:
+
+```Bash
+$ echo $cdeep3mhost
+ec2-34-217-165-23.us-west-2.compute.amazonaws.com
+$
+```
+
+If nothing is output like in the example below:
+```Bash
+$ echo $cdeep3mhost
+
+$
+```
+Then the value will need to be set. This can be done by following the instructions below.
 
 **NOTE:** The `$cdeep3mhost` variable will need to be set again if the terminal is closed and re-opened.
 
@@ -76,7 +90,8 @@ export cdeep3mhost=<PublicDNS>
 **Example:**
 
 ```Bash
-export cdeep3mhost=ec2-34-217-165-23.us-west-2.compute.amazonaws.com
+$ export cdeep3mhost=ec2-34-217-165-23.us-west-2.compute.amazonaws.com
+$
 ```
 Example screenshot with `echo` command invoked to show the variable is set.
 
