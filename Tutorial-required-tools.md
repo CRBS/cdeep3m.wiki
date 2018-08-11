@@ -1,6 +1,7 @@
 [firefox]: https://www.mozilla.org
 [chrome]: https://www.google.com/chrome/browser/
 [imod]: https://bio3d.colorado.edu/imod/
+[cuda]: https://developer.nvidia.com/cuda-zone
 
 
 The following tools are required to run through the tutorial.
@@ -22,3 +23,9 @@ The following tools are required to run through the tutorial.
    http://bio3d.colorado.edu/imod/download.html#Latest-Windows
 
    **NOTE:** If you don't know your [CUDA][cuda] version just pick the installer for 'Windows 64-bit with CUDA 3.0'
+   
+   Run the downloaded '.exe' file and choose to install [IMOD][imod] with the default options.
+
+   Verify that you can open the [IMOD][imod] GUI, `3dmod`. Open Cygwin by double-clicking the desktop icon and, at the Cygwin command line, type `3dmod` and hit enter. You should see the following pop up:
+
+
