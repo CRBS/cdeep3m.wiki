@@ -77,7 +77,7 @@ scp -i ~/.ssh/id_rsa -r train ubuntu@$cdeep3mhost:/home/ubuntu/.
 **C.** Connect to CDeep3M instance
 
 ```Bash
-ssh -i ~/.ssh/id_rsa ubuntu@<PublicDNS value from AWS>
+ssh -i ~/.ssh/id_rsa ubuntu@$cdeep3mhost
 ```
 ![Terminal showing connection to CDeep3M instance](images/tutorial2/connect1.png)
 
@@ -218,7 +218,7 @@ exit
 **B.** Download the trained model by using the `scp` command as seen here:
 
 ```Bash
-scp -i ~/.ssh/id_rsa -r ubuntu@<PublicDNS value from AWS>:/home/ubuntu/model .
+scp -i ~/.ssh/id_rsa -r ubuntu@$cdeep3mhost:/home/ubuntu/model .
 ls
 ```
 
