@@ -22,9 +22,15 @@ The following tools are required to run through the tutorial.
 ### A public SSH Key (If you haven't already generated one)
 
  * For Windows:
-   1. Open Cygwin by double-clicking the desktop icon and, at the Cygwin command line, type `ssh-keygen -f ~/.ssh/id_rsa` and hit enter. Follow instructions and enter a unique password.
+   1. Open Cygwin by double-clicking the desktop icon and, at the Cygwin command line, type:
+   `ssh-keygen -f ~/.ssh/id_rsa` 
 
-   1. In the same command line window type `cd ~/.ssh` to change to the **_.ssh_** directory where the key files should exit.
+    and hit enter. Follow instructions and enter a unique password.
+
+   1. In the same command line window type 
+      `cd ~/.ssh` 
+      
+      to change to the **_.ssh_** directory where the key files should exit.
 
       The **_id_rsa_** file is your private and should be kept safe. NEVER SHARE THIS FILE.
 
