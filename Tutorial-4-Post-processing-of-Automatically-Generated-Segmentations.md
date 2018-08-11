@@ -21,7 +21,7 @@ This page provides instructions on how to create and quantify 3D models from CDe
 ## Goals
 
 1. Convert output of CDeep3M results to 3D models
-1. Apply filters to the automatic output to improve its accuracy
+1. Apply filters to the automatic output to improve accuracy
 1. Obtain quantitative metrics (volume, surface area, centroid) of segmented objects
 
 ## Requirements
