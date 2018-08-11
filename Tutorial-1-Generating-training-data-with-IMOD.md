@@ -67,13 +67,13 @@ cd ~/datasetone
 
 ## Step 3 Update [IMOD][imod] model file for training labels
 
-To save time a model file _sbem_model.mod_ has been included in _datasetone.zip_ and already has all mitochondria traced **except for tile/slice 2**
+To save time a model file **_sbem_model.mod_** has been included in **_datasetone.zip_** and already has all mitochondria traced **except for tile/slice 2**
 
 **A.** Open the training data stack in 3dmod: `3dmod sbem_train.mrc`
 
 ![Window showing 3dmod after it opens sbem_train.mrc](images/tutorial1/open3dmod.png)
 
-**B.** To save time open the existing model file _sbem_model.mod_ by clicking File->Open Model in **3dmod** as seen in here:
+**B.** To save time open the existing model file **_sbem_model.mod_** by clicking **File -\> Open Model** in **3dmod** as seen in here:
 
 ![Shows file open in 3dmod](images/tutorial1/openmodel.png)
 
