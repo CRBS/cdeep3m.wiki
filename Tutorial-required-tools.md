@@ -26,7 +26,6 @@ The following tools are required to run through the tutorial.
       ```Bash
       ssh-keygen -f ~/.ssh/id_rsa
       ```
-
     and hit enter. Follow instructions and enter a unique password.
 
    1. In the same command line window type:           
@@ -49,7 +48,6 @@ The following tools are required to run through the tutorial.
       The public key is circled in red below.
 
       ![Terminal showing ssh key generation and explorer window showing public key](images/windows_sshkey.png)
-
 
  * For Mac:
    1. Open the Terminal app. This can be done by pressing both the 'command' key (it is left of space bar with ⌘ on it) and the space bar to open the 'Spotlight Search'.
