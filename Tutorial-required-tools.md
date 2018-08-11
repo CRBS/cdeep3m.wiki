@@ -48,8 +48,13 @@ The following tools are required to run through the tutorial.
 
       The public key is circled in red below.
 
+      ![Terminal showing ssh key generation and explorer window showing public key](images/windows_sshkey.png)
+
+
  * For Mac:
-   1. Open the Terminal app.
+   1. Open the Terminal app. THis can be done by pressing both the 'command' key (it is left of space bar with ⌘ on it) and the space bar to open the 'Spotlight Search'.
+
+      ![Spotlight search](images/spotlightsearch.png)
 
    1. In the terminal just opened type:
       ```Bash       
