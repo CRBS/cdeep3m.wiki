@@ -81,3 +81,21 @@ The following tools are required to run through the tutorial.
       ~/.ssh
       ```
       and hit enter.
+
+ * For Linux:
+   1. Open a terminal and at the command line type:    
+      ```Bash
+      ssh-keygen
+      ```
+      Follow instructions and enter a unique password.
+
+   1. In the terminal type:     
+      ```Bash
+      cd ~/.ssh
+      ls
+      ```
+      to see a listing of files.
+
+      The **_id_rsa_** file is your private key and should be kept safe. NEVER SHARE THIS FILE.
+
+      The **_id_rsa.pub_** file is the public key we will be importing into as a keypair into AWS to enable access to CDeep3M instances.
