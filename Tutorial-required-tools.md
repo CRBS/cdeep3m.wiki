@@ -13,3 +13,17 @@ The following tools are required to run through the tutorial.
  * [Click here for Mac installation instructions](Mac-IMOD-install-instructions)
 
  * [Click here for Linux installation instructions](Linux-IMOD-install-instructions)
+
+### 3. An SSH client
+
+ * For Windows: The Cygwin client that was installed with [IMOD][imod] is sufficient.
+ * For Mac/Linux: The default Terminal app is sufficient.
+
+### A public SSH Key (If you haven't already generated one)
+
+ * For Mac:
+  1. Open the Terminal app.
+
+  1. In the terminal just opened type `ssh-keygen`    
+     Follow instructions and enter a unique password.
+
