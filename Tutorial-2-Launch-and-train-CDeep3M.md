@@ -8,6 +8,7 @@
 [aws]: https://aws.amazon.com/
 [ssh]: https://www.ssh.com/ssh/
 [screen]: https://www.decf.berkeley.edu/help/unix/screen.html
+[ec2keypair]: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-key-pairs.html
 
 This page provides instructions on how to perform augmented training of CDeep3M using training data generated in:
 
@@ -29,6 +30,12 @@ This page provides instructions on how to perform augmented training of CDeep3M 
 ## Step 1 Launch CDeep3M instance on AWS
 
 **WARNING:** The instructions on link below will launch a virtual machine on [AWS][aws] and charges will be incurred.
+
+**A.** Create keypair if one hasn't been made already. 
+
+Instructions about key pairs can be found [here][ec2keypair], but basically 
+
+[Click here to login to AWS and import key pair in us-west-2 region](https://us-west-2.console.aws.amazon.com/ec2/v2/home?region=us-west-2#KeyPairs:sort=keyName)
 
 [Follow these instructions to launch CDeep3M instance on AWS](Launching-CDeep3m-via-AWS-CloudFormation)
 
