@@ -52,7 +52,7 @@ The following tools are required to run through the tutorial.
 
 
  * For Mac:
-   1. Open the Terminal app. THis can be done by pressing both the 'command' key (it is left of space bar with ⌘ on it) and the space bar to open the 'Spotlight Search'.
+   1. Open the Terminal app. This can be done by pressing both the 'command' key (it is left of space bar with ⌘ on it) and the space bar to open the 'Spotlight Search'.
 
       ![Spotlight search](images/spotlightsearch.png)
 
@@ -62,3 +62,17 @@ The following tools are required to run through the tutorial.
       ```
       Follow instructions and enter a unique password.
 
+   1. In the same terminal type:      
+      ```Bash
+      cd ~/.ssh
+      ls
+      ```
+      to see a listing of files.
+
+      The **_id_rsa_** file is your private key and should be kept safe. NEVER SHARE THIS FILE.
+
+      The **_id_rsa.pub_** file is the public key we will be importing into as a keypair into AWS to enable access to CDeep3M instances. To find this directory open 'Spotlight Search', type:   
+      ```Bash
+      ~/.ssh
+      ```
+      and hit enter.
