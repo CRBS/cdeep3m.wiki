@@ -8,7 +8,7 @@ The following tools are required to run through the tutorial.
 
 ### 1. A web browser (e.g. [Firefox][firefox], [Chrome][chrome])
 
-### 2. The [IMOD][imod] software package, a set of image processing and visualization tools for microscopic data.
+### 1. The [IMOD][imod] software package, a set of image processing and visualization tools for microscopic data.
 
 **A.** For Windows:
 
@@ -51,4 +51,15 @@ The following tools are required to run through the tutorial.
 
     ![3dmod startup window when no arguments are passed to it](images/3dmod_mac.png)
 
+**B.** For Linux:
+
+ 1. Download the appropriate installer from:      
+    http://bio3d.colorado.edu/imod/download.html#Latest-Linux
+
+ 1. Follow the installation instructions at:        
+    http://bio3d.colorado.edu/imod/doc/guide.html#InstallingLinuxSGI
+
+ 1. Verify that you can open the [IMOD][imod] GUI, `3dmod`. Open a terminal and at the command line type `3dmod` and hit enter. You should see a pop up similar to the figure below.
+ 
+    ![3dmod startup window when no arguments are passed to it](images/3dmod_ubuntu.png)
 
