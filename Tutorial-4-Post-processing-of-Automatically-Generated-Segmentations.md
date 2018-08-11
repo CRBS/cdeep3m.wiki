@@ -184,7 +184,7 @@ imodmesh -CTs -P 3 seg_mito_sort.mod seg_mito_sort.mod
 
 **D.** Adjust Model Pixel Size. Although the z-scale was set properly earlier to **6.78** with **-z** flag passed to `imodauto`, the xy pixel size needs to be adjusted. This can be done via the main `3dmod` window by clicking **Edit -\> Model -\> Header** by clicking **Set Pixel Size from Image** (if [MRC][mrc] file was loaded with model) or by manually entering **5.9 nm** (yes type the nm) in the **Pixel Size** text field. When done hit **Done**
 
-Be sure to **save** the model by clicking **File -\> Save** from main `3dmod` window and exit `3dmod`
+Be sure to **save** the model by clicking **File -\> Save Model** from main `3dmod` window and exit `3dmod`
 
 ![Terminal showing set model header](images/tutorial4/step6p3.png)
 
@@ -255,6 +255,26 @@ PyIMOD.filterByVolume('>=', 0.01)
 ```
 
 ## Step 8 Quantifying the Results Using IMOD
+
+**A.** Ensure that the model file has the proper header information (it should have been done in [Step 6 D](Tutorial-4-Post-processing-of-Automatically-Generated-Segmentations#step-6-split-the-model-into-spatially-separated-objects) ). With the model file open in `3dmod`, go to **Edit -\> Model -\> Header**.
+
+Under **Pixel Size**, verify the correct lateral pixel size, which is **5.9 nm** for this dataset.
+
+Under **Total Z-Scale**, verify the ratio of the axial pixel size to the lateral pixel size. For this dataset, this ratio is 40 / 5.9 or **6.78**.
+
+![Window showing edit model header gui in 3dmod](images/tutorial4/step8.png)
+
+Be sure to save the model via **File -\> Save Model** if above values needed to be set.
+
+**B.** Choose the object number corresponding to a mitochondrion (e.g. 3). We can print a detailed listing of metircs of this object using the program `imodinfo`. Run `imodinfo` with the **-o** flag specifying the appropriate object number, for example:
+
+```Bash
+imodinfo -o 3 seg_mito_sort_filter.mod
+```
+
+The output should look like the following:
+
+![Terminal showing output of imodinfo](images/tutorial4/step8p2.png)
 
 ## Step 9 Generate Contours using thresholding
 
