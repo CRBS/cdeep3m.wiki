@@ -83,7 +83,7 @@ mrc2tif -p sbem_volume.mrc images/x
 
 **A.** Upload **_images_** directory to CDeep3M instance created in [Step 1](Tutorial-2-Launch-and-train-CDeep3M#step-1-launch-cdeep3m-instance-on-aws). 
 
-**NOTE:** This tutorial assumes `$cdeep3mhost` variable is set, [Click here for instructions on how to set it](Tutorial-2-Launch-and-train-CDeep3M#step-3-upload-train-directory-to-cdeep3m-instance)
+**NOTE:** This tutorial assumes `$cdeep3mhost` variable is set, [Click here for instructions](Tutorial-2-Launch-and-train-CDeep3M#step-3-upload-train-directory-to-cdeep3m-instance)
 
 ```Bash
 scp -i ~/.ssh/id_rsa -r images ubuntu@$cdeep3mhost:/home/ubuntu/.
