@@ -12,7 +12,7 @@ The following tools are required to run through the tutorial.
 
 **A.** [Click here for Windows installation instructions](Windows-IMOD-install-instructions)
 
-**B.** For Mac:
+**B.** [Click here for Mac installation instructions](Mac-IMOD-install-instructions)
 
  1. Download the appropriate installer from:      
     http://bio3d.colorado.edu/imod/download.html#Latest-Mac
