@@ -25,7 +25,7 @@ This page provides instructions on how to run CDeep3M with trained model created
 ## Requirements
 
 * [Required tool installation instructions](Tutorial-required-tools)
-* Running CDeep3M instance from [Tutorial 2: Launch and train CDeep3M](Tutorial-2-Launch-and-train-CDeep3M)
+* Completed [Tutorial 2: Launch and train CDeep3M](Tutorial-2-Launch-and-train-CDeep3M) and still have a running instance of CDeep3M
 
 ## Step 1 Download and unzip dataset three
 
