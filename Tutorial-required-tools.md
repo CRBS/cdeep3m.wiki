@@ -45,6 +45,7 @@ The following tools are required to run through the tutorial.
  * For Mac:
    1. Open the Terminal app.
 
-   1. In the terminal just opened type `ssh-keygen`    
+   1. In the terminal just opened type:       
+      `ssh-keygen`    
       Follow instructions and enter a unique password.
 
