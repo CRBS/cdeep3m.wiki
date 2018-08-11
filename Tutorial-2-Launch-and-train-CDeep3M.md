@@ -50,9 +50,22 @@ If not, [click here](Download-datasettwo) to download training data that can be 
 
 ## Step 3 Upload train directory to CDeep3M instance
 
-**A.** Store hostname of CDeep3M instance in a variable 
+**A.** Set `$cdeep3mhost` to hostname of CDeep3M instance
 
-The remainder of this tutorial assumes the hostname of the CDeep3M instance is in the variable `$cdeep3mhost` From the terminal run the following command replacing \<PublicDNS\> with value circled in red on [Step 9 from Launching CDeep3M via AWS CloudFormation](Launching-CDeep3m-via-AWS-CloudFormation#step-9-get-public-ip-address):
+The remainder of this tutorial assumes the hostname of the CDeep3M instance is in the variable `$cdeep3mhost` 
+
+
+To check if it has been set run the following from the terminal:
+
+```Bash
+echo $cdeep3mhost
+```
+
+If nothing is output this variable needs to be set, continue to instructions below.
+
+**NOTE:** The `$cdeep3mhost` variable will need to be set again if the terminal is closed and re-opened.
+
+From the terminal run the following command replacing \<PublicDNS\> with value circled in red on [Step 9 from Launching CDeep3M via AWS CloudFormation](Launching-CDeep3m-via-AWS-CloudFormation#step-9-get-public-ip-address):
 
 For Cygwin terminal and [Bash][bash] terminals enter the following (to find out what shell [click here][whatshell]):
 
