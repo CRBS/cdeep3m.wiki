@@ -36,7 +36,9 @@ The following tools are required to run through the tutorial.
 
       The **_id_rsa.pub_** file is the public key that we will be importing into as a keypair into AWS to enable access to CDeep3M instances.
 
-   1. Type `explorer .` to see the files in a browser. 
+   1. Type:                       
+      `explorer .`                 
+      to see the files in a browser. 
 
       The public key is circled in red below.
 
