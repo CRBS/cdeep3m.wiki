@@ -84,13 +84,13 @@ Loaded model (mitochondria are outlined in green)
 ![Shows loaded model in 3dmod](images/tutorial1/openmodel3.png)
 
 
-**C.** In this tutorial, we will be generating training data for mitochondria. Using the techniques described **TODO add link**, manually segment all instances of mitochondria in tile number **2** of your training data stack. 
+**C.** In this tutorial, we will be generating training data for mitochondria. Manually segment all instances of mitochondria in tile number **2** of your training data stack. 
 
 For more information on segmentation and model files click [here][3dmodguide]. 
 
 A useful video illustrating the use of IMOD's Drawing tools can be found [here][drawingtoolsvideo]
 
-**D.** Be sure to save the model when done using the same name _sbem_model.mod_
+**D.** Be sure to save the model when done using the same name **_sbem_model.mod_**
 
 ## Step 4. Generate a Training label stack
 
