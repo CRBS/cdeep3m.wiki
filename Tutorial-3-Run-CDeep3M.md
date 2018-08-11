@@ -81,10 +81,9 @@ mrc2tif -p sbem_volume.mrc images/x
 
 ## Step 3 Upload images to CDeep3M instance
 
-**A.** Upload **_images_** directory to CDeep3M instance created in [Step 1](Tutorial-2-Launch-and-train-CDeep3M#step-1-launch-cdeep3m-instance-on-aws) \<PublicDNS\> can be found circled in red on [Step 9 from Launching CDeep3M via AWS CloudFormation](Launching-CDeep3m-via-AWS-CloudFormation#step-9-get-public-ip-address)
-
+**A.** Upload **_images_** directory to CDeep3M instance created in [Step 1](Tutorial-2-Launch-and-train-CDeep3M#step-1-launch-cdeep3m-instance-on-aws). This tutorial assumes `$cdeep3mhost` variable is set, [Click here for instructions on how to set it](Tutorial-2-Launch-and-train-CDeep3M#step-3-upload-train-directory-to-cdeep3m-instance)
 ```Bash
-scp -i ~/.ssh/id_rsa -r images ubuntu@<PublicDNS value from AWS>:/home/ubuntu/.
+scp -i ~/.ssh/id_rsa -r images ubuntu@$cdeep3mhost:/home/ubuntu/.
 ```
 
 ![Terminal showing upload of images directory to CDeep3M instance](images/tutorial3/upload.png)
@@ -92,7 +91,7 @@ scp -i ~/.ssh/id_rsa -r images ubuntu@<PublicDNS value from AWS>:/home/ubuntu/.
 **B.** Connect to CDeep3M instance and verify **_images_** directory was uploaded
 
 ```Bash
-ssh -i ~/.ssh/id_rsa ubuntu@<PublicDNS value from AWS>
+ssh -i ~/.ssh/id_rsa ubuntu@$cdeep3mhost
 ls images
 ```
 
@@ -181,7 +180,7 @@ exit
 **C.** From local terminal copy results back
 
 ```Bash
-scp -i ~/.ssh/id_rsa -r ubuntu@<PublicDNS value from AWS>:/home/ubuntu/mitochondria ./mitochondria
+scp -i ~/.ssh/id_rsa -r ubuntu@$cdeep3mhost:/home/ubuntu/mitochondria ./mitochondria
 ```
 
 **D.** View results
