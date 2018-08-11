@@ -10,6 +10,8 @@
 [screen]: https://www.decf.berkeley.edu/help/unix/screen.html
 [ec2keypair]: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-key-pairs.html
 [whatshell]: http://osxdaily.com/2009/09/25/what-shell-am-i-using/
+[bash]: https://en.wikipedia.org/wiki/Bash_(Unix_shell)
+
 This page provides instructions on how to perform augmented training of CDeep3M using training data generated in:
 
 [Tutorial 1: Generating training data with IMOD](Tutorial-1-Generating-training-data-with-IMOD)
