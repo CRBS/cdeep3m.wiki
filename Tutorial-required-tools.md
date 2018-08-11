@@ -44,7 +44,7 @@ The following tools are required to run through the tutorial.
 
     ![Spotlight search](images/spotlightsearch.png)
 
-    In the 'Spotlight Search' type `terminal` and hit enter/return
+    In the 'Spotlight Search' type `terminal` and hit enter/return     
     http://www.wikihow.com/Open-a-Terminal-Window-in-Mac
 
     Type `3dmod` and hit enter. You should see a pop up similar to the figure below:
