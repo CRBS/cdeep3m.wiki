@@ -304,6 +304,8 @@ You should see an output to the terminal resembling the screenshot below, in whi
 
  * **-l** Pixel intensity value for the low threshold. Contours will be drawn about all pixels below this value. Since the data are 8-bit, values ranging from 0-255 are valid.
 
+For this dataset a cutoff of 15 was picked by moving the contrast sliders in [IMOD][imod] graphical interface (Note: the **-u** is missing to disable raw thresholding):
+
 ```Bash
 imodauto -l 15 ../sbem_volume.mrc seg_thresh.mod
 ```
