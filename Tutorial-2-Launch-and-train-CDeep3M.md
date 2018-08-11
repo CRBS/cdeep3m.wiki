@@ -59,14 +59,17 @@ export cdeep3mhost=<PublicDNS>
 **Example:**
 
 ```Bash
-export cdeep3mhost="ec2-34-217-165-23.us-west-2.compute.amazonaws.com"
+export cdeep3mhost=ec2-34-217-165-23.us-west-2.compute.amazonaws.com
 ```
+Example screenshot with `echo` command invoked to show the variable is set.
 
-**B.** Upload **_train_** directory to CDeep3M instance created in [Step 1](Tutorial-2-Launch-and-train-CDeep3M#step-1-launch-cdeep3m-instance-on-aws) \<PublicDNS\> can be found circled in red on [Step 9 from Launching CDeep3M via AWS CloudFormation](Launching-CDeep3m-via-AWS-CloudFormation#step-9-get-public-ip-address)
+![Terminal showing cdeep3mhost variable being set](images/tutorial2/cdeep3mvariable.png)
+
+**B.** Upload **_train_** directory to CDeep3M instance created in [Step 1](Tutorial-2-Launch-and-train-CDeep3M#step-1-launch-cdeep3m-instance-on-aws) It is assumed `$cdeep3mhost` variable has already been set to value circled in red on [Step 9 from Launching CDeep3M via AWS CloudFormation](Launching-CDeep3m-via-AWS-CloudFormation#step-9-get-public-ip-address)
 
 ```Bash
 ls train
-scp -i ~/.ssh/id_rsa -r train ubuntu@<PublicDNS value from AWS>:/home/ubuntu/.
+scp -i ~/.ssh/id_rsa -r train ubuntu@$cdeep3mhost:/home/ubuntu/.
 ```
 
 ![Terminal showing upload of train directory to CDeep3M instance](images/tutorial2/uploadtrain.png)
