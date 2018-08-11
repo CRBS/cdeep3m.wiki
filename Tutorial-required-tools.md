@@ -8,8 +8,8 @@ The following tools are required to run through the tutorial.
 
 ### 2. The [IMOD][imod] software package, a set of image processing and visualization tools for microscopic data.
 
-**A.** [Click here for Windows installation instructions](Windows-IMOD-install-instructions)
+ **A.** [Click here for Windows installation instructions](Windows-IMOD-install-instructions)
 
-**B.** [Click here for Mac installation instructions](Mac-IMOD-install-instructions)
+ **B.** [Click here for Mac installation instructions](Mac-IMOD-install-instructions)
 
-**C.** [Click here for Linux installation instructions](Linux-IMOD-install-instructions)
+ **C.** [Click here for Linux installation instructions](Linux-IMOD-install-instructions)
