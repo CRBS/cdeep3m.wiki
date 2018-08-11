@@ -97,7 +97,7 @@ Note that the Pixel Spacing entry is "59 59 400" and the Origin entry is "0 0 0"
 
 ![Terminal showing header on sbem_volume.mrc](images/tutorial4/header_of_volume.png)
 
-**B.** At the command line, enter the following:
+**B.** To correct pixel spacing enter the following at the command line:
 
 ```Bash
 alterheader -del "59 59 400" pm_mito.mrc
