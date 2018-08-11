@@ -48,7 +48,21 @@ If not, [click here](Download-datasettwo) to download training data that can be 
 
 ## Step 3 Upload train directory to CDeep3M instance
 
-**A.** Upload **_train_** directory to CDeep3M instance created in [Step 1](Tutorial-2-Launch-and-train-CDeep3M#step-1-launch-cdeep3m-instance-on-aws) \<PublicDNS\> can be found circled in red on [Step 9 from Launching CDeep3M via AWS CloudFormation](Launching-CDeep3m-via-AWS-CloudFormation#step-9-get-public-ip-address)
+**A.** Store hostname of CDeep3M instance in a variable 
+
+The remainder of this tutorial assumes the hostname of the CDeep3M instance is in the variable `$cdeep3mhost` From the terminal run the following command replacing \<PublicDNS\> with value circled in red on [Step 9 from Launching CDeep3M via AWS CloudFormation](Launching-CDeep3m-via-AWS-CloudFormation#step-9-get-public-ip-address):
+
+```Bash
+export cdeep3mhost=<PublicDNS>
+```
+
+**Example:**
+
+```Bash
+export cdeep3mhost="ec2-34-217-165-23.us-west-2.compute.amazonaws.com"
+```
+
+**B.** Upload **_train_** directory to CDeep3M instance created in [Step 1](Tutorial-2-Launch-and-train-CDeep3M#step-1-launch-cdeep3m-instance-on-aws) \<PublicDNS\> can be found circled in red on [Step 9 from Launching CDeep3M via AWS CloudFormation](Launching-CDeep3m-via-AWS-CloudFormation#step-9-get-public-ip-address)
 
 ```Bash
 ls train
@@ -57,14 +71,14 @@ scp -i ~/.ssh/id_rsa -r train ubuntu@<PublicDNS value from AWS>:/home/ubuntu/.
 
 ![Terminal showing upload of train directory to CDeep3M instance](images/tutorial2/uploadtrain.png)
 
-**B.** Connect to CDeep3M instance
+**C.** Connect to CDeep3M instance
 
 ```Bash
 ssh -i ~/.ssh/id_rsa ubuntu@<PublicDNS value from AWS>
 ```
 ![Terminal showing connection to CDeep3M instance](images/tutorial2/connect1.png)
 
-**C.** Verify **_train_** directory was uploaded
+**D.** Verify **_train_** directory was uploaded
 
 ```Bash
 ls train
