@@ -53,6 +53,13 @@ The following tools are required to run through the tutorial.
    1. Open the Terminal app. This can be done by pressing both the 'command' key (it is left of space bar with ⌘ on it) and the space bar to open the 'Spotlight Search'.
 
       ![Spotlight search](images/spotlightsearch.png)
+      
+      In the 'Spotlight Search' type:
+      ```Bash 
+      terminal
+      ```
+      and hit enter/return     
+      http://www.wikihow.com/Open-a-Terminal-Window-in-Mac
 
    1. In the terminal just opened type:
       ```Bash       
