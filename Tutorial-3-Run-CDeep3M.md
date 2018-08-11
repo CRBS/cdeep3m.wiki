@@ -81,7 +81,7 @@ mrc2tif -p sbem_volume.mrc images/x
 
 ## Step 3 Upload images to CDeep3M instance
 
-**A.** Upload **_images_** directory to CDeep3M instance created in [Step 1](Tutorial-2-Launch-and-train-CDeep3M#step-1-launch-cdeep3m-instance-on-aws). 
+**A.** Upload **_images_** directory to CDeep3M instance created in [Tutorial 2 - Step 1](Tutorial-2-Launch-and-train-CDeep3M#step-1-launch-cdeep3m-instance-on-aws). 
 
 **NOTE:** This tutorial assumes `$cdeep3mhost` variable is set, [Click here for instructions](Tutorial-2-Launch-and-train-CDeep3M#step-3-upload-train-directory-to-cdeep3m-instance)
 
