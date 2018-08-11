@@ -75,11 +75,11 @@ $ echo $cdeep3mhost
 
 $
 ```
-Then the value will need to be set. This can be done by following the instructions below.
+Then the value will need to be set. 
 
 **NOTE:** The `$cdeep3mhost` variable will need to be set again if the terminal is closed and re-opened.
 
-From the terminal run the following command replacing \<PublicDNS\> with value circled in red on [Step 9 from Launching CDeep3M via AWS CloudFormation](Launching-CDeep3m-via-AWS-CloudFormation#step-9-get-public-ip-address):
+If value needs to be set, run the following command from the terminal replacing \<PublicDNS\> with value circled in red on [Step 9 from Launching CDeep3M via AWS CloudFormation](Launching-CDeep3m-via-AWS-CloudFormation#step-9-get-public-ip-address):
 
 For Cygwin terminal and [Bash][bash] terminals enter the following (to find out what shell [click here][whatshell]):
 
