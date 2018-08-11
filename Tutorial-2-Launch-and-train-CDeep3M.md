@@ -127,7 +127,7 @@ screen
 
 Hit **enter/return** key to continue
 
-**B.** CDeep3M training is done by invoking `runtraining.sh` command. Since full training can take a couple days, the instructions below will be retraining the following pretrained model **_~/sbem/mitochrondria/xy5.9nm40nmz/30000iterations_train_out_** with training data we generated in tutorial 1. This is done by using the `--retrain` and `--additerations` flag as seen below. Type the following command:
+**B.** CDeep3M training is done by invoking `runtraining.sh` command. Since full training can take a couple days, the instructions below will be retraining the following pretrained model, already preloaded on the CDeep3M instance, **_~/sbem/mitochrondria/xy5.9nm40nmz/30000iterations_train_out_** with training data we generated in [tutorial 1](Tutorial-1-Generating-training-data-with-IMOD). This is done by using the **--retrain** and **--additerations** flag as seen below. Type the following command:
 
 ```Bash
 runtraining.sh --additerations 100 --retrain ~/sbem/mitochrondria/xy5.9nm40nmz/30000iterations_train_out  ~/augtrain ~/model
