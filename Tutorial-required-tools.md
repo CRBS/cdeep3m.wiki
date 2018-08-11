@@ -23,12 +23,16 @@ The following tools are required to run through the tutorial.
 
  * For Windows:
    1. Open Cygwin by double-clicking the desktop icon and, at the Cygwin command line, type:
-   `ssh-keygen -f ~/.ssh/id_rsa` 
+      ```Bash
+      ssh-keygen -f ~/.ssh/id_rsa
+      ```
 
     and hit enter. Follow instructions and enter a unique password.
 
    1. In the same command line window type:           
-      `cd ~/.ssh` 
+      ```Bash
+      cd ~/.ssh
+      ```
       
       to change to the **_.ssh_** directory where the key files should exit.
 
