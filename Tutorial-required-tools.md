@@ -27,7 +27,7 @@ The following tools are required to run through the tutorial.
 
     and hit enter. Follow instructions and enter a unique password.
 
-   1. In the same command line window type 
+   1. In the same command line window type:           
       `cd ~/.ssh` 
       
       to change to the **_.ssh_** directory where the key files should exit.
