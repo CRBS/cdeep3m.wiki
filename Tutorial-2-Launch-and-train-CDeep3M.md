@@ -137,7 +137,7 @@ Hit **enter/return** key to continue
 **B.** CDeep3M training is done by invoking `runtraining.sh` command. Since full training can take a couple days, the instructions below will be retraining the following pretrained model, already preloaded on the CDeep3M instance, **_~/sbem/mitochrondria/xy5.9nm40nmz/30000iterations_train_out_** with training data we generated in [tutorial 1](Tutorial-1-Generating-training-data-with-IMOD). This is done by using the **--retrain** and **--additerations** flag as seen below. Type the following command:
 
 ```Bash
-runtraining.sh --additerations 100 --retrain ~/sbem/mitochrondria/xy5.9nm40nmz/30000iterations_train_out  ~/augtrain ~/model
+runtraining.sh --additerations 20 --retrain ~/sbem/mitochrondria/xy5.9nm40nmz/30000iterations_train_out  ~/augtrain ~/model
 ```
 
 [Click here for more information about runtraining.sh](runtraining.sh)
@@ -154,8 +154,20 @@ Copying over model files and creating run scripts ... success
 A new directory has been created: /home/ubuntu/model
 In this directory are 3 directories 1fm,3fm,5fm which
 correspond to 3 caffe models that need to be trained
+Latest iteration found in 1fm from /home/ubuntu/sbem/mitochrondria/xy5.9nm40nmz/30000iterations_train_out is 30000
+Adding 20 iterations so will now run to 30020 iterations
+Copying over trained models
+Copy of /home/ubuntu/sbem/mitochrondria/xy5.9nm40nmz/30000iterations_train_out/1fm/trainedmodel to /home/ubuntu/model/1fm/trainedmodel success
+Copy of /home/ubuntu/sbem/mitochrondria/xy5.9nm40nmz/30000iterations_train_out/3fm/trainedmodel to /home/ubuntu/model/3fm/trainedmodel success
+Copy of /home/ubuntu/sbem/mitochrondria/xy5.9nm40nmz/30000iterations_train_out/5fm/trainedmodel to /home/ubuntu/model/5fm/trainedmodel success
 
 Single GPU detected.
+Resuming run from snapshot file: /home/ubuntu/model/1fm/trainedmodel/1fm_classifer_iter_30100.solverstate
+Resuming run from snapshot file: /home/ubuntu/model/3fm/trainedmodel/3fm_classifer_iter_30100.solverstate
+Resuming run from snapshot file: /home/ubuntu/model/5fm/trainedmodel/5fm_classifer_iter_30100.solverstate
+Resuming run from snapshot file: /home/ubuntu/model/1fm/trainedmodel/1fm_classifer_iter_30100.solverstate
+Resuming run from snapshot file: /home/ubuntu/model/3fm/trainedmodel/3fm_classifer_iter_30100.solverstate
+Resuming run from snapshot file: /home/ubuntu/model/5fm/trainedmodel/5fm_classifer_iter_30100.solverstate
 
 Training has completed. Have a nice day!
 
