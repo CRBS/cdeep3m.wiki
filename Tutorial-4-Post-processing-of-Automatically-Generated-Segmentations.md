@@ -284,7 +284,7 @@ The output should look like the following:
 
 **C.** Of course, it would be nice to get the volume of say, every mitochondrion, printed out in a format that can be easily improted to a program like Excel. 
 
-We can do this on the command line using a [unix pipe][pipe] `|` to send the output of `imodinfo` to the [grep][grep] command which selects lines matching text passed to it. We then [pipe][pipe] that output to the [cut][cut] command which "cuts out sections of text in each line it receives. 
+We can do this on the command line using a [unix pipe][pipe] `|` to send the output of `imodinfo` to the [grep][grep] command which selects lines matching text passed to it. We then [pipe][pipe] that output to the [cut][cut] command which "cuts" out sections of text in each line it receives. 
 
 Run the following:
 
