@@ -33,6 +33,7 @@ https://github.com/CRBS/cdeep3m/wiki/data/datasetone.zip
 From the [cygwin][cygwin] terminal this can be done with this command (_$HOMEPATH_ is an environment variable in Windows set to the user's home directory):
 
 ```Bash
+cd ~
 unzip $HOMEPATH/Downloads/datasetone.zip
 ```
 
