@@ -23,8 +23,7 @@ This page provides instructions on how to perform augmented training of CDeep3M 
 
 ## Requirements
 
-* Command line terminal (on Windows the Cygwin Terminal that is installed with [IMOD][imod] will work)
-* [ssh client][ssh] (on Windows the Cygwin Terminal that is installed with [IMOD][imod] will work)
+* [Required tool installation instructions](Tutorial-required-tools)
 * [Amazon Web Services (AWS)][aws] account
 
 ## Step 1 Launch CDeep3M instance on AWS
