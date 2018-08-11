@@ -195,7 +195,7 @@ Be sure to **save** the model by clicking **File -\> Save Model** from main `3dm
 
 ## Step 7 Filter the Objects Based on Morphology
 
-Using the suggested parameters, the above step split the model into roughly **340** putative mitochondria. Some of these objects are false positives, and can be removed by applying some simple morphological filters. As a starting point, we'll remove all objects that have less then a certain number of contours.
+Using the suggested parameters, the above step split the model into hundreds of putative mitochondria. Some of these objects are false positives, and can be removed by applying some simple morphological filters. As a starting point, we'll remove all objects that have less then a certain number of contours.
 
 Doing this through the [IMOD][imod] GUI is very tedious, and [IMOD][imod] doesn't have any command line programs to automate this process. We will use a set of Python classes to automate this filtering on the CDeep3M instance spun up earlier. First we need to copy our model file to the CDeep3M instance:
 
