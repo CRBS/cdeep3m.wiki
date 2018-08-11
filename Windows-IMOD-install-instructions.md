@@ -17,6 +17,10 @@
    
    Run the downloaded '.exe' file and choose to install [IMOD][imod] with the default options.
 
-1. Verify that you can open the [IMOD][imod] GUI, `3dmod`. Open Cygwin by double-clicking the desktop icon and, at the Cygwin command line, type `3dmod` and hit enter. You should see the following pop up:
+1. Verify that you can open the [IMOD][imod] GUI, `3dmod`. Open Cygwin by double-clicking the desktop icon and, at the Cygwin command line, type:
+   ```Bash
+   3dmod
+   ```
+   and hit enter. You should see the following pop up:
 
    ![3dmod startup window when no arguments are passed to it](images/3dmod_window.png)
