@@ -134,13 +134,13 @@ mkdir train/labels
 **B.** Next, convert the [MRC][mrc] stack of raw training images to individually numbered [PNGs][png] using the [IMOD][imod] program `mrc2tif`. The **'-p'** forces conversion to [PNG][png], rather then [TIF][tif] and the **'x'** at end is needed by `mrc2tif` as a filename prefix:
 
 ```Bash
-mrc2tif -p sbem_train_labels.mrc train/images/x
+mrc2tif -p sbem_train.mrc train/images/x
 ```
 
 **C.** Convert the [MRC][mrc] stack of training labels to individually numbered [PNGs][png] using the [IMOD][imod] program `mrc2tif`:
 
 ```Bash
-mrc2tif  sbem_train_labels.mrc train/labels/x
+mrc2tif -p sbem_train_labels.mrc train/labels/x
 ```
 
 ![Terminal showing commands to generate training data](images/tutorial1/gentrain.png)
