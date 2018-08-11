@@ -9,7 +9,7 @@
 [ssh]: https://www.ssh.com/ssh/
 [screen]: https://www.decf.berkeley.edu/help/unix/screen.html
 [ec2keypair]: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-key-pairs.html
-
+[whatshell]: http://osxdaily.com/2009/09/25/what-shell-am-i-using/
 This page provides instructions on how to perform augmented training of CDeep3M using training data generated in:
 
 [Tutorial 1: Generating training data with IMOD](Tutorial-1-Generating-training-data-with-IMOD)
@@ -51,6 +51,8 @@ If not, [click here](Download-datasettwo) to download training data that can be 
 **A.** Store hostname of CDeep3M instance in a variable 
 
 The remainder of this tutorial assumes the hostname of the CDeep3M instance is in the variable `$cdeep3mhost` From the terminal run the following command replacing \<PublicDNS\> with value circled in red on [Step 9 from Launching CDeep3M via AWS CloudFormation](Launching-CDeep3m-via-AWS-CloudFormation#step-9-get-public-ip-address):
+
+For Cygwin terminal and [Bash][bash] terminals enter the following (to find out what shell [click here][whatshell]):
 
 ```Bash
 export cdeep3mhost=<PublicDNS>
