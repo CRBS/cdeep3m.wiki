@@ -134,7 +134,9 @@ To view the results run the following command `3dmod` command:
 
 ![Terminal showing imodauto and 3dmod displaying results](images/tutorial4/imodauto_step4.png)
 
-**C.** Showing the contours in **model** view. In `3dmod` GUI click **Image -\> Model View** or by pressing **'v'** hotkey. An example of this can be seen below.
+**C.** Showing the contours in **model** view. 
+
+To launch **model** view from the `3dmod` GUI click **Image -\> Model View** via menu or press the **'v'** hotkey. An example of this can be seen below.
 
 ![Terminal showing model view in 3dmod](images/tutorial4/modelview_step4.png)
 
