@@ -19,7 +19,7 @@ The following tools are required to run through the tutorial.
  * For Windows: The Cygwin client that was installed with [IMOD][imod] is sufficient.
  * For Mac/Linux: The default Terminal app is sufficient.
 
-### A public SSH Key (If you haven't already generated one)
+### 4. A public SSH Key (If you haven't already generated one)
 
  * For Windows:
    1. Open Cygwin by double-clicking the desktop icon and, at the Cygwin command line, type:
