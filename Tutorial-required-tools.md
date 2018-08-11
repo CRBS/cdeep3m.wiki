@@ -40,8 +40,10 @@ The following tools are required to run through the tutorial.
 
       The **_id_rsa.pub_** file is the public key that we will be importing into as a keypair into AWS to enable access to CDeep3M instances.
 
-   1. Type:                       
-      `explorer .`                 
+   1. Type (be sure to type the period):        
+      ```Bash               
+      explorer .
+      ```
       to see the files in a browser. 
 
       The public key is circled in red below.
@@ -49,7 +51,9 @@ The following tools are required to run through the tutorial.
  * For Mac:
    1. Open the Terminal app.
 
-   1. In the terminal just opened type:       
-      `ssh-keygen`    
+   1. In the terminal just opened type:
+      ```Bash       
+      ssh-keygen
+      ```
       Follow instructions and enter a unique password.
 
