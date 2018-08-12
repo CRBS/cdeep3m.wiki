@@ -34,9 +34,7 @@ This page provides instructions on how to perform augmented training of CDeep3M 
 
 **A.** Create keypair if one hasn't been made already. 
 
-Instructions about key pairs can be found [here][ec2keypair], but basically 
-
-[Click here to login to AWS and import key pair in us-west-2 region](https://us-west-2.console.aws.amazon.com/ec2/v2/home?region=us-west-2#KeyPairs:sort=keyName)
+[Click here to login to AWS and import key pair in us-west-2 region](How-to-import-key-pair-into-us-west-2-region)
 
 **B.** Launch CDeep3m instance
 
