@@ -23,7 +23,7 @@ This page provides instructions on how to import an ssh key as a [keypair][keypa
 
 ![AWS ec2 key pair page](images/awsclickimport.png)
 
-**NOTE:** The red arrow points to the region which should be set, by the link in Step 1, to **Oregon**.
+**NOTE:** The red arrow points to the region which should be set, by the link in [Step 1](How-to-import-key-pair-into-us-west-2-region#step-1-login-to-aws), to **Oregon**.
 
 **B.** In the **Import Key Pair** dialog click **Choose File** button circled in red below:
 
