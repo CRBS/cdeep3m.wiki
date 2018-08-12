@@ -38,6 +38,8 @@ Instructions about key pairs can be found [here][ec2keypair], but basically
 
 [Click here to login to AWS and import key pair in us-west-2 region](https://us-west-2.console.aws.amazon.com/ec2/v2/home?region=us-west-2#KeyPairs:sort=keyName)
 
+**B.** Launch CDeep3m instance
+
 [Follow these instructions to launch CDeep3M instance on AWS](Launching-CDeep3m-via-AWS-CloudFormation)
 
 ## Step 2 Download dataset two
