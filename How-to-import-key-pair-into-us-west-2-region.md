@@ -17,7 +17,7 @@ This page provides instructions on how to import an ssh key as a [keypair][keypa
 
 **A.** From the EC2 [keypair][keypair] page click **Import Key Pair** as seen circled in red below:
 
-![AWS login console page](images/awsiamloginpage.png)
+![AWS login console page](images/awsclickimport.png)
 
 **NOTE:** The red arrow points to the region which should be set, by the link above, to **Oregon**.
 
