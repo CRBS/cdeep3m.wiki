@@ -11,7 +11,7 @@ This page provides instructions on how to import an ssh key as a [keypair][keypa
 
 ![AWS login console page](images/awsloginpage.png)
 
-**B.** Enter [IAM][iam] username and password replacing the values seen in example below and click **Sign in**:
+**B.** Enter [IAM][iam] username and password and click **Sign in**:
 
 **NOTE:** For security, it is best to create a separate [IAM][iam] user to use with AWS. [Click here for AWS IAM best practices][iambest].
 
