@@ -2,6 +2,7 @@
 [keypair]: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-key-pairs.html
 [iam]: https://www.amazonaws.cn/en/iam/
 [iambest]: http://docs.amazonaws.cn/en_us/IAM/latest/UserGuide/best-practices.html
+[awsimport]: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-key-pairs.html#how-to-generate-your-own-key-and-import-it-to-aws
 
 This page provides instructions on how to import an ssh key as a [keypair][keypair] via the [AWS console][aws]. 
 
@@ -29,11 +30,13 @@ This page provides instructions on how to import an ssh key as a [keypair][keypa
 
 ![AWS import key pair dialog](images/awsimportkeypairdialog.png)
 
-**C.** Select public ssh key in File dialog.
+**C.** Select **public** ssh key in File dialog
 
- 1. If coming from Tutorials and used instructions to generate ssh key via Cygwin then navigate to **_c:\cygwin\home\<your username>\.ssh_** and select **_id_rsa.pub_** in File dialog as seen below:
+ 1. If coming from Tutorials and you used instructions to generate ssh key via Cygwin then navigate to **_c:\cygwin\home\<your username>\.ssh_** and select **_id_rsa.pub_** in File dialog as seen below:
 
     ![Select public key dialog](images/selectpublickeyfiledialog.png)
+
+ 1. If coming else where [click here for instructions][awsimport]
 
 **D.** Set name of key, names must be unique and click **Import**:
 
