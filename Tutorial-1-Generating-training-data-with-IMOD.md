@@ -55,7 +55,11 @@ cd ~/datasetone
 
 ## Step 2 Determine the properties of the dataset
 
-**A.** At the command line type `header sbem_train.mrc` and output like the following will be displayed:
+**A.** At the command line type: 
+  ```Bash
+  header sbem_train.mrc
+  ```
+  and output like the following will be displayed:
 
 ![Detailed view showing output of header sbem_train.mrc](images/tutorial1/headerdetails.png)
 
