@@ -71,7 +71,10 @@ cd ~/datasetone
 
 To save time a model file **_sbem_model.mod_** has been included in **_datasetone.zip_** and already has all mitochondria traced **except for tile/slice 2**
 
-**A.** Open the training data stack in 3dmod: `3dmod sbem_train.mrc`
+**A.** Open the training data stack in `3dmod` by running the following command:
+  ```Bash
+  3dmod sbem_train.mrc
+  ```
 
 ![Window showing 3dmod after it opens sbem_train.mrc](images/tutorial1/open3dmod.png)
 
