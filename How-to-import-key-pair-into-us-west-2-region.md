@@ -29,6 +29,14 @@ This page provides instructions on how to import an ssh key as a [keypair][keypa
 
 ![AWS import key pair dialog](images/awsimportkeypairdialog.png)
 
+**C.** Select public ssh key in File dialog.
+
+ 1. If coming from Tutorials and used instructions to generate ssh key via Cygwin then navigate to **_c:\cygwin\home\<your username>\.ssh_** and select **_id_rsa.pub_** in File dialog as seen below:
+
+    ![Select public key dialog](images/selectpublickeyfiledialog.png)
+
+**D.** Set name of key, names must be unique and click **Import**:
+
 
 
 
