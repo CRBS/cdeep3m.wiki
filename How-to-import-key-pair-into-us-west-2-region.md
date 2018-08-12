@@ -12,10 +12,11 @@ A page similar to the one below should appear:
 
 ![AWS login console page](images/awsloginpage.png)
 
-**B.** Enter 12 digit [IAM][iam] account id and click **Next** and enter [IAM][iam] username and password replacing the values seen in example below and click **Submit**:
+**B.** Enter 12 digit [IAM][iam] account id and click **Next** and enter [IAM][iam] username and password replacing the values seen in example below and click **Sign in**:
+
+**NOTE:** For security, it is best to create a separate [IAM][iam] user and connect via that to the [AWS console][aws]. [Click here for more information on creating IAM accounts][iam].
 
 ![AWS login console page](images/awsiamloginpage.png)
 
-For security, it is best to create a separate [IAM][iam] user and connect via that to the [AWS console][aws]. [Click here for more information on creating IAM accounts][iam].
 
 
