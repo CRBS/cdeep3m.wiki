@@ -12,7 +12,7 @@ This page provides instructions on how to import an ssh key as a [keypair][keypa
  1. Enter 12 digit [IAM][iam] account id and click **Next** 
  1. Enter [IAM][iam] username and password and click **Sign in**
 
-![AWS login console page](images/awsloginpage.png)
+    ![AWS login console page](images/awsloginpage.png)
 
 ![AWS login console page](images/awsiamloginpage.png)
 
