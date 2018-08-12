@@ -44,7 +44,7 @@ This page provides instructions on how to import an ssh key as a [keypair][keypa
 
 **E.** If import is successful the keypair will be visible on the EC2 keypair page as seen below:
 
-![Click import in import dialog](images/awsimportdialogset.png)
+![Click import in import dialog](images/awskeyafterimport.png)
 
 ## End
 
