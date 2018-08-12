@@ -4,6 +4,7 @@ This page provides instructions on how to import an ssh key as a [keypair][keypa
 
 ## Step 1 Login to AWS 
 
-Connect to [AWS][aws] console and navigate to 
+**A.** Click link below that has builtin redirect to us-west-2 region and to the keypair page on [AWS console][aws]:
 
-[Shortcut to AWS console EC2 keypair page](https://us-west-2.console.aws.amazon.com/ec2/v2/home?region=us-west-2#KeyPairs:sort=keyName)
+[Click this link to log into AWS console](https://us-west-2.console.aws.amazon.com/ec2/v2/home?region=us-west-2#KeyPairs:sort=keyName)
+
