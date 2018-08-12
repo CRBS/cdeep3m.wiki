@@ -10,11 +10,9 @@ This page provides instructions on how to import an ssh key as a [keypair][keypa
 **A.** [Click here to log into AWS console for oregon aka us-west-2 region](https://us-west-2.console.aws.amazon.com/ec2/v2/home?region=us-west-2#KeyPairs:sort=keyName).
 
  1. Enter 12 digit [IAM][iam] account id and click **Next** 
- 1. Enter [IAM][iam] username and password and click **Sign in**
-
     ![AWS login console page](images/awsloginpage.png)
-
-![AWS login console page](images/awsiamloginpage.png)
+ 1. Enter [IAM][iam] username and password and click **Sign in**
+    ![AWS login console page](images/awsiamloginpage.png)
 
 ## Step 2 Import [keypair][keypair]
 
