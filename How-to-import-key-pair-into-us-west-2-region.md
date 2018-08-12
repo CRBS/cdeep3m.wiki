@@ -42,6 +42,21 @@ This page provides instructions on how to import an ssh key as a [keypair][keypa
 
 ![Click import in import dialog](images/awsimportdialogset.png)
 
+**E.** If import is successful the keypair will be visible on the EC2 keypair page as seen below:
+
+![Click import in import dialog](images/awsimportdialogset.png)
+
+## End
+
+Congratulations on adding a keypair!!! 
+
+[Click here to return back to tutorial 2](Tutorial-2-Launch-and-train-CDeep3M#step-1-launch-cdeep3m-instance-on-aws) 
+
+[Or click here for more information about AWS keypairs][keypair] 
+
+
+
+
 
 
 
