@@ -21,7 +21,9 @@ Enter 12 digit [IAM][iam] account id and click **Next** then enter [IAM][iam] us
 
 ![AWS login console page](images/awsclickimport.png)
 
-**NOTE:** The red arrow points to the region which should be set, by the link above, to **Oregon**.
+**NOTE:** The red arrow points to the region which should be set, by the link in Step 1, to **Oregon**.
+
+**B.** 
 
 
 
