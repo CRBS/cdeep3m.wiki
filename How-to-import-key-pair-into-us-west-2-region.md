@@ -38,7 +38,12 @@ This page provides instructions on how to import an ssh key as a [keypair][keypa
 
  1. If coming else where [click here for instructions][awsimport]
 
-**D.** Set name of key, names must be unique and click **Import**:
+**D.** Set name of key (pointed to by red arrow), names must be unique and click **Import** button circled in red below:
+
+![Click import in import dialog](images/awsimportdialogset.png)
+
+
+
 
 
 
