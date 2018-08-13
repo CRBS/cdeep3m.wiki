@@ -172,21 +172,28 @@ for Y in `/bin/ls ~/predict/ensembled` ; do convert ~/predict/ensembled/$Y ~/mit
 
 ![Screenshot in terminal showing above convert command](images/tutorial3/convert_to_tif.png)
 
+**B.** Verify conversion to [TIF][tif] by looking at contents of **_~/mitochondria_** directory. Run the following command to verify there are [TIF][tif] files like seen in screenshot below:
 
-**B.** Exit from `screen` and Cdeep3M instance
+```Bash
+ls ~/mitochondria
+```
+
+![Screenshot in terminal showing ls of mitochondria directory](images/tutorial3/verifyconvert.png)
+
+**C.** Exit from `screen` and Cdeep3M instance
 
 ```Bash
 exit
 exit
 ```
 
-**C.** From local terminal copy results back
+**D.** From local terminal copy results back
 
 ```Bash
 scp -i ~/.ssh/id_rsa -r ubuntu@$cdeep3mhost:/home/ubuntu/mitochondria ./mitochondria
 ```
 
-**D.** View results
+**E.** View results
 
 For **Windows** the following can be run:
 
