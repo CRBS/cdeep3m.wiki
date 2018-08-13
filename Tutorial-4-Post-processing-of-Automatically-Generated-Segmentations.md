@@ -13,6 +13,7 @@
 [pipe]: https://www.geeksforgeeks.org/piping-in-unix-or-linux/
 [grep]: https://www.geeksforgeeks.org/grep-command-in-unixlinux/
 [cut]: https://www.geeksforgeeks.org/cut-command-linux-examples/
+[blender]: https://www.blender.org/
 
 This page provides instructions on how to create and quantify 3D models from CDeep3M results created in:
 
@@ -348,7 +349,9 @@ If you are looking to quantify individual mitochondrial metrics, like the averag
 
 We can also spend time re-running some of the steps to check for their effects on the output.
 
-Another optional task (requires Blender): [click here for instructions on how to import the model created into Blender](https://github.com/CRBS/nbcrtrainingvm/blob/master/ImportingIMODmeshesintoBlender.pdf)
+**B.** Importing 3D model into [Blender][blender] is another optional task
+
+[Click here for instructions on how to import the model created into Blender](https://github.com/CRBS/nbcrtrainingvm/blob/master/ImportingIMODmeshesintoBlender.pdf)
  
 ## End
 
