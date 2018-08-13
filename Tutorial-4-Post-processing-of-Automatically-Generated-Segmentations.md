@@ -261,12 +261,17 @@ imodmesh -CTs -P 3 seg_mito_sort_filter.mod seg_mito_sort_filter.mod
 ![Terminal showing PyIMOD filtered model](images/tutorial4/step7p4.png)
 
 
-**NOTE:** If you have some extra time at the end of the demo, you can try experimenting with some of the different filters in PyIMOD. Instance of filtering by number of contours, you can, for example, filter by object volume using `PyIMOD.filterByVolume`
+**NOTE:** If you have some extra time at the end of the demo, you can try experimenting with some of the different filters in PyIMOD. Instance of filtering by number of contours, you can, for example, filter by object volume using `mod.filterByVolume`
 
 To remove all objects with volumes less then 0.01 um^3, for example, you would use:
 
 ```Bash
-PyIMOD.filterByVolume('>=', 0.01)
+python
+import PyIMOD
+mod = PyIMOD.ImodModel('seg_mito_sort.mod')
+mod.filterByVolume('>=', 0.01)
+PyIMOD.ImodWrite(mod, 'seg_mito_sort_filter.mod')
+exit()
 ```
 
 ## Step 8 Quantifying the Results Using IMOD
