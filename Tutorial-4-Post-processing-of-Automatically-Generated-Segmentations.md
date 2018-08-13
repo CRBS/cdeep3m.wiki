@@ -237,7 +237,13 @@ exit()
 
 Starting with the 'import PyIMOD' line, this will import PyIMOD module you cloned. Next, the model file you copied to the CDeep3M instance is read into an ImodModel Python object. The next line performs the filtering. This particular commadn will keep all objects taht have greater then **3** contours, and remove all objects that have less then or equal to **3** contours. This is a very quick and dirty way to filter out potential false positives. Finally, the filtered model file is written to a new file under a different name, and then Python is exited. 
 
-**E.** Exit from Cdeep3M instance and copy the filtered model file back to your computer. Be sure to include a space and the period character at the end of the `scp` command below:
+**E.** Exit from Cdeep3M instance by typing:
+
+```Bash
+exit
+```
+
+ And copy the filtered model file back to your computer. Be sure to include a space and the period character at the end of the `scp` command below:
 
 ```Bash
 scp -i ~/.ssh/id_rsa ubuntu@$cdeep3mhost:/home/ubuntu/seg_mito_sort_filter.mod .
