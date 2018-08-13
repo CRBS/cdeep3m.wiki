@@ -347,6 +347,8 @@ If you are looking to quantify individual mitochondrial metrics, like the averag
 **A.** Let's spend the remaining time using the [IMOD][imod] segmentation tools we learned about in the first session to correct our automatically generated model. 
 
 We can also spend time re-running some of the steps to check for their effects on the output.
+
+Another optional task (requires Blender): [click here for instructions on how to import the model created into Blender](https://github.com/CRBS/nbcrtrainingvm/blob/master/ImportingIMODmeshesintoBlender.pdf)
  
 ## End
 
@@ -355,3 +357,4 @@ Congratulations you have finished the tutorials!!!
 Be sure to shutdown your CDeep3M instance to avoid additional charges:
 
 [Instructions for shutdown can be found here](Shutting-down-CDeep3M-AWS-CloudFormation)
+
