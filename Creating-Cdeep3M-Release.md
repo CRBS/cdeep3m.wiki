@@ -2,6 +2,8 @@
 [bats]: https://github.com/bats-core/bats-core
 [octavetests]: https://octave.org/doc/v4.0.0/Test-Functions.html
 [gitssh]: https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/
+[bats4]: https://github.com/bats-core/bats-core/archive/v0.4.0.tar.gz
+[hdf5oct]: https://github.com/stegro/hdf5oct/archive/b047e6e611e874b02740e7465f5d139e74f9765f.zip
 
 This page describes deployment process for CDeep3M
 
@@ -15,9 +17,9 @@ To build and create releases of CDeep3M the following is required
 
 * Octave
 
-* hdf5oct
+* [hdf5oct (specific version][hdf5oct]
 
-* bats testing framework
+* [bats 0.4.0 testing framework][bats4]
 
 * GNU make
 
