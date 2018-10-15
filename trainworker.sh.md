@@ -14,7 +14,7 @@ usage: trainworker.sh [-h] [--models MODELS]
                               [--lr_policy POLICY] [--iter_size ITER_SIZE] 
                               [--snapshot_interval SNAPSHOT_INTERVAL]
                               trainoutdir
-              Version: 1.1.0
+              Version: 1.6.0
 
               Runs caffe training on CDeep3M model in <trainoutdir>
               directory.
