@@ -16,15 +16,18 @@ Usage:
 
 ```Bash
 usage: runtraining.sh [-h] [--1fmonly] [--numiterations NUMITERATIONS]
-                              [--base_lr BASE_LR] [--power POWER] 
+                              [--gpu GPU] [--base_lr BASE_LR] [--power POWER] 
                               [--momentum MOMENTUM] 
                               [--weight_decay WEIGHT_DECAY] 
                               [--average_loss AVERAGE_LOSS] 
                               [--lr_policy POLICY] [--iter_size ITER_SIZE] 
                               [--snapshot_interval SNAPSHOT_INTERVAL]
+                              [--validation_dir VALIDATION_DIR]
+                              [--additerations NUMITERATIONS]
+                              [--retrain TRAINOUTDIR]
                               augtrainimages trainoutdir
 
-              Version: 0.20.0
+              Version: 1.6.0
 
               Trains Deep3M model using caffe with training data
               passed into script. 
@@ -40,6 +43,8 @@ positional arguments:
 optional arguments:
   -h, --help           show this help message and exit
   --1fmonly            Only train 1fm model
+  --gpu                Which GPU to use, can be a number ie 0 or 1 or
+                       all to use all GPUs (default all)
   --base_learn         Base learning rate (default 1e-02)
   --power              Used in poly and sigmoid lr_policies. (default 0.8)
   --momentum           Indicates how much of the previous weight will be 
@@ -54,6 +59,16 @@ optional arguments:
   --snapshot_interval  How often caffe should output a model and solverstate.
                        (default 2000)
   --numiterations      Number of training iterations to run (default 30000)
+  --validation_dir     Augmented validation data
+  --retrain            Continue training trained models from train directory
+                       passed in here, writing results to trainoutdir
+  --additerations      If --retrain is set, this value is added to the
+                       latest iteration model file found in the 
+                       <retrain dir>/1fm/trainedmodel directory. For example,
+                       if the latest iteration found in 
+                       <retrain>/1fm/trainedmodel is 10000 and 
+                       --additerations is set to 500 then training will
+                       run to 10500 iterations. (default 2000)
 ```
 
 This script will create a new directory, denoted as **trainoutdir** in usage above, which will be structured as follows:
