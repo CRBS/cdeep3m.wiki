@@ -15,7 +15,7 @@ To build and create releases of CDeep3M the following is required
 
 * Linux, Centos/Ubuntu 16.04 -- The Makefile uses `sed` command options currently not compatible with MacOS
 
-* Octave
+* Octave 4
 
 * [hdf5oct (specific version][hdf5oct]
 
