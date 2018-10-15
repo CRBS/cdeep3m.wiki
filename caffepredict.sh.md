@@ -8,7 +8,7 @@ This is an internal script run by [runprediction.sh][runprediction.sh] that runs
 usage: caffepredict.sh [-h]
                       model augimagesdir outputdir
 
-              Version: 1.1.0rc1
+              Version: 1.6.0
 
               Runs caffe on CDeep3M model specified by model argument 
               to perform training. The trained model will be stored in
@@ -27,6 +27,8 @@ positional arguments:
                        created if it does not exist.
 optional arguments:
   -h, --help           show this help message and exit
+  --gpu                Which GPU to use, can be a number ie 0 or 1 or
+                       all to use all GPUs (default all)
 ```
 
 **Example usage:**
