@@ -1,6 +1,7 @@
 [s3]: https://aws.amazon.com/s3
 [bats]: https://github.com/bats-core/bats-core
 [octavetests]: https://octave.org/doc/v4.0.0/Test-Functions.html
+[gitssh]: https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/
 
 This page describes deployment process for CDeep3M
 
@@ -20,7 +21,7 @@ To build and create releases of CDeep3M the following is required
 
 * GNU make
 
-* Git
+* [Git with ssh key added to account][gitssh]
 
 On **Ubuntu 16** the following commands should install needed tools **run as superuser**:
 
