@@ -109,8 +109,7 @@ make release
 1. From https://github.com/CRBS/cdeep3m click on **releases** link.
 1. Click on the **Draft a new release** button. 
 1. In the **Tag version** field select the version set above.
-1. Enter a release title and describe changes in release copying notes put into **HISTORY.rst**.
-1. Attach source tree and cloudformation template created above to release via the **Attach binaries** link on the page.
+1. Attach source tree and CloudFormation template created above to release via the **Attach binaries** link on the page.
 1. Click publish release.
 
 
