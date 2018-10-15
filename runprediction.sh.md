@@ -4,10 +4,10 @@ Usage:
 
 ```Bash
 usage: runprediction.sh [-h] [--models MODELS] [--augspeed AUGSPEED]
-                              [--maxpackages PACKAGES]
+                              [--gpu GPU] [--maxpackages PACKAGES]
                       trainoutdir imagesdir predictoutdir
 
-              Version: 1.1.0
+              Version: 1.6.0
 
               Runs Deep3M prediction using via caffe writing output
               to predictoutdir
@@ -19,6 +19,8 @@ positional arguments:
 
 optional arguments:
   -h, --help           show this help message and exit
+  --gpu                Which GPU to use, can be a number ie 0 or 1 or
+                       all to use all GPUs (default all)
   --models             Only run prediction on models specified
                        in comma delimited list. (default 1fm,3fm,5fm)
   --augspeed           Augmentation speed. Higher the number
