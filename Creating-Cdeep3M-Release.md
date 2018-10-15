@@ -13,7 +13,7 @@ This page describes deployment process for CDeep3M
 
 To build and create releases of CDeep3M the following is required
 
-* Linux (Centos & Ubuntu 16 should work)
+* Linux (Centos & Ubuntu 16 should work) [The Makefile uses `sed` command options currently not compatible with MacOS]
 
 * Octave
 
