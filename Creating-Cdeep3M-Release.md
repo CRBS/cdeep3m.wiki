@@ -2,9 +2,46 @@
 [bats]: https://github.com/bats-core/bats-core
 [octavetests]: https://octave.org/doc/v4.0.0/Test-Functions.html
 
-This page describes deployment process for Cdeep3M
+This page describes deployment process for CDeep3M
 
 **NOTE: THESE INSTRUCTIONS ARE FOR DOING A RELEASE ONLY AND NOT FOR REGULAR COMMITS**
+
+# Release requirements
+
+To build and create releases of CDeep3M the following is required
+
+* Linux (Centos & Ubuntu 16 should work)
+
+* Octave
+
+* hdf5oct
+
+* bats testing framework
+
+* GNU make
+
+* Git
+
+On **Ubuntu 16** the following commands should install needed tools **run as superuser**:
+
+```Bash
+apt-get -y install octave octave-image octave-pkg-dev git python-pip unzip parallel python-opencv python-mpi4py libtiff-dev libjpeg62
+cd /tmp
+wget https://github.com/stegro/hdf5oct/archive/b047e6e611e874b02740e7465f5d139e74f9765f.zip
+unzip b047e6e611e874b02740e7465f5d139e74f9765f.zip
+cd hdf5oct-*
+make 
+make install
+cd /tmp
+/bin/rm -rf hdf5oct-*
+wget https://github.com/bats-core/bats-core/archive/v0.4.0.tar.gz
+tar -zxf v0.4.0.tar.gz
+/bin/rm v0.4.0.tar.gz
+cd bats-core-0.4.0
+./install.sh /usr/local
+cd /tmp
+/bin/rm -rf bats-core-0.4.0
+```
 
 ### NOTE: Releases should be done from **master** branch. 
 
@@ -36,9 +73,6 @@ Commit and push the changed **VERSION** file
 git commit -m 'updated to version 3.1.5rc1' VERSION
 git push origin <branch name or master>
 ```
-# Update HISTORY.rst with changes
-
-Update the **HISTORY.rst** file with changes in version. Be sure to commit and push these changes to github.
 
 # Create distribution
 
