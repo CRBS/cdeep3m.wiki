@@ -14,7 +14,7 @@ usage: caffetrain.sh [-h] [--numiterations NUMITERATIONS] [--gpu GPU]
                               [--snapshot_interval SNAPSHOT_INTERVAL]
                               model trainoutdir
 
-              Version: 1.1.0
+              Version: 1.6.0
 
               Runs caffe on CDeep3M model specified by model argument 
               to perform training. The trained model will be stored in
