@@ -9,6 +9,8 @@ This page describes deployment process for CDeep3M
 
 **NOTE: THESE INSTRUCTIONS ARE FOR DOING A RELEASE ONLY AND NOT FOR REGULAR COMMITS**
 
+### NOTE: Releases should be done from **master** branch. 
+
 # Release requirements
 
 To build and create releases of CDeep3M the following is required
@@ -52,7 +54,6 @@ cd /tmp
 
 Cdeep3M uses [Bats][bats] and [Octave][octavetests] for testing. 
 
-### NOTE: Releases should be done from **master** branch. 
 
 # Testing
 
@@ -136,6 +137,9 @@ drwxrwxr-x 6 foo foo     4096 Jul 16 17:29 cdeep3m-3.1.5rc1
 # Create release
 
 **WARNING: To run a release one must be able to commit, tag, and push. In addition, write access to [S3][s3] bucket is needed.**
+
+
+### NOTE: Releases should be done from **master** branch. 
 
 ```Bash
 make release
