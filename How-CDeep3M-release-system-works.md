@@ -28,7 +28,7 @@ There are several important [make][make] targets that relate to the release of s
 
 * **updateversion**  `make updateversion`
    
-   Prompts user for new version which is saved in the `VERSION` file
+   Prompts user for new version which is saved in the `VERSION` file. It is the responsibility of the caller to commit/push the `VERSION` file to [github][github].
 
 * **test**  `make test`
 
