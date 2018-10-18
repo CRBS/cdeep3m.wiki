@@ -7,3 +7,5 @@
 [NBCR Training Tutorial 3](Tutorial-3-Run-CDeep3M)
 
 [NBCR Training Tutorial 4](Tutorial-4-Post-processing-of-Automatically-Generated-Segmentations)
+
+[Developer topics](Developer-topics)
