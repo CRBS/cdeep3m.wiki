@@ -10,3 +10,7 @@
 [Breakdown of CloudFormation Template](Breakdown-of-CloudFormation-Template)
 
 [Finding Deep Learning AMI](Finding-Deep-Learning-AMI)
+
+## Troubleshooting
+
+[How to troubleshoot CloudFormation template](How-to-troubleshoot-CloudFormation-template)
