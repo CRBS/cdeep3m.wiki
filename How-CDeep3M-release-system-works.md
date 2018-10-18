@@ -1,5 +1,7 @@
 [make]: https://www.gnu.org/software/make/
 [bats]: https://github.com/sstephenson/bats
+[cat]: http://www.linfo.org/cat.html
+[sed]: https://www.geeksforgeeks.org/sed-command-in-unix/
 
 This page describes how CDeep3M releases work.
 
