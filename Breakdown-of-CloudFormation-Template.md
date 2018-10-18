@@ -109,6 +109,12 @@ Actual parameters section from CDeep3M:
     },
 ```
 
+### `"Resources": {}`
+
+This is the most complicated part of the CDeep3M [CloudFormation][cloudformation] template and is where the [EC2][ec2] instance is defined and the installation of CDeep3M code is done and to make it easier to parse this page I made a separate page for just this section.
+
+** [Click here for -- Breakdown of Resources section of CloudFormation Template](Breakdown-of-Resources-section-of-CloudFormation-Template)
+
 **NOTE:** The file contains `@@VERSION@@` tags which are updated by the **dist** target in the [CDeep3M makefile](How-CDeep3M-release-system-works)
 
 ### `"Outputs": {}`
