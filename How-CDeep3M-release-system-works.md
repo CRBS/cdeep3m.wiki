@@ -25,6 +25,6 @@ There are several important [make][make] targets that relate to the release of s
 
 * **dist**
 
-   This target copies over `*.m *.sh scripts/ README.md mito_testsample/ LICENSE model/ tests/ VERSION` into `dist/cdeep3m-<VERSION>/` directory. Using [cat][cat] the `aws/motd` file is copied into that same directory and then `@@VERSION@@` is replaced using the [sed][sed] command. Also using [cat][cat] the `aws/basic_cloudformation.json` is copied to `dist/cdeep3m_<VERSION>_basic_cloudformation.json` and using [sed][sed] `@@VERSION@@` is replaced in the file. Finally the `dist/cdeep3m-<VERSION>/` is gzipped and tarred into a file named `dist/cdeep3m-VERSION.tar.gz`
+   This target packages CDeep3M into a tarball under the `dist/` directory and contains a lot of tasks. First this target copies over `*.m *.sh scripts/ README.md mito_testsample/ LICENSE model/ tests/ VERSION` into `dist/cdeep3m-<VERSION>/` directory. Then using [cat][cat], the `aws/motd` file is copied into that same directory and the `@@VERSION@@` keyword is replaced using the [sed][sed] command. Also using [cat][cat] the `aws/basic_cloudformation.json` file is copied to `dist/cdeep3m_<VERSION>_basic_cloudformation.json` and using [sed][sed] `@@VERSION@@` tag is replaced in the file. Finally the `dist/cdeep3m-<VERSION>/` is gzipped and tarred into a file named `dist/cdeep3m-VERSION.tar.gz`
 
 * **release**
