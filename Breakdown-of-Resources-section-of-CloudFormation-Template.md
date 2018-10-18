@@ -43,6 +43,8 @@ Defines type of resource as **AWS::EC2::Instance** or an [EC2][ec2] instance.
  
 Parent section under which other attributes for the [EC2][ec2] instance can be defined.
 
+***
+
 #### `"InstanceType": { }`
 
 Defines type of instance. In case of CDeep3M the user gets to choose via the **GPUInstanceType** parameter and their selection is set with the following code:
