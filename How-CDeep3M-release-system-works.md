@@ -5,6 +5,10 @@
 [cloudformation]: https://aws.amazon.com/cloudformation/
 [awscli]: https://aws.amazon.com/cli/
 [s3]: https://aws.amazon.com/s3/
+[ssh]: https://en.wikipedia.org/wiki/Secure_Shell
+[scp]: https://en.wikipedia.org/wiki/Secure_copy
+[symlink]: https://en.wikipedia.org/wiki/Symbolic_link
+[ec2]: https://aws.amazon.com/ec2/
 
 This page describes how CDeep3M releases work.
 
@@ -35,3 +39,7 @@ There are several important [make][make] targets that relate to the release of s
 * **release**
 
    This target creates the formal release. First this target pushes the [cloudformation][cloudformation] template file and the CDeep3M tarball to [S3][s3] `cdeep3m-releases/<VERSION>` using the [AWS cli][awscli] which is assumed to be installed and correctly configured. This target then copies back the updated `README.md` file and commits/pushes its changes to github to the same branch that is currently active. What this means is if you are on say the **dev** branch the commit/push is sent to that branch which is good for testing. This target also tags the code with tag of format `v<VERSION>` and pushes that tag up.
+
+* **deploytohost**
+
+   This target lets a caller update the CDeep3M code on a running AWS [EC2][ec2] instance. This is done by running the **dist** target and using [ssh][ssh] & [scp][scp] to copy up the CDeep3M package which is then uncompressed replacing the previous version. This target assumes the **VERSION** in the `VERSION` file matches the version on the running [EC2][ec2] instance. If not, then the `/home/ubuntu/cdeep3m` [symbolic link][symlink] needs to be adjusted.
