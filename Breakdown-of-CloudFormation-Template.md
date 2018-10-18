@@ -39,9 +39,9 @@ The rest of this document will break down version 1.6.2 of CDeep3M [CloudFormati
     },
 ```
 
-In this section go the parameters that will be displayed to the user in the [CloudFormation][cloudformation] template webpage.  [Click here for example of what user would see](Launching-CDeep3m-via-AWS-CloudFormation#step-3-create-stack---specify-details)
+In this section go the parameters that will be displayed to the user in the [CloudFormation][cloudformation] template webpage. Each parameter has a name, followed by **Description**, **Type**, and then optionally other parameters such as **Default**, **ConstraintDescription**, **AlllowedPattern** which lets the developer limit the types of inputs.
 
-Example from CDeep3M:
+Actual template from CDeep3M [Click here for example of what user would see in web browser](Launching-CDeep3m-via-AWS-CloudFormation#step-3-create-stack---specify-details):
 
 ```Bash
         "KeyName": {
@@ -68,6 +68,22 @@ Example from CDeep3M:
             ],
             "ConstraintDescription": "must be a valid EC2 GPU instance type."
         },
+        "GPUDiskSize": {
+            "Description": "Size of GPU EC2 instance disk in gigabytes",
+            "Type": "Number",
+            "Default": "100",
+            "MinValue": "50",
+            "ConstraintDescription": "must be a whole number 50 or larger"
+        },
+        "SSHLocation": {
+            "Description": "The IP address range that can be used to SSH to the EC2 instances",
+            "Type": "String",
+            "MinLength": "9",
+            "MaxLength": "18",
+            "Default": "0.0.0.0/0",
+            "AllowedPattern": "(\\d{1,3})\\.(\\d{1,3})\\.(\\d{1,3})\\.(\\d{1,3})/(\\d{1,2})",
+            "ConstraintDescription": "must be a valid IP CIDR range of the form x.x.x.x/x."
+        }
 ```
 
 
