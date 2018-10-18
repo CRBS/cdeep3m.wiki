@@ -7,7 +7,8 @@
 [securitygroup]: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-ec2-security-group.html
 [waitcondition]: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-waitcondition.html
 [waithandle]: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-waitconditionhandle.html
-
+[base64]: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/intrinsic-function-reference-base64.html
+[umanage]: https://help.ubuntu.com/community/AutomaticSecurityUpdates
 ## Overview
 The **Resources** section has lots of subsections but each resource has the following format:
 
@@ -85,3 +86,28 @@ For [EC2][ec2] resource types this defines type of instance. In case of CDeep3M 
                     "Ref": "GPUInstanceType"
                 }
 ```
+
+#### `"Properties": { "Type": "AWS::EC2::Instance", "UserData": { } }`
+
+For [EC2][ec2] resource types this defines a post installation script that is run on the [EC2][ec2] instance after it is booted up. The value must be [base64][base64] encoded which is done by the AWS function `"Fn::Base64"`
+
+For CDeep3M, this section contains commands to install various packages, such as octave, as well as install CDeep3M. 
+
+First few lines from actual **UserData** for CDeep3M:
+
+```Bash
+"UserData"    : { "Fn::Base64" : { "Fn::Join" : [ "", [
+                     "#!/bin/bash\n\n",
+                     "echo 'Installing octave' `date` ' ::::'`date +%s`\n",
+                     "apt-get update\n",
+                     "ecode=100\n",
+                     "while [ $ecode -ne 0 ]\n",
+                     "do\n",
+                     "  apt-get -y install octave octave-image octave-pkg-dev git python-pip unzip parallel python-opencv python-mpi4py libtiff-dev libjpeg62\n",
+                     "  ecode=$?\n",
+                     "  echo 'Sleeping 1 second'\n",
+                     "  sleep 1\n",
+                     "done\n\n",
+```
+
+The `Fn::Base64` performs a [base64][base64] encoding of the string and the `Fn::Join` joins the lines (delimited by commas) into one string. This first section installs some needed packages. The `while` loop is there cause the [Unattended upgrades][umanage] sometimes starts and logic was needed to retry.
