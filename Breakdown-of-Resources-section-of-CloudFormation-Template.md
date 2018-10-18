@@ -12,7 +12,6 @@
 The **Resources** section has lots of subsections but each resource has the following format:
 
 ```Bash
- "Resources": {
         "<NAME>": {
             "Type": { },
             "Properties": { }
