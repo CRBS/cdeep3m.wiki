@@ -1,5 +1,5 @@
 [ami]: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AMIs.html
-[deeplearnami]
+[deeplearnami]: https://aws.amazon.com/marketplace/pp/B077GCZ4GR
 
 This page documents how to find **ami-id** for the [Amazon Deep Learning AMI][deeplearnami]
 
