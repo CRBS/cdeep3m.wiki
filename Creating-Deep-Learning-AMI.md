@@ -1,11 +1,14 @@
-This page documents how to find ami-id for the Amazon Deep Learning AMI
+[ami]: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AMIs.html
+[deeplearnami]
 
-# Finding the AMI old way
+This page documents how to find **ami-id** for the [Amazon Deep Learning AMI][deeplearnami]
 
-CDeep3M uses this AMI as the starting point:
+# Finding the [AMI][ami] old way
+
+CDeep3M uses this [AMI][ami] as the starting point:
 
 ```Bash
-Deep Learning AMI with Source Code (CUDA 9, Ubuntu)
+Deep Learning [AMI][ami] with Source Code (CUDA 9, Ubuntu)
 ```
 To find it via aws cli:
 
@@ -19,7 +22,9 @@ To figure out owner id above calling this on an ami image id got the info needed
 aws ec2 describe-images --image-id ami-bcce6ac4
 ```
 
-# Finding AMI via script
+The problem with the above approach is each region needs to be queried for the [AMI][ami] 
+
+# Finding [AMI][ami] via script
 
 Each
 ```Bash
