@@ -7,7 +7,7 @@
 
 ## Overview
 
-An empty **Resources** to spin up an [EC2][ec2] instance would look something like this:
+An empty **Resources** section with fields needed to spin up an [EC2][ec2] instance would look something like this:
 
 ```Bash
  "Resources": {
