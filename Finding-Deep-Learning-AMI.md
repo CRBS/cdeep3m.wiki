@@ -4,7 +4,7 @@
 [awscli]: https://docs.aws.amazon.com/cli/latest/userguide/installing.html
 [region]: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-regions-availability-zones.html
 
-This page documents how to find **ami-id** for the [Amazon Deep Learning AMI][deeplearnami]
+This page documents how to find **ami-id** for the [Amazon Deep Learning AMI][deeplearnami]. This is needed for the [CloudFormation][cloudformation] template since a base [AMI][ami] is used to install CDeep3M.
 
 # Finding the [AMI][ami] old way
 
