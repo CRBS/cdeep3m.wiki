@@ -17,9 +17,11 @@ CDeep3M relies on a [Makefile][make] with several targets that package and deplo
 There are several important [make][make] targets that relate to the release of software. The following bullet points provide summary descriptions of what these targets do.
 
 * **checkrepo**
+   
    Verifies the git repo is the official **CDeep3M** repo by using the `git remote get-url origin` (added in git 2.7) command to get the repo url. 
 
 * **updateversion**
+   
    Prompts user for new version which is saved in the `VERSION` file
 
 * **test**
