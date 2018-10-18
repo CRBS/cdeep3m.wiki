@@ -34,3 +34,9 @@ An empty **Resources** section with fields needed to spin up an [EC2][ec2] insta
 ```
 
 In above example **\<SOME NAME\>** would be given a name such as **GPUInstance** 
+
+## `"Type": "AWS::EC2::Instance"`
+
+Defines type of resource as **AWS::EC2::Instance** or an [EC2][ec2] instance. 
+
+## `"Properties": { }`
