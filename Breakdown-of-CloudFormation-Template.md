@@ -1,7 +1,10 @@
 [cloudformation]: https://aws.amazon.com/cloudformation/
 [json]: https://www.json.org/
+[ami]:https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AMIs.html
+[region]: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-regions-availability-zones.html
+[ec2]: https://aws.amazon.com/ec2/
 
-This page describes the structure of CDeep3M's AWS [CloudFormation][cloudformation] template. This template provides a way to spin up AWS infrastructure via a web interface provided by AWS.
+This page describes the structure of CDeep3M's AWS [CloudFormation][cloudformation] template. This template provides a way to spin up AWS infrastructure via a web interface provided by AWS. For CDeep3M we are spinning up a [GPU EC2 instance][ec2] instance.
 
 CDeep3M [CloudFormation][cloudformation] template is a file located here in the source tree: `aws/basic_cloudformation.json` and is in [json][json] format. 
 
@@ -81,6 +84,9 @@ Actual template from CDeep3M [Click here for example of what user would see in w
         }
 ```
 
+### `"Mappings": {}`
+
+To spin up an [EC2][ec2] instance an [Amazon AMI Image][ami] must be used. This section tells [CloudFormation][cloudformation] which [AMI Image][ami] image to use. For CDeep3M section provides a mapping of which [AMI Image][ami] to use for what [region][region] since an [AMI Image][ami] can only be used in the [region][region] it is hosted in.
 
 **NOTE:** The file contains `@@VERSION@@` tags which are updated by the **dist** target in the [CDeep3M makefile](How-CDeep3M-release-system-works)
 
