@@ -31,7 +31,7 @@ The problem with the above approach is each [region][region] needs to be queried
 
 The following script requires Python 2.7+ and [Python aws cli][awscli] to be installed with credentials already configured.
 
-Run the following:
+Run the following (assuming one has cloned CDeep3M repo and changed into the base directory):
 
 ```Bash
 cd aws
