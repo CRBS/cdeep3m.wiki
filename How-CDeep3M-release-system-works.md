@@ -10,12 +10,12 @@ CDeep3M relies on a [Makefile][make] with several targets that package and deplo
 
 There are several important [make][make] targets that relate to the release of software. The following bullet points provide summary descriptions of what these targets do.
 
-* checkrepo
+* **checkrepo**
 
-* updateversion
+* **updateversion**
 
-* test
+* **test**
 
-* dist
+* **dist**
 
-* release
+* **release**
