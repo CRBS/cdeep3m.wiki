@@ -9,8 +9,7 @@
 [waithandle]: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-waitconditionhandle.html
 
 ## Overview
-
-An empty **Resources** section:
+The **Resources** section has lots of subsections but each resource has the following format:
 
 ```Bash
  "Resources": {
@@ -20,7 +19,7 @@ An empty **Resources** section:
         }
 ```
 
-Example resource to spin up [EC2][ec2] instance:
+Here is a resource to spin up [EC2][ec2] instance along with some needed fields under the **Properties** subsection:
 
 ```Bash
         "<INSTANCE NAME>": {
@@ -66,18 +65,21 @@ In addition, a [security group][securitygroup] resource is also defined as is a 
 }
 ```
 
+The rest of this page describes these resources in more detail.
 
-### `"Type": "AWS::EC2::Instance"`
+***
 
-Defines type of resource as **AWS::EC2::Instance** or an [EC2][ec2] instance. 
+### `"Type": { }`
+
+Under the **\<NAME\>** section and defines type of resource. For CDeep3M the big resource is **AWS::EC2::Instance** which is an [EC2][ec2] instance. 
 
 ### `"Properties": { }`
  
-Parent section under which other attributes for the [EC2][ec2] instance can be defined.
+This section also under the  **\<NAME\>** section which other attributes for that resource can be defined.
 
-#### `"Properties": { "InstanceType": { } }`
+#### `"Properties": { "Type": "AWS::EC2::Instance", "InstanceType": { } }`
 
-Defines type of instance. In case of CDeep3M the user gets to choose via the **GPUInstanceType** parameter and their selection is set with the following code:
+For [EC2][ec2] resource types this defines type of instance. In case of CDeep3M the user gets to choose via the **GPUInstanceType** parameter and their selection is set with the following code:
 
 ```Bash
 "InstanceType": {
