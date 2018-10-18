@@ -29,6 +29,8 @@ An empty **Resources** section with fields needed to spin up an [EC2][ec2] insta
                 "UserData"    : {  
                 }
             }
+        }
+  }
 ```
 
 In above example **\<SOME NAME\>** would be given a name such as **GPUInstance** 
