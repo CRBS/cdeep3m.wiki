@@ -111,3 +111,33 @@ First few lines from actual **UserData** for CDeep3M:
 ```
 
 The `Fn::Base64` performs a [base64][base64] encoding of the string and the `Fn::Join` joins the lines (delimited by commas) into one string. This first section installs some needed packages. The `while` loop is there cause the [Unattended upgrades][umanage] sometimes starts and logic was needed to retry.
+
+**Cell Image Library Data Download**
+
+The **DatasetURL** parameter if set with a URL causes the post installation script defined in **UserData** section to create a download script `/home/ubuntu/datasetdownload.sh` with a `wget` call to download the URL passed in to `/home/ubuntu/.datasetdownload`. When the download is complete the resulting data is moved into the `/home/ubuntu` directory. After creating the script the **UserData** section will use the `screen` command to create a new [screen][screen] and invoke the `/home/ubuntu/datasetdownload.sh` script which downloads the data. In addition, the `/etc/motd` file is modified to let users know data is being downloaded. 
+
+The section that performs the above actions:
+
+```Bash
+                     "export DATASETURL=",
+                     { "Ref" : "DatasetURL" },
+                     "\n",
+                     "if [ -n \"$DATASETURL\" ] ; then\n",
+                     "  cd /home/ubuntu\n",
+                     "  echo -e '#!/bin/bash\nmkdir -p /home/ubuntu/.datasetdownload\n' > /home/ubuntu/datasetdownload.sh\n",
+                     "  echo -e 'dataset='",
+                     { "Ref" : "DatasetURL" },
+                     " >> /home/ubuntu/datasetdownload.sh\n",
+                     "  echo -e '\npushd /home/ubuntu/.datasetdownload\nwget --timeout=30 \"$dataset\"\n' >> /home/ubuntu/datasetdownload.sh\n",
+                     "  echo -e 'if [ $? == 0 ] ; then\n  mv * /home/ubuntu/.\n' >> /home/ubuntu/datasetdownload.sh\n",
+                     "  echo -e '  sudo wall \"Download of $dataset complete\"\nelse\n' >> /home/ubuntu/datasetdownload.sh\n",
+                     "  echo -e ' sudo wall \"Download of $dataset failed\"\nfi\n' >> /home/ubuntu/datasetdownload.sh\n",
+                     "  chmod a+x /home/ubuntu/datasetdownload.sh\n",
+                     "  chown ubuntu.ubuntu /home/ubuntu/datasetdownload.sh\n",
+                     "  sudo -u ubuntu screen -S downloader -d -m nice -n 19 /home/ubuntu/datasetdownload.sh\n",
+                     "  export DATASETFILE=`echo \"$DATASETURL\" | sed 's/.*\\///'`\n",
+                     "  echo 'NOTE: Downloading '$DATASETFILE' file in background to ~/.datasetdownload, file will appear in /home/ubuntu when done' >> /etc/motd\n",
+                     "  echo '      Advanced users can see progress via this screen resume command: screen -r downloader' >> /etc/motd\n",
+                     "  echo '      (To exit the screen type Ctrl-a d) If no screen is available, download has completed or failed' >> /etc/motd\n",
+                     "fi\n",
+```
