@@ -4,6 +4,7 @@
 [gitssh]: https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/
 [bats4]: https://github.com/bats-core/bats-core/archive/v0.4.0.tar.gz
 [hdf5oct]: https://github.com/stegro/hdf5oct/archive/b047e6e611e874b02740e7465f5d139e74f9765f.zip
+[make]: https://www.gnu.org/software/make/
 
 This page describes deployment process for CDeep3M
 
@@ -15,7 +16,7 @@ This page describes deployment process for CDeep3M
 
 To build and create releases of CDeep3M the following is required
 
-* Linux, Centos/Ubuntu 16.04 -- The Makefile uses `sed` command options currently not compatible with MacOS
+* Linux, Centos/Ubuntu 16.04 -- The Makefile uses `sed` command options currently **NOT** compatible with **MacOS**
 
 * Octave 4
 
@@ -138,6 +139,7 @@ drwxrwxr-x 6 foo foo     4096 Jul 16 17:29 cdeep3m-3.1.5rc1
 
 **WARNING: To run a release one must be able to commit, tag, and push. In addition, write access to [S3][s3] bucket is needed.**
 
+**NOTE: ** For more information on the [make][make] targets [click here](How-CDeep3M-release-system-works)
 
 ### NOTE: Releases should be done from **master** branch. 
 
