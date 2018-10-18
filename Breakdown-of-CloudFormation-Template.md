@@ -32,9 +32,44 @@ The rest of this document will break down version 1.6.2 of CDeep3M [CloudFormati
 
 
 
-### Description and parameters section
+### Parameters section
 
-At the top of the [json][json] file is the description area which is text displayed to the user when the 
+```Bash
+"Parameters": { 
+    },
+```
+
+In this section go the parameters that will be displayed to the user in the [CloudFormation][cloudformation] template webpage.  [Click here for example of what user would see](Launching-CDeep3m-via-AWS-CloudFormation#step-3-create-stack---specify-details)
+
+Example from CDeep3M:
+
+```Bash
+        "KeyName": {
+            "Description": "Name of an existing EC2 KeyPair to enable SSH access to the instance",
+            "Type": "AWS::EC2::KeyPair::KeyName",
+            "ConstraintDescription": "must be the name of an existing EC2 KeyPair."
+        },
+        "DatasetURL": {
+            "Description": "Web link that will be automatically downloaded by EC2 instance",
+            "Type": "String",
+            "Default": "",
+            "AllowedPattern": "( *(\\b(https?|ftp)://)[-A-Za-z0-9+&@#/%?=~_|!:,.;]+)|( *)",
+            "ConstraintDescription": "must be empty or set to a HTTP URL to a file for download"
+        },
+        "GPUInstanceType": {
+            "Description": "GPU EC2 instance type",
+            "Type": "String",
+            "Default": "p3.2xlarge",
+            "AllowedValues": [
+                "p2.xlarge",
+                "p3.2xlarge",
+                "p3.8xlarge",
+                "p3.16xlarge"
+            ],
+            "ConstraintDescription": "must be a valid EC2 GPU instance type."
+        },
+```
+
 
 **NOTE:** The file contains `@@VERSION@@` tags which are updated by the **dist** target in the [CDeep3M makefile](How-CDeep3M-release-system-works)
 
