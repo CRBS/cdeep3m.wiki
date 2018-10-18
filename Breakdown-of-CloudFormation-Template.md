@@ -32,7 +32,7 @@ The rest of this document will break down version 1.6.2 of CDeep3M [CloudFormati
 
 
 
-### Parameters section
+### Parameters section `"Parameters": {}`
 
 ```Bash
 "Parameters": { 
