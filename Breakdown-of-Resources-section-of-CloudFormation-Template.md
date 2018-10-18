@@ -7,7 +7,7 @@
 
 ## Overview
 
-An empty **Resources** to spin up an [EC2][ec2] instance would look something like this
+An empty **Resources** to spin up an [EC2][ec2] instance would look something like this:
 
 ```Bash
  "Resources": {
@@ -30,3 +30,5 @@ An empty **Resources** to spin up an [EC2][ec2] instance would look something li
                 }
             }
 ```
+
+In above example **\<SOME NAME\>** would be given a name such as **GPUInstance** 
