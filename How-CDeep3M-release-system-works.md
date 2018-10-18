@@ -42,4 +42,4 @@ There are several important [make][make] targets that relate to the release of s
 
 * **deploytohost**
 
-   This target lets a caller update the CDeep3M code on a running AWS [EC2][ec2] instance. This is done by running the **dist** target and using [ssh][ssh] & [scp][scp] to copy up the CDeep3M package which is then uncompressed replacing the previous version. This target assumes the **VERSION** in the `VERSION` file matches the version on the running [EC2][ec2] instance. If not, then the `/home/ubuntu/cdeep3m` [symbolic link][symlink] needs to be adjusted.
+   This target lets a caller update the CDeep3M code on a running AWS [EC2][ec2] instance.  The caller must first set the environment variable `cdeep3m_host` to the address of the running [EC2][ec2] instance. After which this target runs the **dist** target and uses [ssh][ssh] & [scp][scp] to copy up the CDeep3M package which is then uncompressed replacing the previous version. This target assumes the **VERSION** in the `VERSION` file matches the version on the running [EC2][ec2] instance. If not, then the `/home/ubuntu/cdeep3m` [symbolic link][symlink] needs to be adjusted.
