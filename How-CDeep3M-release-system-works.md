@@ -2,6 +2,9 @@
 [bats]: https://github.com/sstephenson/bats
 [cat]: http://www.linfo.org/cat.html
 [sed]: https://www.geeksforgeeks.org/sed-command-in-unix/
+[cloudformation]: https://aws.amazon.com/cloudformation/
+[awscli]: https://aws.amazon.com/cli/
+[s3]: https://aws.amazon.com/s3/
 
 This page describes how CDeep3M releases work.
 
@@ -28,3 +31,5 @@ There are several important [make][make] targets that relate to the release of s
    This target packages CDeep3M into a tarball under the `dist/` directory and contains a lot of tasks. First this target copies over CDeep3M code (and `README.md`) into `dist/cdeep3m-<VERSION>/` directory. Then using [cat][cat], the `aws/motd` file is copied into that same directory and the `@@VERSION@@` keyword is replaced using the [sed][sed] command. Also using [cat][cat] the `aws/basic_cloudformation.json` file is copied to `dist/cdeep3m_<VERSION>_basic_cloudformation.json` and using [sed][sed] `@@VERSION@@` tag is replaced in the file. Using [sed][sed] the version and the [CloudFormation][cloudformation] link is updated in the `README.md` file. Finally the `dist/cdeep3m-<VERSION>/` is gzipped and tarred into a file named `dist/cdeep3m-VERSION.tar.gz`
 
 * **release**
+
+   This target creates the formal release. First this target pushes the [cloudformation][cloudformation] template file and the CDeep3M tarball to [S3][s3] `cdeep3m-releases/<VERSION>` using the [AWS cli][awscli] which is assumed to be installed and correctly configured. This target then copies back the updated `README.md` file and commits/pushes its changes to github to the same branch that is currently active. What this means is if you are on say the **dev** branch the commit/push is sent to that branch which is good for testing. This target also tags the code with tag of format `v<VERSION>` and pushes that tag up.
