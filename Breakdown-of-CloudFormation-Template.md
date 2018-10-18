@@ -3,6 +3,7 @@
 [ami]:https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AMIs.html
 [region]: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-regions-availability-zones.html
 [ec2]: https://aws.amazon.com/ec2/
+[cloudformationdesigner]: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/working-with-templates-cfn-designer.html
 
 This page describes the structure of CDeep3M's AWS [CloudFormation][cloudformation] template. This template provides a way to spin up AWS infrastructure via a web interface provided by AWS. For CDeep3M we are spinning up a [GPU EC2 instance][ec2] instance.
 
@@ -153,5 +154,47 @@ Actual parameters section from CDeep3M [Click here for example of what user woul
         }
     }
 ```
+
+### `"Metadata": {}`
+
+I didn't touch this section and I believe its for the [CloudFormation Designer][cloudformationdesigner]. 
+
+Actual parameters section from CDeep3M:
+
+```Bash
+    "Metadata": {
+        "AWS::CloudFormation::Designer": {
+            "85d8cb29-8b24-41c8-bca9-498f219d2b6e": {
+                "size": {
+                    "width": 60,
+                    "height": 60
+                },
+                "position": {
+                    "x": 60,
+                    "y": 90
+                },
+                "z": 1,
+                "embeds": []
+            },
+            "4ad8b7df-e9a7-4256-9ab2-9f548d4bb695": {
+                "size": {
+                    "width": 60,
+                    "height": 60
+                },
+                "position": {
+                    "x": 180,
+                    "y": 90
+                },
+                "z": 1,
+                "embeds": [],
+                "isassociatedwith": [
+                    "85d8cb29-8b24-41c8-bca9-498f219d2b6e"
+                ]
+            }
+        }
+    }
+
+```
+
 
 
