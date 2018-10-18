@@ -1,4 +1,5 @@
 [make]: https://www.gnu.org/software/make/
+[bats]: https://github.com/sstephenson/bats
 
 This page describes how CDeep3M releases work.
 
@@ -15,6 +16,7 @@ There are several important [make][make] targets that relate to the release of s
 * **updateversion**
 
 * **test**
+ Runs [bats][bats] (version 0.4.0) tests which are located in the `tests/` directory
 
 * **dist**
 
