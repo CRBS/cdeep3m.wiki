@@ -16,6 +16,7 @@ There are several important [make][make] targets that relate to the release of s
 * **updateversion**
 
 * **test**
+
  Runs [bats][bats] (version 0.4.0) tests which are located in the `tests/` directory
 
 * **dist**
