@@ -143,3 +143,15 @@ The section that performs the above actions:
                      "  echo '      (To exit the screen type Ctrl-a d) If no screen is available, download has completed or failed' >> /etc/motd\n",
                      "fi\n",
 ```
+
+**Telling [CloudFormation][cloudformation] script in UserData has completed**
+
+This section uses `cfn-signal` to inform [CloudFormation][cloudformation] that the script in **UserData** has completed. The `{ "Ref" : "WaitHandle" }` gets converted to a URL by [CloudFormation][cloudformation] and the `--exit-code` lets the caller denote success with a zero `0` or failure with a one `1` In the logic below the `if` statement simply does a single retry if the first attempt fails. For robustness this could be converted to a while loop, but a single retry so far has been sufficient.
+
+```Bash
+"echo 'Signaling completion' `date` ' ::::'`date +%s`\n",
+                     "/usr/local/bin/cfn-signal --exit-code 0 -i gpu1 '", { "Ref" : "WaitHandle" }, "'\n",
+                     "if [ $? != 0 ] ; then\n",
+                     "  sleep 10;/usr/local/bin/cfn-signal --exit-code 0 -i gpu1 '", { "Ref" : "WaitHandle" }, "'\n",
+                     "fi\n",
+```
