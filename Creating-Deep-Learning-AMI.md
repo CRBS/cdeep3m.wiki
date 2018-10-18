@@ -1,5 +1,7 @@
 [ami]: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AMIs.html
 [deeplearnami]: https://aws.amazon.com/marketplace/pp/B077GCZ4GR
+[cloudformation]: https://aws.amazon.com/cloudformation/
+[awscli]: https://docs.aws.amazon.com/cli/latest/userguide/installing.html
 
 This page documents how to find **ami-id** for the [Amazon Deep Learning AMI][deeplearnami]
 
@@ -8,7 +10,7 @@ This page documents how to find **ami-id** for the [Amazon Deep Learning AMI][de
 CDeep3M uses this [AMI][ami] as the starting point:
 
 ```Bash
-Deep Learning [AMI][ami] with Source Code (CUDA 9, Ubuntu)
+Deep Learning AMI with Source Code (CUDA 9, Ubuntu)
 ```
 To find it via aws cli:
 
@@ -22,11 +24,14 @@ To figure out owner id above calling this on an ami image id got the info needed
 aws ec2 describe-images --image-id ami-bcce6ac4
 ```
 
-The problem with the above approach is each region needs to be queried for the [AMI][ami] 
+The problem with the above approach is each region needs to be queried for the [AMI][ami] and then converted to the format needed for [CloudFormation][cloudformation] templates.
 
 # Finding [AMI][ami] via script
 
-Each
+The following script requires Python 2.7+ and [Python aws cli][awscli] to be installed with credentials already configured.
+
+Run the following:
+
 ```Bash
 cd aws
 ./get_updated_ami_mappings.py
@@ -46,5 +51,7 @@ cd aws
            "us-east-2"    {"AMI" : "ami-67dbf202"},
            "us-west-2"    {"AMI" : "ami-bcce6ac4"},
 ```
+
+The above output is a mapping of regions to [AMI][ami] image and can be put into the [CloudFormation][cloudformation] template.
 
 
