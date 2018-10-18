@@ -5,6 +5,7 @@
 [bats4]: https://github.com/bats-core/bats-core/archive/v0.4.0.tar.gz
 [hdf5oct]: https://github.com/stegro/hdf5oct/archive/b047e6e611e874b02740e7465f5d139e74f9765f.zip
 [make]: https://www.gnu.org/software/make/
+[cloudformation]: https://aws.amazon.com/cloudformation/
 
 This page describes deployment process for CDeep3M
 
@@ -152,7 +153,7 @@ make release
 1. From https://github.com/CRBS/cdeep3m click on **releases** link.
 1. Click on the **Draft a new release** button. 
 1. In the **Tag version** field select the version set above.
-1. Attach source tree and CloudFormation template created above to release via the **Attach binaries** link on the page.
+1. Attach source tree and [CloudFormation][cloudformation] template created above to release via the **Attach binaries** link on the page.
 1. Click publish release.
 
 
