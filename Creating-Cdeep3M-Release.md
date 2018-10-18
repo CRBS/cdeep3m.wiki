@@ -52,10 +52,47 @@ cd /tmp
 
 Cdeep3M uses [Bats][bats] and [Octave][octavetests] for testing. 
 
-To test run **make test** as seen below
+### NOTE: Releases should be done from **master** branch. 
+
+# Testing
+
+Before deploy verify code is working by invoking:
 
 ```Bash
 make test
+```
+
+All tests should pass and output should look something like this:
+
+```Bash
+$ make test
+bats tests
+ ✓ test octave scripts
+ ✓ run_all_predict.sh no args empty dir
+ ✓ run_all_predict.sh success no args and no packages to process
+ ✓ run_all_predict.sh success --1fmonly and no packages to process
+ ✓ run_all_predict.sh success no args all packages done
+ ✓ run_all_predict.sh success no args 1 package in each model dir
+ ✓ run_all_predict.sh success --gpu 1 set
+ ✓ run_all_predict.sh caffe_predict.sh fails
+ ✓ run_all_train.sh no args empty dir
+ ✓ run_all_train.sh success no args
+ ✓ run_all_train.sh caffe_train.sh fail
+ ✓ run_all_train.sh success custom iterations and gpu
+ ✓ run_all_train.sh success --1fmonly
+ ✓ runprediction.sh no args
+ ✓ runprediction.sh verify correct input to CreatePredictJob.m
+ ✓ runprediction.sh success
+ ✓ runprediction.sh success --1fmonly set
+ ✓ runprediction.sh run_all_predict.sh fails
+ ✓ runtraining.sh no args
+ ✓ runtraining.sh verify correct input to CreateTrainJob.m
+ ✓ runtraining.sh success
+ ✓ runtraining.sh run_all_train.sh fails
+ ✓ runtraining.sh success custom --numiterations
+ ✓ runtraining.sh success --1fmonly set
+
+24 tests, 0 failures
 ```
 
 # Updating version
