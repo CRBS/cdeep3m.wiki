@@ -9,6 +9,8 @@
 [waithandle]: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-properties-waitconditionhandle.html
 [base64]: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/intrinsic-function-reference-base64.html
 [umanage]: https://help.ubuntu.com/community/AutomaticSecurityUpdates
+[screen]: https://kb.iu.edu/d/acuy
+
 ## Overview
 The **Resources** section has lots of subsections but each resource has the following format:
 
@@ -114,7 +116,7 @@ The `Fn::Base64` performs a [base64][base64] encoding of the string and the `Fn:
 
 **Cell Image Library Data Download**
 
-The **DatasetURL** parameter if set with a URL causes the post installation script defined in **UserData** section to create a download script `/home/ubuntu/datasetdownload.sh` with a `wget` call to download the URL passed in to `/home/ubuntu/.datasetdownload`. When the download is complete the resulting data is moved into the `/home/ubuntu` directory. After creating the script the **UserData** section will use the `screen` command to create a new [screen][screen] and invoke the `/home/ubuntu/datasetdownload.sh` script which downloads the data. In addition, the `/etc/motd` file is modified to let users know data is being downloaded. 
+The **DatasetURL** parameter if set with a URL causes the post installation script defined in **UserData** section to create a download script `/home/ubuntu/datasetdownload.sh` with a `wget` call to download the URL passed in to `/home/ubuntu/.datasetdownload`. When the download is complete the resulting data is moved into the `/home/ubuntu` directory. After creating the script the **UserData** section will use the `screen` command to create a new [screen][screen] virtual terminal and invoke the `/home/ubuntu/datasetdownload.sh` script which downloads the data. In addition, the `/etc/motd` file is modified to let users know data is being downloaded. 
 
 The section that performs the above actions:
 
