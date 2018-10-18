@@ -39,7 +39,7 @@ The rest of this document will break down version 1.6.2 of CDeep3M [CloudFormati
 
 In this section go the parameters that will be displayed to the user in the [CloudFormation][cloudformation] template webpage. Each parameter has a name, followed by **Description**, **Type**, and then optionally other parameters such as **Default**, **ConstraintDescription**, **AlllowedPattern** which lets the developer limit the types of inputs.
 
-Actual template from CDeep3M [Click here for example of what user would see in web browser](Launching-CDeep3m-via-AWS-CloudFormation#step-3-create-stack---specify-details):
+Actual parameters section from CDeep3M [Click here for example of what user would see in web browser](Launching-CDeep3m-via-AWS-CloudFormation#step-3-create-stack---specify-details):
 
 ```Bash
         "KeyName": {
@@ -87,6 +87,26 @@ Actual template from CDeep3M [Click here for example of what user would see in w
 ### `"Mappings": {}`
 
 To spin up an [EC2][ec2] instance an [Amazon AMI Image][ami] must be used. This section tells [CloudFormation][cloudformation] which [AMI Image][ami] image to use. For CDeep3M section provides a mapping of which [AMI Image][ami] to use for what [region][region] since an [AMI Image][ami] can only be used in the [region][region] it is hosted in.
+
+[Instructions on how the mapping seen below can be found here](Finding-Deep-Learning-AMI)
+
+Actual parameters section from CDeep3M:
+```Bash
+"Mappings" : {
+       "RegionMap" : {
+           "ap-south-1"    : { "AMI" : "ami-6a024a05"},
+           "eu-west-1"    : { "AMI" : "ami-2e269e57"},
+           "ap-northeast-2"    : { "AMI" : "ami-3097315e"},
+           "ap-northeast-1"    : { "AMI" : "ami-fff07199"},
+           "ap-southeast-1"    : { "AMI" : "ami-0746217b"},
+           "ap-southeast-2"    : { "AMI" : "ami-fbfe0999"},
+           "eu-central-1"    : { "AMI" : "ami-540f863b"},
+           "us-east-1"    : { "AMI" : "ami-c4701dbe"},
+           "us-east-2"    : { "AMI" : "ami-67dbf202"},
+           "us-west-2"    : { "AMI" : "ami-bcce6ac4"}
+       }       
+    },
+```
 
 **NOTE:** The file contains `@@VERSION@@` tags which are updated by the **dist** target in the [CDeep3M makefile](How-CDeep3M-release-system-works)
 
