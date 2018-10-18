@@ -32,9 +32,7 @@ The rest of this document will break down version 1.6.2 of CDeep3M [CloudFormati
 
 
 
-### `"Parameters": {
-
-}`
+### `"Parameters": {}`
 
 In this section go the parameters that will be displayed to the user in the [CloudFormation][cloudformation] template webpage. Each parameter has a name, followed by **Description**, **Type**, and then optionally other parameters such as **Default**, **ConstraintDescription**, **AlllowedPattern** which lets the developer limit the types of inputs.
 
