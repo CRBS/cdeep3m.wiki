@@ -114,7 +114,7 @@ Actual parameters section from CDeep3M:
 
 This section contains the variables (and their values) that will be displayed to the user via the web browser page. The variables have a name (in example below InstanceId, AZ, PublicDNS..) and within a **Description** and a **Value**. The `"REF": "GPUInstance"` below is a [CloudFormation][cloudformation] function to get value of a variable and so is `"Fn::GetAtt"`
 
-Actual parameters section from CDeep3M [Click here for example of what user would see in web browser](Launching-CDeep3m-via-AWS-CloudFormation#step-9-get-public-ip-address):
+Actual parameters section from CDeep3M [Click here for example of what user would see in web browser (See screenshot on Step 9)](Launching-CDeep3m-via-AWS-CloudFormation#step-9-get-public-ip-address):
 
 ```Bash
 "Outputs": {
