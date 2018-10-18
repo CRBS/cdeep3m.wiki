@@ -139,7 +139,7 @@ drwxrwxr-x 6 foo foo     4096 Jul 16 17:29 cdeep3m-3.1.5rc1
 
 **WARNING: To run a release one must be able to commit, tag, and push. In addition, write access to [S3][s3] bucket is needed.**
 
-**NOTE: ** For more information on the [make][make] targets [click here](How-CDeep3M-release-system-works)
+**NOTE:** For more information on the [make][make] targets [click here](How-CDeep3M-release-system-works)
 
 ### NOTE: Releases should be done from **master** branch. 
 
