@@ -32,7 +32,7 @@ To build and create releases of CDeep3M the following is required
 On **Ubuntu 16** the following commands should install needed tools **run as superuser**:
 
 ```Bash
-apt-get -y install octave octave-image octave-pkg-dev git python-pip unzip parallel python-opencv python-mpi4py libtiff-dev libjpeg62
+apt-get -y install octave octave-image octave-pkg-dev git python-pip unzip parallel python-opencv python-mpi4py libtiff-dev libjpeg62 time
 cd /tmp
 wget https://github.com/stegro/hdf5oct/archive/b047e6e611e874b02740e7465f5d139e74f9765f.zip
 unzip b047e6e611e874b02740e7465f5d139e74f9765f.zip
