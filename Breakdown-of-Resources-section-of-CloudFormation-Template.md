@@ -143,6 +143,16 @@ Sets the disk for the [EC2][ec2] instance. The CDeep3M code below creates a [gp2
 
 #### `"Properties": { "Type": "AWS::EC2::Instance", "Tags": { } }`
 
+Lets one set tags on [EC2][ec2] which can be used to identify things. For CDeep3M a tag named **Name** is set to the name of the stack.
+
+```Bash
+"Tags" : [ 
+                    {
+                      "Key" : "Name", "Value" : { "Ref": "AWS::StackName" } 
+                    }
+                ],
+```
+
 #### `"Properties": { "Type": "AWS::EC2::Instance", "UserData": { } }`
 
 For [EC2][ec2] resource types this defines a post installation script that is run on the [EC2][ec2] instance after it is booted up. The value must be [base64][base64] encoded which is done by the AWS function `"Fn::Base64"`
