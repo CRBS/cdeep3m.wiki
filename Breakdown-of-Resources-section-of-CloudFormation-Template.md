@@ -99,7 +99,7 @@ For [EC2][ec2] resource types this defines security or firewall rules of instanc
                         "Ref": "InstanceSecurityGroup"
                     }
                 ],
-`
+```
 
 #### `"Properties": { "Type": "AWS::EC2::Instance", "KeyName": { } }`
 
