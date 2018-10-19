@@ -89,6 +89,16 @@ For [EC2][ec2] resource types this defines type of instance. In case of CDeep3M 
                 }
 ```
 
+#### `"Properties": { "Type": "AWS::EC2::Instance", "SecurityGroups": { } }`
+
+#### `"Properties": { "Type": "AWS::EC2::Instance", "KeyName": { } }`
+
+#### `"Properties": { "Type": "AWS::EC2::Instance", "ImageId": { } }`
+
+#### `"Properties": { "Type": "AWS::EC2::Instance", "BlockDeviceMappings": { } }`
+
+#### `"Properties": { "Type": "AWS::EC2::Instance", "Tags": { } }`
+
 #### `"Properties": { "Type": "AWS::EC2::Instance", "UserData": { } }`
 
 For [EC2][ec2] resource types this defines a post installation script that is run on the [EC2][ec2] instance after it is booted up. The value must be [base64][base64] encoded which is done by the AWS function `"Fn::Base64"`
