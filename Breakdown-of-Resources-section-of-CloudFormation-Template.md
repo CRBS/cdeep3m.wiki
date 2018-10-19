@@ -91,6 +91,16 @@ For [EC2][ec2] resource types this defines type of instance. In case of CDeep3M 
 
 #### `"Properties": { "Type": "AWS::EC2::Instance", "SecurityGroups": { } }`
 
+For [EC2][ec2] resource types this defines security or firewall rules of instance. For CDeep3M another resource defines the firewall rules named **InstanceSecurityGroup** hence the **Ref** below.
+
+```Bash
+"SecurityGroups": [
+                    {
+                        "Ref": "InstanceSecurityGroup"
+                    }
+                ],
+`
+
 #### `"Properties": { "Type": "AWS::EC2::Instance", "KeyName": { } }`
 
 #### `"Properties": { "Type": "AWS::EC2::Instance", "ImageId": { } }`
