@@ -10,6 +10,8 @@
 [base64]: https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/intrinsic-function-reference-base64.html
 [umanage]: https://help.ubuntu.com/community/AutomaticSecurityUpdates
 [screen]: https://kb.iu.edu/d/acuy
+[gp2]: https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/EBSVolumeTypes.html#EBSVolumeTypes_gp2
+[ebs]: https://aws.amazon.com/ebs/
 
 ## Overview
 The **Resources** section has lots of subsections but each resource has the following format:
@@ -103,9 +105,41 @@ For [EC2][ec2] resource types this defines security or firewall rules of instanc
 
 #### `"Properties": { "Type": "AWS::EC2::Instance", "KeyName": { } }`
 
+Sets the [ssh] key for the instance. For CDeep3M a reference to the user selection is passed in via `"Ref": "KeyName"`
+
+```Bash
+"KeyName": {
+                    "Ref": "KeyName"
+                },
+```
+
 #### `"Properties": { "Type": "AWS::EC2::Instance", "ImageId": { } }`
 
+Sets the [AMI][ami] image to use for the [EC2][ec2] instance. For CDeep3M the code below extracts the [AMI][ami] for the [region][region] the instance is running in.
+
+```Bash
+"ImageId": {
+                    "Fn::FindInMap": [ "RegionMap",
+                        { "Ref": "AWS::Region" }, "AMI" ]
+                    
+                },
+```
+
 #### `"Properties": { "Type": "AWS::EC2::Instance", "BlockDeviceMappings": { } }`
+
+Sets the disk for the [EC2][ec2] instance. The CDeep3M code below creates a [gp2][gp2] [EBS][ebs] disk with size set by user parameter **GPUDiskSize**
+
+```Bash
+"BlockDeviceMappings" : [
+                    {
+                      "DeviceName" : "/dev/sda1",
+                      "Ebs" : { 
+                                 "VolumeSize" : { "Ref": "GPUDiskSize" },
+                                 "VolumeType" : "gp2"
+                              }
+                    }
+                ],
+```
 
 #### `"Properties": { "Type": "AWS::EC2::Instance", "Tags": { } }`
 
