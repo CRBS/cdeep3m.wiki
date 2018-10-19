@@ -5,6 +5,8 @@
 
 [How CDeep3M release system works](How-CDeep3M-release-system-works)
 
+[S3 buckets needed for releases](S3-buckets-needed-for-release)
+
 ## CloudFormation details
 
 [Breakdown of CloudFormation Template](Breakdown-of-CloudFormation-Template)
