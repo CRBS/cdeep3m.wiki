@@ -32,7 +32,7 @@ Login remotely to your cloud stack:
 
 ### Pre process training data
 
-`PreprocessTraining.m ~/training_directory/images/ ~/training_directory/labels/ ~/augmentedtraining/`
+`PreprocessTrainingData.m ~/training_directory/images/ ~/training_directory/labels/ ~/augmentedtraining/`
 
 This will create the data variations needed to train the network.
 
